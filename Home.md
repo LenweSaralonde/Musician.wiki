@@ -4,6 +4,7 @@
 * [[FAQ]] (TODO: import from Discord)
 * [[Troubleshooting]] (TODO: import from Discord)
 * [[Tips and Tricks]] (TODO: import from Discord)
+* [[Music producer guide]]
 * [[Technical design]]
 * [[API documentation]]
 
