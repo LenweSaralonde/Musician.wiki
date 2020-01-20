@@ -6,3 +6,4 @@
 * Registry
 * Communication
 * Live play
+* Visual feedback
