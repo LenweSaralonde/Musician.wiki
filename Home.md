@@ -1,6 +1,6 @@
 * [[Useful links]] (Discord, MIDI examples, Patreon etc.)
 * [[Related projects]] (MusicianList, StoryTeller)
-* [User guide](../blob/master/LICENSE)
+* [User guide](../blob/master/README)
 * [[FAQ]] (TODO: import from Discord)
 * [[Troubleshooting]] (TODO: import from Discord)
 * [[Tips and Tricks]] (TODO: import from Discord)
