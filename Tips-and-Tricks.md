@@ -12,7 +12,7 @@ It's not natively implemented, but you can use a 3rd party software to emulate y
 
 Follow [this tutorial](Play-live-using-a-MIDI-Keyboard) to learn how to achieve this.
 
-[![Live play with a MIDI keyboard](video/midi-keyboard-test.jpeg)](video/midi-keyboard-test.mp4)
+[![Live play with a MIDI keyboard](video/midi-keyboard-test.jpeg)](https://youtu.be/FWOUyOMQJIk)
 
 ## Character animation while playing music
 
