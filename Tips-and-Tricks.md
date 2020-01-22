@@ -76,3 +76,4 @@ This trick is very easy to do and does not require any programming.
 
 You can now trade your sheet music items with other players. Right click on the item to use it and load the song.
 
+Notice: The sheet music items include a macro that can be blocked due to TRP's default security settings. The player should adjust the security settings of the item to allow it to run macros. Otherwise, an error message will show up inviting the player to do so.
