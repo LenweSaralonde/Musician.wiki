@@ -61,7 +61,7 @@ You can check out [the Wikipedia page of the General MIDI standard](https://en.w
 Total RP Extended allows you to create sheet music in the form of roleplaying items that you can trade with the other players.
 This trick is very easy to do and does not require any programming.
 
-![Total RP 3 sheet music item](trp3-sheet-music-item.png)
+![Total RP 3 sheet music item](img/trp3-sheet-music-item.png)
 
 1. Copy the [example sheet music item code](https://wago.io/6rEUYbjcQ) from [wago.io](https://wago.io/6rEUYbjcQ) (or the [french version](https://wago.io/h5k_JdO_0))
 2. Open Total RP Extended objects database
