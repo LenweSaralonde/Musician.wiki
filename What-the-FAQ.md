@@ -1,11 +1,12 @@
-- [Where can I find music to play with Musician ?](#where-can-i-find-music-to-play-with-musician--)
-- [Importing a MIDI file every time I want to play a song is a hassle. Can't I keep my songs in game ?](#importing-a-midi-file-every-time-i-want-to-play-a-song-is-a-hassle-can-t-i-keep-my-songs-in-game--)
-- [Can I convert a MP3 or a YouTube video into MIDI ?](#can-i-convert-a-mp3-or-a-youtube-video-into-midi--)
-- [I'm trying to configure my keyboard to play live but some keys are missing. What should I do ?](#i-m-trying-to-configure-my-keyboard-to-play-live-but-some-keys-are-missing-what-should-i-do--)
-- [How to update my add-on ?](#how-to-update-my-add-on--)
-- [Why don't we see any animation on my character while playing ?](#why-don-t-we-see-any-animation-on-my-character-while-playing--)
-- [Where can I find a free MIDI editor ?](#where-can-i-find-a-free-midi-editor--)
-- [I get the error "*Invalid music code*" for every MIDI file I try to import. What's going on?](#i-get-the-error---invalid-music-code---for-every-midi-file-i-try-to-import-what-s-going-on-)
+Frequently asked questions
+- [Where can I find music to play with Musician ?](#where-can-i-find-music-to-play-with-musician-)
+- [Importing a MIDI file every time I want to play a song is a hassle. Can't I keep my songs in game ?](#importing-a-midi-file-every-time-i-want-to-play-a-song-is-a-hassle-can-t-i-keep-my-songs-in-game-)
+- [Can I convert a MP3 or a YouTube video into MIDI ?](#can-i-convert-a-mp3-or-a-youtube-video-into-midi-)
+- [I'm trying to configure my keyboard to play live but some keys are missing. What should I do ?](#i-m-trying-to-configure-my-keyboard-to-play-live-but-some-keys-are-missing-what-should-i-do-)
+- [How to update my add-on ?](#how-to-update-my-add-on-)
+- [Why don't we see any animation on my character while playing ?](#why-don-t-we-see-any-animation-on-my-character-while-playing-)
+- [Where can I find a free MIDI editor ?](#where-can-i-find-a-free-midi-editor-)
+- [I get the error "*Invalid music code*" for every MIDI file I try to import. What's going on?](#i-get-the-error-invalid-music-code-for-every-midi-file-i-try-to-import-what-s-going-on-)
 
 ## Where can I find music to play with Musician ?
 
