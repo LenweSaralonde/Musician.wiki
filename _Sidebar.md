@@ -6,6 +6,4 @@
 * [[Technical design]]
 * [[API documentation]]
 
-[Discord](https://discord.gg/ypfpGxK)
-[MusicianList](http://musicianlist.lenwe.io/)
-[Patreon](https://musician.lenwe.io/patreon) / [Donate](https://musician.lenwe.io/paypal)
+[Discord](https://discord.gg/ypfpGxK) / [MusicianList](http://musicianlist.lenwe.io/) / [Patreon](https://musician.lenwe.io/patreon) / [Donate](https://musician.lenwe.io/paypal)
