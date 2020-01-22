@@ -2,8 +2,7 @@
 * [[Related projects]] (MusicianList, StoryTeller)
 * [User guide](../blob/master/README.md)
 * [[What the FAQ]]
-* [[Troubleshooting]] (TODO: import from Discord)
-* [[Tips and Tricks]] (TODO: import from Discord)
+* [[Tips and Tricks]]
 * [[Music producer guide]]
 * [[Technical design]]
 * [[API documentation]]
