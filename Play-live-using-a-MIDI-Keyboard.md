@@ -1,7 +1,7 @@
 As you may expect, there is no native support for MIDI keyboards in WoW.
 The trick is to use an external software that emulates keyboard keystrokes from a MIDI keyboard.
 
-[![Live play with a MIDI keyboard](video/midi-keyboard-test.jpeg)](video/midi-keyboard-test.mp4)
+[![Live play with a MIDI keyboard](video/midi-keyboard-test.jpeg)](https://youtu.be/FWOUyOMQJIk)
 
 ## Configure in-game keyboard
 
