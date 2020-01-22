@@ -72,6 +72,7 @@ This trick is very easy to do and does not require any programming.
 7. Paste the music code into the **Free notes** text box. (CTRL-A, CTRL-V)
 8. Edit item name, description, icon and whatever you like to customize your sheet music item
 9. Save
-10. Right click the item and choose **Add to main inventory**
+10. Right click the item and choose **Add to main inventory**.
+
 You can now trade your sheet music items with other players. Right click on the item to use it and load the song.
 
