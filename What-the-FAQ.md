@@ -48,10 +48,12 @@ On Windows, you can use [MidiEditor](https://www.midieditor.org/) that you can d
 Once installed, all you have to do is to configure it to use Windows' synthesizer.
 
 1. Click Midi > Settings
-    ![MIDI Editor settings](img/MidiEditor-settings1.png)
+
+![MIDI Editor settings](img/MidiEditor-settings1.png)
     
 2. Check **Microsoft GS Wavetable Synth 0** as **Midi output** then click **Close**
-    ![MIDI I/O settings](img/MidiEditor-settings2.png)
+
+![MIDI I/O settings](img/MidiEditor-settings2.png)
 
 ## I get the error "*Invalid music code*" for every MIDI file I try to import. What's going on?
 
