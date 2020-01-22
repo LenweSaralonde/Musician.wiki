@@ -10,7 +10,7 @@ Some cool tips and tricks you can try to improve your experience with Musician.
 
 It's not natively implemented, but you can use a 3rd party software to emulate your PC keyboard with a MIDI keyboard.
 
-Follow [this tutorial](https://gist.github.com/LenweSaralonde/ea5d1312b264521e27734029d78df9f3) to learn how to achieve this.
+Follow [this tutorial](Play-live-using-a-MIDI-Keyboard) to learn how to achieve this.
 
 [![Live play with a MIDI keyboard](video/midi-keyboard-test.jpeg)](video/midi-keyboard-test.mp4)
 
