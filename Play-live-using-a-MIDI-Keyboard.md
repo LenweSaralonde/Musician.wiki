@@ -22,7 +22,7 @@ You can get a free licence if you send the devs a postcard :)
 
 ## Create preset for Bome MIDI Translator Pro
 
-Download the empty preset : [Musician empty preset.bmtp](attachments/Musician empty preset.bmtp)
+Download the empty preset : [Musician empty preset.bmtp](attachments/Musician%20empty%20preset.bmtp)
 
 All MIDI keyboard keys (C0 to C8) are mapped to the spacebar.
 
