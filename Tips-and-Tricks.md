@@ -1,3 +1,11 @@
+A few cool tricks you can try to improve your experience with Musician.
+- [Play live using a MIDI keyboard](#play-live-using-a-midi-keyboard)
+- [Character animation while playing music](#character-animation-while-playing-music)
+- [Synchronize and backup the songs  in MusicianList using a cloud service](#synchronize-and-backup-the-songs-in-musicianlist-using-a-cloud-service)
+- [Copy the songs saved in MusicianList from WoW Retail to WoW Classic](#copy-the-songs-saved-in-musicianlist-from-wow-retail-to-wow-classic)
+- [Live play percussions that are not available on the keyboard](#live-play-percussions-that-are-not-available-on-the-keyboard)
+- [Create sheet music items with Total RP Extended](#create-sheet-music-items-with-total-rp-extended)
+
 ## Play live using a MIDI keyboard
 
 It's not natively implemented, but you can use a 3rd party software to emulate your PC keyboard with a MIDI keyboard.
@@ -8,7 +16,7 @@ Follow [this tutorial](https://gist.github.com/LenweSaralonde/ea5d1312b264521e27
 
 ## Character animation while playing music
 
-You can use the toy (Blingtron's Circuit Design Tutorial)[https://www.wowhead.com/item=132518/blingtrons-circuit-design-tutorial] to make your character's hands move while playing, as if you were actually holding and playing an instrument.
+You can use the toy [Blingtron's Circuit Design Tutorial](https://www.wowhead.com/item=132518/blingtrons-circuit-design-tutorial) to make your character's hands move while playing, as if you were actually holding and playing an instrument.
 
 ![Character animation](img/hands-animation.gif)
 
@@ -18,7 +26,8 @@ You can still move when the toy is active.
 To start/stop playing with the item, you can use the following macro :
 ```/play
 /use Blingtron's Circuit Design Tutorial
-/use Didacticiel du dessin des circuits du Bling-o-tron```
+/use Didacticiel du dessin des circuits du Bling-o-tron
+```
 
 This macro works for both English and French versions. 
 
