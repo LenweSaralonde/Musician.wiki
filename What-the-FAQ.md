@@ -64,4 +64,4 @@ Be sure you run the latest version of the add-on. Check that the version number 
 ![Check version on MIDI import page](img/check-version.png)
 
 If you use the Twitch Client, it has a bug that sometimes incorrectly shows your add-ons as "up-to-date" while they're not.
-Head to [musician.lenwe.io](https://musician.lenwe.io/) to download the latest version and install it manually see [[How to update my add-on ?]] above.
+Head to [musician.lenwe.io](https://musician.lenwe.io/) to download the latest version and install it manually see [How to update my add-on ?](#how-to-update-my-add-on) above.
