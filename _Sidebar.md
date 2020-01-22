@@ -1,9 +1,9 @@
 **Table of contents**
-* [Discord server](https://discord.gg/ypfpGxK)
 * [User guide](../blob/master/README.md) ([FR](https://www.lenwe.info/guide-musician/))
-* [MusicianList](http://musicianlist.lenwe.io/)
 * [[What the FAQ]]
 * [[Tips and Tricks]]
 * [[Music producer guide]]
 * [[Technical design]]
 * [[API documentation]]
+
+[Discord](https://discord.gg/ypfpGxK) / [MusicianList](http://musicianlist.lenwe.io/) / [Patreon](https://musician.lenwe.io/patreon) / [Donate](https://musician.lenwe.io/paypal)
