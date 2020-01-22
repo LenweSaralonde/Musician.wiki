@@ -1,4 +1,4 @@
-A few cool tricks you can try to improve your experience with Musician.
+Some cool tips and tricks you can try to improve your experience with Musician.
 - [Play live using a MIDI keyboard](#play-live-using-a-midi-keyboard)
 - [Character animation while playing music](#character-animation-while-playing-music)
 - [Synchronize and backup the songs  in MusicianList using a cloud service](#synchronize-and-backup-the-songs-in-musicianlist-using-a-cloud-service)
