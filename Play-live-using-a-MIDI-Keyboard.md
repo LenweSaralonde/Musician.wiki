@@ -1,6 +1,8 @@
 As you may expect, there is no native support for MIDI keyboards in WoW.
 The trick is to use an external software that emulates keyboard keystrokes from a MIDI keyboard.
 
+[![Live play with a MIDI keyboard](video/midi-keyboard-test.jpeg)](video/midi-keyboard-test.mp4)
+
 ## Configure in-game keyboard
 
 The easiest solution is to create a patch using the **Horizontal > Chromatic** layout as it provides 44 keys (22 per layer).
