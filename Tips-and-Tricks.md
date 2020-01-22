@@ -33,7 +33,7 @@ This macro works for both English and French versions.
 
 If you play in another language, you should edit the item name in the `/use` command.
 
-## Synchronize and backup the songs  in MusicianList using a cloud service
+## Synchronize and backup the songs in MusicianList using a cloud service
 This is useful if you play on multiple computers (ie a desktop and a laptop) and want your song list to be automatically synchronized on both machines.
 
 [This tutorial](https://github.com/Total-RP/Total-RP-3/wiki/How-to-backup-and-synchronize-your-add-ons-settings-using-a-cloud-service) is for Total RP 3 but the steps are exactly the same for MusicianList and all your other add-ons.
