@@ -78,8 +78,7 @@
 ## Functions
 ### Main
 #### Musician.ImportSource
-Import song from encoded string
-Triggers SongImport* events
+Import song from encoded string. Triggers SongImport* events
 ```lua
 Musician.ImportSource(str)
 ```
