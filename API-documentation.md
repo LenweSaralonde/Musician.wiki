@@ -83,7 +83,7 @@ Import song from encoded string. Triggers SongImport* events
 Musician.ImportSource(str)
 ```
 **Arguments**
-* **str** (string)
+* **str** _(string)_
 
 #### Musician.MutePlayer
 Mute or unmute a player
@@ -91,8 +91,8 @@ Mute or unmute a player
 Musician.MutePlayer(playerName, isMuted)
 ```
 **Arguments**
-* **playerName** (string)
-* **isMuted** (boolean)
+* **playerName** _(string)_
+* **isMuted** _(boolean)_
 
 #### Musician.PlayerIsMuted
 Returns true if the player is muted
@@ -100,9 +100,9 @@ Returns true if the player is muted
 isMuted = Musician.PlayerIsMuted(playerName)
 ```
 **Arguments**
-* **playerName** (string)
+* **playerName** _(string)_
 **Returns**
-**isMuted** (boolean)
+**isMuted** _(boolean)_
 
 ### Communication
 #### Musician.Comm.CanBroadcast()
