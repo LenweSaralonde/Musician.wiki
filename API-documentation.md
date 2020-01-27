@@ -101,8 +101,9 @@ isMuted = Musician.PlayerIsMuted(playerName)
 ```
 **Arguments**
 * **playerName** _(string)_
+
 **Returns**
-**isMuted** _(boolean)_
+* **isMuted** _(boolean)_
 
 ### Communication
 #### Musician.Comm.CanBroadcast()
