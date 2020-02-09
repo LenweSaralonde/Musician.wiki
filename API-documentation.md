@@ -159,7 +159,7 @@ Musician.MutePlayer(playerName, isMuted)
 * **isMuted** _(boolean)_
 
 #### Musician.PlayerIsMuted
-Returns true if the player is muted
+Return true if the player is muted
 ```lua
 isMuted = Musician.PlayerIsMuted(playerName)
 ```
