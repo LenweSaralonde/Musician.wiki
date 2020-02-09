@@ -120,6 +120,7 @@
     + [Musician.Song:SetTrackMuted](#musiciansongsettrackmuted)
     + [Musician.Song:TrackIsMuted](#musiciansongtrackismuted)
     + [Musician.Song:SetTrackSolo](#musiciansongsettracksolo)
+  * [Musician.VolumeMeter](#musicianvolumemeter)
     + [Fields](#fields-1)
     + [Musician.VolumeMeter.create](#musicianvolumemetercreate)
     + [Musician.VolumeMeter:Reset](#musicianvolumemeterreset)
