@@ -4,17 +4,17 @@
     + [Musician.MutePlayer](#musicianmuteplayer)
     + [Musician.PlayerIsMuted](#musicianplayerismuted)
   * [Communication](#communication)
-    + [Musician.Comm.CanBroadcast()](#musiciancommcanbroadcast)
-    + [Musician.Comm.CanPlay()](#musiciancommcanplay)
-    + [Musician.Comm.PlaySong()](#musiciancommplaysong)
-    + [Musician.Comm.StopSong()](#musiciancommstopsong)
-    + [Musician.Comm.TogglePlaySong()](#musiciancommtoggleplaysong)
-    + [Musician.Comm.GetCurrentSongCrc32()](#musiciancommgetcurrentsongcrc32)
-    + [Musician.Comm.SetBandPlayReady(isReady)](#musiciancommsetbandplayready-isready-)
-    + [Musician.Comm.QueryBandReady()](#musiciancommquerybandready)
-    + [Musician.Comm.IsBandPlayReady()](#musiciancommisbandplayready)
-    + [Musician.Comm.PlaySongBand()](#musiciancommplaysongband)
-    + [Musician.Comm.StopSongBand()](#musiciancommstopsongband)
+    + [Musician.Comm.CanBroadcast](#musiciancommcanbroadcast)
+    + [Musician.Comm.CanPlay](#musiciancommcanplay)
+    + [Musician.Comm.PlaySong](#musiciancommplaysong)
+    + [Musician.Comm.StopSong](#musiciancommstopsong)
+    + [Musician.Comm.TogglePlaySong](#musiciancommtoggleplaysong)
+    + [Musician.Comm.GetCurrentSongCrc32](#musiciancommgetcurrentsongcrc32)
+    + [Musician.Comm.SetBandPlayReady](#musiciancommsetbandplayready)
+    + [Musician.Comm.QueryBandReady](#musiciancommquerybandready)
+    + [Musician.Comm.IsBandPlayReady](#musiciancommisbandplayready)
+    + [Musician.Comm.PlaySongBand](#musiciancommplaysongband)
+    + [Musician.Comm.StopSongBand](#musiciancommstopsongband)
   * [Registry](#registry)
     + [Musician.Registry.PlayerIsInLoadingRange(player)](#musicianregistryplayerisinloadingrange-player-)
     + [Musician.Registry.PlayerIsInRange(player)](#musicianregistryplayerisinrange-player-)
@@ -170,17 +170,101 @@ isMuted = Musician.PlayerIsMuted(playerName)
 * **isMuted** _(boolean)_
 
 ### Communication
-#### Musician.Comm.CanBroadcast()
-#### Musician.Comm.CanPlay()
-#### Musician.Comm.PlaySong()
-#### Musician.Comm.StopSong()
-#### Musician.Comm.TogglePlaySong()
-#### Musician.Comm.GetCurrentSongCrc32()
-#### Musician.Comm.SetBandPlayReady(isReady)
-#### Musician.Comm.QueryBandReady()
-#### Musician.Comm.IsBandPlayReady()
-#### Musician.Comm.PlaySongBand()
-#### Musician.Comm.StopSongBand()
+#### Musician.Comm.CanBroadcast
+Return true if the player can broadcast via the channel or the group chat
+```lua
+canBroadcast = Musician.Comm.CanBroadcast()
+```
+
+**Returns**
+* **canBroadcast** _(boolean)_
+
+#### Musician.Comm.CanPlay
+Return true if the player can play music
+```lua
+canPlay = Musician.Comm.CanPlay()
+```
+
+**Returns**
+* **canPlay** _(boolean)_
+
+#### Musician.Comm.PlaySong
+Play song
+```lua
+success = Musician.Comm.PlaySong()
+```
+
+**Returns**
+* **success** _(boolean)_
+
+#### Musician.Comm.StopSong
+Stop song
+```lua
+success = Musician.Comm.StopSong()
+```
+
+**Returns**
+* **success** _(boolean)_
+
+#### Musician.Comm.TogglePlaySong
+Toggle play song
+```lua
+Musician.Comm.TogglePlaySong()
+```
+
+#### Musician.Comm.GetCurrentSongCrc32
+Return current song CRC32
+```lua
+songCrc32 = Musician.Comm.GetCurrentSongCrc32()
+```
+
+**Returns**
+* **songCrc32** _(number)_
+
+#### Musician.Comm.SetBandPlayReady
+Set band play ready
+```lua
+success = Musician.Comm.SetBandPlayReady(isReady)
+```
+
+**Arguments**
+* **isReady** _(boolean)_
+
+**Returns**
+* **success** _(boolean)_
+
+#### Musician.Comm.QueryBandReady
+QueryBandReady
+```lua
+Musician.Comm.QueryBandReady()
+```
+
+#### Musician.Comm.IsBandPlayReady
+Indicates if the player is ready for band play
+```lua
+isBandPlayReady = Musician.Comm.IsBandPlayReady()
+```
+
+**Returns**
+* **isBandPlayReady** _(boolean)_
+
+#### Musician.Comm.PlaySongBand
+Play song as a band
+```lua
+success = Musician.Comm.PlaySongBand()
+```
+
+**Returns**
+* **success** _(boolean)_
+
+#### Musician.Comm.StopSongBand
+Stop song as a band
+```lua
+success = Musician.Comm.StopSongBand()
+```
+
+**Returns**
+* **success** _(boolean)_
 
 ### Registry
 #### Musician.Registry.PlayerIsInLoadingRange(player)
