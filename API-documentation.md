@@ -949,7 +949,7 @@ Musician.Utils.SetFontStringTextFixedSize(fontString, text)
 Fired at every screen refresh. OnUpdate functions can be attached to this event without needing to create a new frame.
 
 **Arguments**
-* **elapsed** __(number)__ Time in seconds since last frame
+* **elapsed __(number)__** Time in seconds since last frame
 
 ### Musician.Events.RegistryReady
 Fired when the player registry is ready to use.
@@ -958,88 +958,88 @@ Fired when the player registry is ready to use.
 Fired when the status of the communication channel has changed
 
 **Arguments**
-* **isConnected** __(boolean)__ True when connected to the channel
+* **isConnected __(boolean)__** True when connected to the channel
 
 ### Musician.Events.CommSendAction
 Fired when a communication action has been initiated
 
 **Arguments**
-* **action** __(string)__ Action name, from Musician.Comm.action
+* **action __(string)__** Action name, from Musician.Comm.action
 
 ### Musician.Events.CommSendActionComplete
 Fired when a communication action has been completed
 
 **Arguments**
-* **action** __(string)__ Action name, from Musician.Comm.action
+* **action __(string)__** Action name, from Musician.Comm.action
 
 ### Musician.Events.SongPlay
 Fired when a song starts playing
 
 **Arguments**
-* **song** __(Musician.Song)__
+* **song __(Musician.Song)__**
 
 ### Musician.Events.SongStop
 Fired when a song stops playing
 
 **Arguments**
-* **song** __(Musician.Song)__
+* **song __(Musician.Song)__**
 
 ### Musician.Events.SongChunk
 Fired when a song chunk has been received
 
 **Arguments**
-* **sender** __(string)__ Player name
-* **mode** __(number)__ Song mode (Musician.Song.MODE_DURATION or Musician.Song.MODE_LIVE)
-* **songId** __(number)__
-* **chunkDuration** __(number)__ in seconds
-* **playtimeLeft** __(number)__ in seconds
-* **posY** __(number)__ Player world position Y
-* **posX** __(number)__ Player world position X
-* **posZ** __(number)__ Player world position Z
-* **instanceID** __(number)__ Player instance ID
-* **guid** __(string)__ Player GUID
+* **sender __(string)__** Player name
+* **mode __(number)__** Song mode (Musician.Song.MODE_DURATION or Musician.Song.MODE_LIVE)
+* **songId __(number)__**
+* **chunkDuration __(number)__** in seconds
+* **playtimeLeft __(number)__** in seconds
+* **posY __(number)__** Player world position Y
+* **posX __(number)__** Player world position X
+* **posZ __(number)__** Player world position Z
+* **instanceID __(number)__** Player instance ID
+* **guid __(string)__** Player GUID
 
 ### Musician.Events.StreamStart
 Fired when a song starts streaming
 
 **Arguments**
-* **song** __(Musician.Song)__
+* **song __(Musician.Song)__**
 
 ### Musician.Events.StreamStop
 Fired when a song stops streaming
 
 **Arguments**
-* **song** __(Musician.Song)__
+* **song __(Musician.Song)__**
 
 ### Musician.Events.SongCursor
 Fired when the song cursor position has changed
 
 **Arguments**
-* **song** __(Musician.Song)__
+* **song __(Musician.Song)__**
 
 ### Musician.Events.SongInstrumentChange
 Fired when the instrument of a song track has changed in the song editor
 
 **Arguments**
-* **song** __(Musician.Song)__
-* **track** __(table)__ Track object of the song
-* **midiId** __(number)__ MIDI id of the instrument
+* **song __(Musician.Song)__**
+* **track __(table)__** Track object of the song
+* **midiId __(number)__** MIDI id of the instrument
 
 ### Musician.Events.NoteOn
 Fired when a song note starts playing and is audible
 
 **Arguments**
-* **song** __(Musician.Song)__
-* **track** __(table)__ Track object of the song
-* **key** __(number)__ MIDI key of the note
+* **song __(Musician.Song)__**
+* **track __(table)__** Track object of the song
+* **key __(number)__** MIDI key of the note
 
 ### Musician.Events.NoteOff
 Fired when a song note stops playing
 
 **Arguments**
-* **song** __(Musician.Song)__
-* **track** __(table)__ Track object of the song
-* **key** __(number)__ MIDI key of the note
+* **song __(Musician.Song)__**
+* **track __(table)__** Track object of the song
+* **key __(number)__** MIDI key of the note
 
 ### Musician.Events.VisualNoteOn
 Fired when a song note starts playing, even when it's not audible (track muted, note dropped due to low polyphony etc.)
@@ -1047,10 +1047,10 @@ Fired when a song note starts playing, even when it's not audible (track muted, 
 Used for visual feedback
 
 **Arguments**
-* **song** __(Musician.Song)__
-* **track** __(table)__ Track object of the song
-* **key** __(number)__ MIDI key of the note
-* **play** __(boolean)__ true when the note is audible
+* **song __(Musician.Song)__**
+* **track __(table)__** Track object of the song
+* **key __(number)__** MIDI key of the note
+* **play __(boolean)__** true when the note is audible
 
 ### Musician.Events.VisualNoteOff
 Fired when a song note stops playing, even when it was not audible (track muted, note dropped due to low polyphony etc.)
@@ -1058,40 +1058,40 @@ Fired when a song note stops playing, even when it was not audible (track muted,
 Used for visual feedback
 
 **Arguments**
-* **song** __(Musician.Song)__
-* **track** __(table)__ Track object of the song
-* **key** __(number)__ MIDI key of the note
+* **song __(Musician.Song)__**
+* **track __(table)__** Track object of the song
+* **key __(number)__** MIDI key of the note
 
 ### Musician.Events.LiveNoteOn
 Fired when a note on event is being sent in live mode
 
 **Arguments**
-* **key** __(number)__ MIDI key of the note
-* **layer** __(number)__ Keyboard layer from Musician.KEYBOARD_LAYER
-* **instrumentData** __(table)__ Instrument data from Musician.INSTRUMENTS
-* **isChordNote** __(boolean)__ true when note is a power chord
+* **key __(number)__** MIDI key of the note
+* **layer __(number)__** Keyboard layer from Musician.KEYBOARD_LAYER
+* **instrumentData __(table)__** Instrument data from Musician.INSTRUMENTS
+* **isChordNote __(boolean)__** true when note is a power chord
 
 ### Musician.Events.LiveNoteOff
 Fired when a note off event is being sent in live mode
 
 **Arguments**
-* **key** __(number)__ MIDI key of the note
-* **layer** __(number)__ Keyboard layer from Musician.KEYBOARD_LAYER
-* **isChordNote** __(boolean)__ true when note is a power chord
+* **key __(number)__** MIDI key of the note
+* **layer __(number)__** Keyboard layer from Musician.KEYBOARD_LAYER
+* **isChordNote __(boolean)__** true when note is a power chord
 
 ### Musician.Events.NoteDropped
 Fired when one or more note have been dropped due to a lack of polyphony during one frame while playing
 
 **Arguments**
-* **song** __(Musician.Song)__
-* **totalDrops** __(number)__ Total dropped notes since the song has been created
-* **drops** __(number)__ Number of notes dropped during the same frame
+* **song __(Musician.Song)__**
+* **totalDrops __(number)__** Total dropped notes since the song has been created
+* **drops __(number)__** Number of notes dropped during the same frame
 
 ### Musician.Events.PreloadingProgress
 Fired when the preloading process is making progress
 
 **Arguments**
-* **progress** __(number)__ Progression between 0 and 1
+* **progress __(number)__** Progression between 0 and 1
 
 ### Musician.Events.PreloadingComplete
 Fired when the preloading process is complete and all samples are now in disk cache
@@ -1100,32 +1100,32 @@ Fired when the preloading process is complete and all samples are now in disk ca
 Fired when the song importing process is starting
 
 **Arguments**
-* **song** __(Musician.Song)__
+* **song __(Musician.Song)__**
 
 ### Musician.Events.SongImportProgress
 Fired when the song importing process is making progress
 
 **Arguments**
-* **song** __(Musician.Song)__
-* **progress** __(number)__ Progression between 0 and 1
+* **song __(Musician.Song)__**
+* **progress __(number)__** Progression between 0 and 1
 
 ### Musician.Events.SongImportComplete
 Fired when the song importing process is complete, regardless if it failed or not
 
 **Arguments**
-* **song** __(Musician.Song)__
+* **song __(Musician.Song)__**
 
 ### Musician.Events.SongImportSucessful
 Fired when the song importing process is complete successfully
 
 **Arguments**
-* **song** __(Musician.Song)__
+* **song __(Musician.Song)__**
 
 ### Musician.Events.SongImportFailed
 Fired when the song importing process failed
 
 **Arguments**
-* **song** __(Musician.Song)__
+* **song __(Musician.Song)__**
 
 ### Musician.Events.SourceSongLoaded
 Fired when the source song Musician.sourceSong has been successfully loaded
@@ -1133,41 +1133,40 @@ Fired when the source song Musician.sourceSong has been successfully loaded
 ### Musician.Events.PromoEmote
 Fired when a "promo" emote has been received and filtered in the chat
 
-@param ... Other arguments provided by ChatFrame_AddMessageEventFilter() (languageName, channelName...)
-
 **Arguments**
-* **isPromoEmoteSuccessful** __(boolean)__ true if the music can be heard
-* **msg** __(string)__
-* **fullPlayerName** __(string)__
+* **isPromoEmoteSuccessful __(boolean)__** true if the music can be heard
+* **msg __(string)__**
+* **fullPlayerName __(string)__**
+* **... __(string)__** Other arguments provided by ChatFrame_AddMessageEventFilter() (languageName, channelName...)
 
 ### Musician.Events.Bandwidth
 Fired when bandwidth limit indicator has changed while streaming a song
 
 **Arguments**
-* **bandwidth** __(number)__ Equals to 0 when < Musician.BANDWIDTH_LIMIT_MIN and > 1 when exceeding Musician.BANDWIDTH_LIMIT_MAX
+* **bandwidth __(number)__** Equals to 0 when < Musician.BANDWIDTH_LIMIT_MIN and > 1 when exceeding Musician.BANDWIDTH_LIMIT_MAX
 
 ### Musician.Events.BandPlay
 Fired when a player of the party or raid starts playing a song as a band
 
 **Arguments**
-* **sender** __(string)__ Player name
-* **songCrc32** __(number)__ The song CRC32 that will play
+* **sender __(string)__** Player name
+* **songCrc32 __(number)__** The song CRC32 that will play
 
 ### Musician.Events.BandStop
 Fired when a player of the party or raid stops playing a song as a band
 
 **Arguments**
-* **sender** __(string)__ Player name
-* **songCrc32** __(number)__ The song CRC32 that will be stopped
+* **sender __(string)__** Player name
+* **songCrc32 __(number)__** The song CRC32 that will be stopped
 
 ### Musician.Events.BandPlayReady
 Fired when a player of the party or raid is ready (or no longer ready) for band play
 
 **Arguments**
-* **player** __(string)__ Player name
-* **songCrc32** __(number)__ The song CRC32 the player has loaded
-* **isReady** __(boolean)__ Player is ready when true
-* **eventPrefix** __(string)__ Message prefix from Musician.Comm.event
+* **player __(string)__** Player name
+* **songCrc32 __(number)__** The song CRC32 the player has loaded
+* **isReady __(boolean)__** Player is ready when true
+* **eventPrefix __(string)__** Message prefix from Musician.Comm.event
 
 ### Musician.Events.BandReadyPlayersUpdated
 Fired every time the list of players ready for band play should be updated
@@ -1176,5 +1175,6 @@ Fired every time the list of players ready for band play should be updated
 Fired when a player of the party or raid is synchronized (or no longer synchronized) for band play in live mode
 
 **Arguments**
-* **player** __(string)__ Player name
-* **isSynced** __(boolean)__
+* **player __(string)__** Player name
+* **isSynced __(boolean)__**
+
