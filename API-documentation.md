@@ -214,7 +214,7 @@ Musician.Utils.Print(msg)
 ```
 
 **Arguments**
-* **msg** __(string)__
+* **msg** _(string)_
 
 #### Musician.Utils.Debug
 Print debug stuff in the console
@@ -223,8 +223,8 @@ Musician.Utils.Debug(module, ...)
 ```
 
 **Arguments**
-* **module** __(string)__
-* **...** __(string)__
+* **module** _(string)_
+* **...** _(string)_
 
 #### Musician.Utils.PlaySoundFile
 Safely play a sound file, even if the sound file does not exist.
@@ -233,12 +233,12 @@ willPlay, soundHandle = Musician.Utils.PlaySoundFile(soundFile, channel)
 ```
 
 **Arguments**
-* **soundFile** __(string)__
-* **channel** __(string)__
+* **soundFile** _(string)_
+* **channel** _(string)_
 
 **Returns**
-* **willPlay** __(boolean)__
-* **soundHandle** __(int)__
+* **willPlay** _(boolean)_
+* **soundHandle** _(int)_
 
 #### Musician.Utils.PrintError
 Display an error message in the console
@@ -247,7 +247,7 @@ Musician.Utils.PrintError(msg)
 ```
 
 **Arguments**
-* **msg** __(string)__
+* **msg** _(string)_
 
 #### Musician.Utils.Error
 Display an error message in a popup
@@ -256,7 +256,7 @@ Musician.Utils.Error(msg)
 ```
 
 **Arguments**
-* **msg** __(string)__
+* **msg** _(string)_
 
 #### Musician.Utils.Popup
 Display a message in a popup
@@ -265,9 +265,9 @@ Musician.Utils.Popup(msg, callback, force)
 ```
 
 **Arguments**
-* **msg** __(string)__
-* **callback** __(function)__
-* **force** __(boolean)__
+* **msg** _(string)_
+* **callback** _(function)_
+* **force** _(boolean)_
 
 #### Musician.Utils.Highlight
 Highlight text
@@ -276,11 +276,11 @@ highlightedText = Musician.Utils.Highlight(text, color)
 ```
 
 **Arguments**
-* **text** __(string)__
-* **color** __(string|Color)__
+* **text** _(string)_
+* **color** _(string|Color)_
 
 **Returns**
-* **highlightedText** __(string)__
+* **highlightedText** _(string)_
 
 #### Musician.Utils.GetColorCode
 Get color code from RGB values
@@ -289,12 +289,12 @@ colorCode = Musician.Utils.GetColorCode(r, g, b)
 ```
 
 **Arguments**
-* **r** __(number)__ 0-1
-* **g** __(number)__ 0-1
-* **b** __(number)__ 0-1
+* **r** _(number)_ 0-1
+* **g** _(number)_ 0-1
+* **b** _(number)_ 0-1
 
 **Returns**
-* **colorCode** __(string)__
+* **colorCode** _(string)_
 
 #### Musician.Utils.FormatText
 Format text, adding highlights etc.
@@ -303,10 +303,10 @@ formattedText = Musician.Utils.FormatText(text)
 ```
 
 **Arguments**
-* **text** __(string)__
+* **text** _(string)_
 
 **Returns**
-* **formattedText** __(string)__
+* **formattedText** _(string)_
 
 #### Musician.Utils.GetLink
 Get hyperlink
@@ -315,12 +315,12 @@ link = Musician.Utils.GetLink(command, text, ...)
 ```
 
 **Arguments**
-* **command** __(string)__
-* **text** __(string)__
-* **...** __(string)__
+* **command** _(string)_
+* **text** _(string)_
+* **...** _(string)_
 
 **Returns**
-* **link** __(string)__
+* **link** _(string)_
 
 #### Musician.Utils.GetPlayerLink
 Get player hyperlink
@@ -329,10 +329,10 @@ playerLink = Musician.Utils.GetPlayerLink(player)
 ```
 
 **Arguments**
-* **player** __(string)__
+* **player** _(string)_
 
 **Returns**
-* **playerLink** __(string)__
+* **playerLink** _(string)_
 
 #### Musician.Utils.FormatPlayerName
 Get player name for display
@@ -341,10 +341,10 @@ formattedPlayerName = Musician.Utils.FormatPlayerName(player)
 ```
 
 **Arguments**
-* **player** __(string)__
+* **player** _(string)_
 
 **Returns**
-* **formattedPlayerName** __(string)__
+* **formattedPlayerName** _(string)_
 
 #### Musician.Utils.GetChatIcon
 Return the code to insert an icon in a chat message or a text string
@@ -353,13 +353,13 @@ chatIcon = Musician.Utils.GetChatIcon(path, r, g, b)
 ```
 
 **Arguments**
-* **path** __(string)__
-* **r** __(number)__ 0-1 __(optional)__
-* **g** __(number)__ 0-1 __(optional)__
-* **b** __(number)__ 0-1 __(optional)__
+* **path** _(string)_
+* **r** _(number)_ 0-1 _(optional)_
+* **g** _(number)_ 0-1 _(optional)_
+* **b** _(number)_ 0-1 _(optional)_
 
 **Returns**
-* **chatIcon** __(string)__
+* **chatIcon** _(string)_
 
 #### Musician.Utils.DisplayEmote
 Display a faked emote
@@ -368,9 +368,9 @@ Musician.Utils.DisplayEmote(player, playerGUID, message)
 ```
 
 **Arguments**
-* **player** __(string)__
-* **playerGUID** __(string)__
-* **message** __(string)__
+* **player** _(string)_
+* **playerGUID** _(string)_
+* **message** _(string)_
 
 #### Musician.Utils.RemoveChatMessage
 Remove a chat message by its line ID
@@ -379,7 +379,7 @@ Musician.Utils.RemoveChatMessage(lineID)
 ```
 
 **Arguments**
-* **lineID** __(int)__
+* **lineID** _(int)_
 
 #### Musician.Utils.NoteName
 Return the note name corresponding its MIDI key
@@ -388,10 +388,10 @@ name = Musician.Utils.NoteName(key)
 ```
 
 **Arguments**
-* **key** __(int)__ MIDI key index
+* **key** _(int)_ MIDI key index
 
 **Returns**
-* **name** __(string)__ from Musician.NOTE_NAMES
+* **name** _(string)_ from Musician.NOTE_NAMES
 
 #### Musician.Utils.NoteKey
 Return the MIDI key of the note name
@@ -400,10 +400,10 @@ key = Musician.Utils.NoteKey(noteName)
 ```
 
 **Arguments**
-* **noteName** __(string)__ from Musician.NOTE_NAMES
+* **noteName** _(string)_ from Musician.NOTE_NAMES
 
 **Returns**
-* **key** __(int)__
+* **key** _(int)_
 
 #### Musician.Utils.ReadBytes
 Read some bytes from a string and remove them
@@ -412,12 +412,12 @@ data, str = Musician.Utils.ReadBytes(str, bytes)
 ```
 
 **Arguments**
-* **str** __(string)__
-* **bytes** __(int)__
+* **str** _(string)_
+* **bytes** _(int)_
 
 **Returns**
-* **data** __(string)__ read bytes
-* **str** __(string)__ new string
+* **data** _(string)_ read bytes
+* **str** _(string)_ new string
 
 #### Musician.Utils.PackNumber
 Pack an integer number into a string
@@ -426,11 +426,11 @@ data = Musician.Utils.PackNumber(num, bytes)
 ```
 
 **Arguments**
-* **num** __(int)__ integer to pack
-* **bytes** __(int)__ number of bytes
+* **num** _(int)_ integer to pack
+* **bytes** _(int)_ number of bytes
 
 **Returns**
-* **data** __(string)__
+* **data** _(string)_
 
 #### Musician.Utils.UnpackNumber
 Unpack a string into an integer number
@@ -439,10 +439,10 @@ num = Musician.Utils.UnpackNumber(data)
 ```
 
 **Arguments**
-* **data** __(string)__
+* **data** _(string)_
 
 **Returns**
-* **num** __(int)__
+* **num** _(int)_
 
 #### Musician.Utils.Base64Decode
 Decode base 64 string
@@ -457,10 +457,10 @@ str = Musician.Utils.Base64Decode(data)
 ```
 
 **Arguments**
-* **data** __(string)__
+* **data** _(string)_
 
 **Returns**
-* **str** __(string)__
+* **str** _(string)_
 
 #### Musician.Utils.PackTime
 Pack a time or duration in seconds into a string
@@ -469,12 +469,12 @@ data = Musician.Utils.PackTime(seconds, bytes, fps)
 ```
 
 **Arguments**
-* **seconds** __(float)__
-* **bytes** __(int)__ Number of bytes
-* **fps** __(float)__ Precision in frames par second
+* **seconds** _(float)_
+* **bytes** _(int)_ Number of bytes
+* **fps** _(float)_ Precision in frames par second
 
 **Returns**
-* **data** __(string)__
+* **data** _(string)_
 
 #### Musician.Utils.UnpackTime
 Unpack a string into a time or duration in seconds
@@ -483,11 +483,11 @@ seconds = Musician.Utils.UnpackTime(data, fps)
 ```
 
 **Arguments**
-* **data** __(string)__
-* **fps** __(float)__ Precision in frames par second
+* **data** _(string)_
+* **fps** _(float)_ Precision in frames par second
 
 **Returns**
-* **seconds** __(float)__
+* **seconds** _(float)_
 
 #### Musician.Utils.PackPlayerGuid
 Pack player GUID into a 6-byte string
@@ -496,7 +496,7 @@ data = Musician.Utils.PackPlayerGuid()
 ```
 
 **Returns**
-* **data** __(string)__
+* **data** _(string)_
 
 #### Musician.Utils.UnpackPlayerGuid
 Unpack player GUID from string
@@ -505,10 +505,10 @@ guid = Musician.Utils.UnpackPlayerGuid(data)
 ```
 
 **Arguments**
-* **data** __(string)__
+* **data** _(string)_
 
 **Returns**
-* **guid** __(string)__
+* **guid** _(string)_
 
 #### Musician.Utils.PackPlayerPosition
 Pack player position into a 18-byte chunk string
@@ -517,7 +517,7 @@ data = Musician.Utils.PackPlayerPosition()
 ```
 
 **Returns**
-* **data** __(string)__
+* **data** _(string)_
 
 #### Musician.Utils.UnpackPlayerPosition
 Unpack player position from chunk string
@@ -526,14 +526,14 @@ posY, posX, posZ, instanceID, guid = Musician.Utils.UnpackPlayerPosition(str)
 ```
 
 **Arguments**
-* **str** __(string)__
+* **str** _(string)_
 
 **Returns**
-* **posY** __(number)__
-* **posX** __(number)__
-* **posZ** __(number)__
-* **instanceID** __(int)__
-* **guid** __(string)__
+* **posY** _(number)_
+* **posX** _(number)_
+* **posZ** _(number)_
+* **instanceID** _(int)_
+* **guid** _(string)_
 
 #### Musician.Utils.FromHex
 Convert hex string to string
@@ -542,10 +542,10 @@ str = Musician.Utils.FromHex(hex)
 ```
 
 **Arguments**
-* **hex** __(string)__
+* **hex** _(string)_
 
 **Returns**
-* **str** __(string)__
+* **str** _(string)_
 
 #### Musician.Utils.ToHex
 Convert string to hex string
@@ -554,10 +554,10 @@ hex = Musician.Utils.ToHex(str)
 ```
 
 **Arguments**
-* **str** __(string)__
+* **str** _(string)_
 
 **Returns**
-* **hex** __(string)__
+* **hex** _(string)_
 
 #### Musician.Utils.GetInstrumentName
 Return instrument name from its MIDI ID
@@ -566,11 +566,11 @@ instrumentName = Musician.Utils.GetInstrumentName(instrument, key)
 ```
 
 **Arguments**
-* **instrument** __(int)__
-* **key** __(int)__
+* **instrument** _(int)_
+* **key** _(int)_
 
 **Returns**
-* **instrumentName** __(string)__ used as key in Musician.INSTRUMENTS
+* **instrumentName** _(string)_ used as key in Musician.INSTRUMENTS
 
 #### Musician.Utils.GetSoundFile
 Get the path to a sound file for an instrument and a key.
@@ -583,13 +583,13 @@ filePath, instrumentData, soundFiles = Musician.Utils.GetSoundFile(instrument, k
 ```
 
 **Arguments**
-* **instrument** __(int)__ MIDI instrument index
-* **key** __(int)__ MIDI key
+* **instrument** _(int)_ MIDI instrument index
+* **key** _(int)_ MIDI key
 
 **Returns**
-* **filePath** __(string)__ file path to be played
-* **instrumentData** __(table)__ from Musician.INSTRUMENTS
-* **soundFiles** __(table)__ all suitable file paths for this instrument and note
+* **filePath** _(string)_ file path to be played
+* **instrumentData** _(table)_ from Musician.INSTRUMENTS
+* **soundFiles** _(table)_ all suitable file paths for this instrument and note
 
 #### Musician.Utils.SongIsPlaying
 Return true if a song is actually playing and is audible
@@ -598,7 +598,7 @@ isPlaying = Musician.Utils.SongIsPlaying()
 ```
 
 **Returns**
-* **isPlaying** __(boolean)__
+* **isPlaying** _(boolean)_
 
 #### Musician.Utils.MuteGameMusic
 Start or stop the actual game music if a song can actually be heard
@@ -607,7 +607,7 @@ Musician.Utils.MuteGameMusic(force)
 ```
 
 **Arguments**
-* **force** __(boolean)__
+* **force** _(boolean)_
 
 #### Musician.Utils.GetNormalizedRealmName
 Return the normalized realm name the player belongs to
@@ -618,7 +618,7 @@ realmName = Musician.Utils.GetNormalizedRealmName()
 ```
 
 **Returns**
-* **realmName** __(string)__
+* **realmName** _(string)_
 
 #### Musician.Utils.GetRealmLocale
 Return the short locale code of the realm the player belongs to
@@ -627,7 +627,7 @@ locale = Musician.Utils.GetRealmLocale()
 ```
 
 **Returns**
-* **locale** __(string)__ 'en', 'fr' etc.
+* **locale** _(string)_ 'en', 'fr' etc.
 
 #### Musician.Utils.NormalizePlayerName
 Return the normalized player name, including realm slug
@@ -636,10 +636,10 @@ normalizedPlayerName = Musician.Utils.NormalizePlayerName(playerName)
 ```
 
 **Arguments**
-* **playerName** __(string)__
+* **playerName** _(string)_
 
 **Returns**
-* **normalizedPlayerName** __(string)__
+* **normalizedPlayerName** _(string)_
 
 #### Musician.Utils.SimplePlayerName
 Return the simple player name, including the realm slug if needed
@@ -648,10 +648,10 @@ simpleName = Musician.Utils.SimplePlayerName(playerName)
 ```
 
 **Arguments**
-* **playerName** __(string)__
+* **playerName** _(string)_
 
 **Returns**
-* **simpleName** __(string)__
+* **simpleName** _(string)_
 
 #### Musician.Utils.PlayerRealm
 Return the player realm slug
@@ -660,10 +660,10 @@ realmSlug = Musician.Utils.PlayerRealm(playerName)
 ```
 
 **Arguments**
-* **playerName** __(string)__
+* **playerName** _(string)_
 
 **Returns**
-* **realmSlug** __(string)__
+* **realmSlug** _(string)_
 
 #### Musician.Utils.PlayerIsInGroup
 Return true if the player is in my party or raid
@@ -672,10 +672,10 @@ isInMyGroup = Musician.Utils.PlayerIsInGroup(playerName)
 ```
 
 **Arguments**
-* **playerName** __(string)__
+* **playerName** _(string)_
 
 **Returns**
-* **isInMyGroup** __(boolean)__
+* **isInMyGroup** _(boolean)_
 
 #### Musician.Utils.PlayerIsMyself
 Return true if the provided player name is myself
@@ -684,10 +684,10 @@ isMyself = Musician.Utils.PlayerIsMyself(playerName)
 ```
 
 **Arguments**
-* **playerName** __(string)__
+* **playerName** _(string)_
 
 **Returns**
-* **isMyself** __(boolean)__
+* **isMyself** _(boolean)_
 
 #### Musician.Utils.PlayerIsOnSameRealm
 Return true if the provided player name is on the same realm or connected realm as me
@@ -696,10 +696,10 @@ isOnSameRealm = Musician.Utils.PlayerIsOnSameRealm(playerName)
 ```
 
 **Arguments**
-* **playerName** __(string)__
+* **playerName** _(string)_
 
 **Returns**
-* **isOnSameRealm** __(boolean)__
+* **isOnSameRealm** _(boolean)_
 
 #### Musician.Utils.PlayerGuidIsVisible
 Return true if the player whose GUID is provided is visible (loaded) by the game client
@@ -708,10 +708,10 @@ isVisible = Musician.Utils.PlayerGuidIsVisible(guid)
 ```
 
 **Arguments**
-* **guid** __(string)__
+* **guid** _(string)_
 
 **Returns**
-* **isVisible** __(boolean)__
+* **isVisible** _(boolean)_
 
 #### Musician.Utils.GetPromoEmote
 Return the "Player is playing music" emote with promo message
@@ -720,7 +720,7 @@ promoEmote = Musician.Utils.GetPromoEmote()
 ```
 
 **Returns**
-* **promoEmote** __(string)__
+* **promoEmote** _(string)_
 
 #### Musician.Utils.HasPromoEmote
 Return true if the message contains the promo emote, in any language
@@ -729,11 +729,11 @@ hasPromoEmote, isFullPromoEmote = Musician.Utils.HasPromoEmote(message)
 ```
 
 **Arguments**
-* **message** __(string)__
+* **message** _(string)_
 
 **Returns**
-* **hasPromoEmote** __(boolean)__
-* **isFullPromoEmote** __(boolean)__ true if the emote contains the part invinting other players to install Musician
+* **hasPromoEmote** _(boolean)_
+* **isFullPromoEmote** _(boolean)_ true if the emote contains the part invinting other players to install Musician
 
 #### Musician.Utils.ResetFullPromoEmoteCooldown
 Mark the full promo emote as recently seen
@@ -760,7 +760,7 @@ version = Musician.Utils.GetVersionText()
 ```
 
 **Returns**
-* **version** __(string)__
+* **version** _(string)_
 
 #### Musician.Utils.VersionCompare
 Compare two version numbers
@@ -769,11 +769,11 @@ difference = Musician.Utils.VersionCompare(versionA, versionB)
 ```
 
 **Arguments**
-* **versionA** __(string)__
-* **versionB** __(string)__
+* **versionA** _(string)_
+* **versionB** _(string)_
 
 **Returns**
-* **difference** __(number)__ 0 if A = B, 1 if A > B, -1 if A < B
+* **difference** _(number)_ 0 if A = B, 1 if A > B, -1 if A < B
 
 #### Musician.Utils.PaddingZeros
 Add padding zeros
@@ -782,11 +782,11 @@ formattedNumber = Musician.Utils.PaddingZeros(number, zeros)
 ```
 
 **Arguments**
-* **number** __(int)__
-* **zeros** __(int)__
+* **number** _(int)_
+* **zeros** _(int)_
 
 **Returns**
-* **formattedNumber** __(string)__
+* **formattedNumber** _(string)_
 
 #### Musician.Utils.FormatTime
 Format time to mm:ss.ss format
@@ -795,11 +795,11 @@ formattedTime = Musician.Utils.FormatTime(time, simple)
 ```
 
 **Arguments**
-* **time** __(number)__
-* **simple** __(boolean)__
+* **time** _(number)_
+* **simple** _(boolean)_
 
 **Returns**
-* **formattedTime** __(string)__
+* **formattedTime** _(string)_
 
 #### Musician.Utils.ParseTime
 Parse time in seconds from mm:ss.ss format
@@ -808,10 +808,10 @@ seconds = Musician.Utils.ParseTime(timestamp)
 ```
 
 **Arguments**
-* **timestamp** __(string)__
+* **timestamp** _(string)_
 
 **Returns**
-* **seconds** __(number)__
+* **seconds** _(number)_
 
 #### Musician.Utils.GetInstrumentData
 Return instrument data for given MIDI key number
@@ -820,11 +820,11 @@ instrumentData = Musician.Utils.GetInstrumentData(instrumentName, key)
 ```
 
 **Arguments**
-* **instrumentName** __(string)__
-* **key** __(int)__ MIDI key number
+* **instrumentName** _(string)_
+* **key** _(int)_ MIDI key number
 
 **Returns**
-* **instrumentData** __(table)__ from Musician.INSTRUMENTS
+* **instrumentData** _(table)_ from Musician.INSTRUMENTS
 
 #### Musician.Utils.GetSampleId
 Return sample ID for note and instrument data
@@ -833,11 +833,11 @@ sampleId = Musician.Utils.GetSampleId(instrumentData, key)
 ```
 
 **Arguments**
-* **instrumentData** __(table)__ as returned by Musician.Utils.GetSoundFile()
-* **key** __(int)__ MIDI key number
+* **instrumentData** _(table)_ as returned by Musician.Utils.GetSoundFile()
+* **key** _(int)_ MIDI key number
 
 **Returns**
-* **sampleId** __(string)__
+* **sampleId** _(string)_
 
 #### Musician.Utils.PlayNote
 Start playing a note
@@ -848,13 +848,13 @@ willPlay, soundHandle, instrumentData = Musician.Utils.PlayNote(instrument, key)
 ```
 
 **Arguments**
-* **instrument** __(int)__ MIDI instrument
-* **key** __(int)__
+* **instrument** _(int)_ MIDI instrument
+* **key** _(int)_
 
 **Returns**
-* **willPlay** __(boolean)__
-* **soundHandle** __(int)__
-* **instrumentData** __(table)__ from Musician.INSTRUMENTS
+* **willPlay** _(boolean)_
+* **soundHandle** _(int)_
+* **instrumentData** _(table)_ from Musician.INSTRUMENTS
 
 #### Musician.Utils.PreloadNote
 Preload note
@@ -863,12 +863,12 @@ hasSample, preloadTime = Musician.Utils.PreloadNote(instrument, key)
 ```
 
 **Arguments**
-* **instrument** __(int)__
-* **key** __(int)__
+* **instrument** _(int)_
+* **key** _(int)_
 
 **Returns**
-* **hasSample** __(boolean)__
-* **preloadTime** __(number)__ in seconds
+* **hasSample** _(boolean)_
+* **preloadTime** _(number)_ in seconds
 
 #### Musician.Utils.DeepCopy
 Deep copy a table
@@ -879,10 +879,10 @@ copy = Musician.Utils.DeepCopy(orig)
 ```
 
 **Arguments**
-* **orig** __(table)__
+* **orig** _(table)_
 
 **Returns**
-* **copy** __(table)__
+* **copy** _(table)_
 
 #### Musician.Utils.DeepMerge
 Deep merge two tables
@@ -891,11 +891,11 @@ merged = Musician.Utils.DeepMerge(merged, orig)
 ```
 
 **Arguments**
-* **merged** __(table)__
-* **orig** __(table)__
+* **merged** _(table)_
+* **orig** _(table)_
 
 **Returns**
-* **merged** __(table)__
+* **merged** _(table)_
 
 #### Musician.Utils.FlipTable
 Flip a table
@@ -904,10 +904,10 @@ flipped = Musician.Utils.FlipTable(orig)
 ```
 
 **Arguments**
-* **orig** __(table)__
+* **orig** _(table)_
 
 **Returns**
-* **flipped** __(table)__
+* **flipped** _(table)_
 
 #### Musician.Utils.GetOs
 Return operating system name
@@ -916,7 +916,7 @@ os = Musician.Utils.GetOs()
 ```
 
 **Returns**
-* **os** __(string)__
+* **os** _(string)_
 
 #### Musician.Utils.EasyMenu
 Blizzard's EasyMenu using MSA_DropDownMenu
@@ -937,8 +937,8 @@ Musician.Utils.SetFontStringTextFixedSize(fontString, text)
 ```
 
 **Arguments**
-* **fontString** __(FontString)__
-* **text** __(string)__
+* **fontString** _(FontString)_
+* **text** _(string)_
 
 ## Classes
 ### Musician.Song
