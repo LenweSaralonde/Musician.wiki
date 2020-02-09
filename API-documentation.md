@@ -23,19 +23,19 @@
     + [Musician.Registry.PlayerIsRegistered](#musicianregistryplayerisregistered)
     + [Musician.Registry.PlayerIsRegisteredWithVersion](#musicianregistryplayerisregisteredwithversion)
   * [Live](#live)
-    + [Musician.Live.Enable(enabled)](#musicianliveenable-enabled-)
-    + [Musician.Live.IsEnabled()](#musicianliveisenabled)
-    + [Musician.Live.IsPlayingLive()](#musicianliveisplayinglive)
-    + [Musician.Live.CanStream()](#musicianlivecanstream)
-    + [Musician.Live.NoteOn(key, layer, instrument, isChordNote)](#musicianlivenoteon-key--layer--instrument--ischordnote-)
-    + [Musician.Live.NoteOff(key, layer, instrument, isChordNote)](#musicianlivenoteoff-key--layer--instrument--ischordnote-)
-    + [Musician.Live.AllNotesOff(onlyForLayer)](#musicianliveallnotesoff-onlyforlayer-)
-    + [Musician.Live.InsertNote(noteOn, key, layer, instrument)](#musicianliveinsertnote-noteon--key--layer--instrument-)
-    + [Musician.Live.IsBandSyncMode()](#musicianliveisbandsyncmode)
-    + [Musician.Live.SetBandSyncMode(enabled)](#musicianlivesetbandsyncmode-enabled-)
-    + [Musician.Live.ToggleBandSyncMode()](#musicianlivetogglebandsyncmode)
-    + [Musician.Live.IsPlayerSynced(player)](#musicianliveisplayersynced-player-)
-    + [Musician.Live.BandNote(noteOn, key, layer, instrument)](#musicianlivebandnote-noteon--key--layer--instrument-)
+    + [Musician.Live.Enable](#musicianliveenable)
+    + [Musician.Live.IsEnabled](#musicianliveisenabled)
+    + [Musician.Live.IsPlayingLive](#musicianliveisplayinglive)
+    + [Musician.Live.CanStream](#musicianlivecanstream)
+    + [Musician.Live.NoteOn](#musicianlivenoteon)
+    + [Musician.Live.NoteOff](#musicianlivenoteoff)
+    + [Musician.Live.AllNotesOff](#musicianliveallnotesoff)
+    + [Musician.Live.InsertNote](#musicianliveinsertnote)
+    + [Musician.Live.IsBandSyncMode](#musicianliveisbandsyncmode)
+    + [Musician.Live.SetBandSyncMode](#musicianlivesetbandsyncmode)
+    + [Musician.Live.ToggleBandSyncMode](#musicianlivetogglebandsyncmode)
+    + [Musician.Live.IsPlayerSynced](#musicianliveisplayersynced)
+    + [Musician.Live.BandNote](#musicianlivebandnote)
   * [Utility functions](#utility-functions)
     + [Musician.Utils.Print](#musicianutilsprint)
     + [Musician.Utils.Debug](#musicianutilsdebug)
@@ -334,19 +334,140 @@ isRegisteredWithVersion = Musician.Registry.PlayerIsRegisteredWithVersion(player
 * **isRegisteredWithVersion** _(boolean)_
 
 ### Live
-#### Musician.Live.Enable(enabled)
-#### Musician.Live.IsEnabled()
-#### Musician.Live.IsPlayingLive()
-#### Musician.Live.CanStream()
-#### Musician.Live.NoteOn(key, layer, instrument, isChordNote)
-#### Musician.Live.NoteOff(key, layer, instrument, isChordNote)
-#### Musician.Live.AllNotesOff(onlyForLayer)
-#### Musician.Live.InsertNote(noteOn, key, layer, instrument)
-#### Musician.Live.IsBandSyncMode()
-#### Musician.Live.SetBandSyncMode(enabled)
-#### Musician.Live.ToggleBandSyncMode()
-#### Musician.Live.IsPlayerSynced(player)
-#### Musician.Live.BandNote(noteOn, key, layer, instrument)
+#### Musician.Live.Enable
+Enable or disable live mode
+```lua
+Musician.Live.Enable(enabled)
+```
+
+**Arguments**
+* **enabled** _(boolean)_
+
+#### Musician.Live.IsEnabled
+Indicate whenever the live mode is enabled stream
+```lua
+isLiveEnabled = Musician.Live.IsEnabled()
+```
+
+**Returns**
+* **isLiveEnabled** _(boolean)_
+
+#### Musician.Live.IsPlayingLive
+Indicate whenever the player is playing live, regardless if in solo or live mode
+```lua
+isPlayingLive = Musician.Live.IsPlayingLive()
+```
+
+**Returns**
+* **isPlayingLive** _(boolean)_
+
+#### Musician.Live.CanStream
+Indicate whenever the live mode can stream
+```lua
+canStream = Musician.Live.CanStream()
+```
+
+**Returns**
+* **canStream** _(boolean)_
+
+#### Musician.Live.NoteOn
+Send note on
+```lua
+Musician.Live.NoteOn(key, layer, instrument, isChordNote)
+```
+
+**Arguments**
+* **key** _(int)_ MIDI key index
+* **layer** _(int)_
+* **instrument** _(int)_
+* **isChordNote** _(boolean)_
+
+#### Musician.Live.NoteOff
+Send note off
+```lua
+Musician.Live.NoteOff(key, layer, instrument, isChordNote)
+```
+
+**Arguments**
+* **key** _(int)_ MIDI key index
+* **layer** _(int)_
+* **instrument** _(int)_
+* **isChordNote** _(boolean)_
+
+#### Musician.Live.AllNotesOff
+Set all notes to off
+```lua
+Musician.Live.AllNotesOff(onlyForLayer)
+```
+
+**Arguments**
+* **onlyForLayer** _(int)_
+
+#### Musician.Live.InsertNote
+Send note
+```lua
+Musician.Live.InsertNote(noteOn, key, layer, instrument)
+```
+
+**Arguments**
+* **noteOn** _(boolean)_ Note on/off
+* **key** _(int)_ MIDI key index
+* **layer** _(int)_
+* **instrument** _(int)_
+
+#### Musician.Live.IsBandSyncMode
+Indicate if the player in band sync mode
+```lua
+isBandSyncMode = Musician.Live.IsBandSyncMode()
+```
+
+**Returns**
+* **isBandSyncMode** _(boolean)_
+
+#### Musician.Live.SetBandSyncMode
+Set band sync mode
+```lua
+success = Musician.Live.SetBandSyncMode(enabled)
+```
+
+**Arguments**
+* **enabled** _(boolean)_
+
+**Returns**
+* **success** _(boolean)_
+
+#### Musician.Live.ToggleBandSyncMode
+Set sync mode
+```lua
+Musician.Live.ToggleBandSyncMode(enabled)
+```
+
+**Arguments**
+* **enabled** _(boolean)_
+
+#### Musician.Live.IsPlayerSynced
+Indicate if the provided player is in band sync mode
+```lua
+isPlayerSynced = Musician.Live.IsPlayerSynced(player)
+```
+
+**Arguments**
+* **player** _(string)_
+
+**Returns**
+* **isPlayerSynced** _(boolean)_
+
+#### Musician.Live.BandNote
+Send note event in band mode
+```lua
+Musician.Live.BandNote(noteOn, key, layer, instrument)
+```
+
+**Arguments**
+* **noteOn** _(boolean)_
+* **key** _(int)_ MIDI key index
+* **layer** _(int)_
+* **instrument** _(int)_
 
 ### Utility functions
 
@@ -1320,3 +1441,4 @@ Fired when a player of the party or raid is synchronized (or no longer synchroni
 **Arguments**
 * **player** _(string)_ Player name
 * **isSynced** _(boolean)_
+
