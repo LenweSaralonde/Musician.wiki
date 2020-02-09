@@ -16,12 +16,12 @@
     + [Musician.Comm.PlaySongBand](#musiciancommplaysongband)
     + [Musician.Comm.StopSongBand](#musiciancommstopsongband)
   * [Registry](#registry)
-    + [Musician.Registry.PlayerIsInLoadingRange(player)](#musicianregistryplayerisinloadingrange-player-)
-    + [Musician.Registry.PlayerIsInRange(player)](#musicianregistryplayerisinrange-player-)
-    + [Musician.Registry.GetPlayerGUID(player)](#musicianregistrygetplayerguid-player-)
-    + [Musician.Registry.SendHello()](#musicianregistrysendhello)
-    + [Musician.Registry.PlayerIsRegistered(player)](#musicianregistryplayerisregistered-player-)
-    + [Musician.Registry.PlayerIsRegisteredWithVersion(player)](#musicianregistryplayerisregisteredwithversion-player-)
+    + [Musician.Registry.PlayerIsInLoadingRange](#musicianregistryplayerisinloadingrange)
+    + [Musician.Registry.PlayerIsInRange](#musicianregistryplayerisinrange)
+    + [Musician.Registry.GetPlayerGUID](#musicianregistrygetplayerguid)
+    + [Musician.Registry.SendHello](#musicianregistrysendhello)
+    + [Musician.Registry.PlayerIsRegistered](#musicianregistryplayerisregistered)
+    + [Musician.Registry.PlayerIsRegisteredWithVersion](#musicianregistryplayerisregisteredwithversion)
   * [Live](#live)
     + [Musician.Live.Enable(enabled)](#musicianliveenable-enabled-)
     + [Musician.Live.IsEnabled()](#musicianliveisenabled)
@@ -267,12 +267,71 @@ success = Musician.Comm.StopSongBand()
 * **success** _(boolean)_
 
 ### Registry
-#### Musician.Registry.PlayerIsInLoadingRange(player)
-#### Musician.Registry.PlayerIsInRange(player)
-#### Musician.Registry.GetPlayerGUID(player)
-#### Musician.Registry.SendHello()
-#### Musician.Registry.PlayerIsRegistered(player)
-#### Musician.Registry.PlayerIsRegisteredWithVersion(player)
+#### Musician.Registry.PlayerIsInLoadingRange
+Return true if the player is in loading range
+```lua
+isInLoadingRange = Musician.Registry.PlayerIsInLoadingRange(player)
+```
+
+**Arguments**
+* **player** _(string)_
+
+**Returns**
+* **isInLoadingRange** _(boolean)_
+
+#### Musician.Registry.PlayerIsInRange
+Return true if the player is in listening range
+```lua
+isInRange = Musician.Registry.PlayerIsInRange(player)
+```
+
+**Arguments**
+* **player** _(string)_
+
+**Returns**
+* **isInRange** _(boolean)_
+
+#### Musician.Registry.GetPlayerGUID
+Return player GUID
+```lua
+guid = Musician.Registry.GetPlayerGUID(player)
+```
+
+**Arguments**
+* **player** _(string)_
+
+**Returns**
+* **guid** _(string)_
+
+#### Musician.Registry.SendHello
+Send a Hello to the channel
+```lua
+Musician.Registry.SendHello()
+```
+
+#### Musician.Registry.PlayerIsRegistered
+Return true if this player has Musician
+```lua
+isRegistered = Musician.Registry.PlayerIsRegistered(player)
+```
+
+**Arguments**
+* **player** _(string)_
+
+**Returns**
+* **isRegistered** _(boolean)_
+
+#### Musician.Registry.PlayerIsRegisteredWithVersion
+Return true if this player has Musician with version number
+```lua
+isRegisteredWithVersion = Musician.Registry.PlayerIsRegisteredWithVersion(player)
+```
+
+**Arguments**
+* **player** _(string)_
+
+**Returns**
+* **isRegisteredWithVersion** _(boolean)_
 
 ### Live
 #### Musician.Live.Enable(enabled)
@@ -1261,4 +1320,3 @@ Fired when a player of the party or raid is synchronized (or no longer synchroni
 **Arguments**
 * **player** _(string)_ Player name
 * **isSynced** _(boolean)_
-
