@@ -102,6 +102,24 @@
     + [Musician.Utils.SetFontStringTextFixedSize](#musicianutilssetfontstringtextfixedsize)	
 - [Classes](#classes)
   * [Musician.Song](#musiciansong)
+    + [Fields](#fields)
+    + [Musician.Song.create](#musiciansongcreate)
+    + [Musician.Song:OnUpdate](#musiciansong-onupdate)
+    + [Musician.Song:GetId](#musiciansong-getid)
+    + [Musician.Song:Import](#musiciansong-import)
+    + [Musician.Song:Play](#musiciansong-play)
+    + [Musician.Song:Reset](#musiciansong-reset)
+    + [Musician.Song:Seek](#musiciansong-seek)
+    + [Musician.Song:Resume](#musiciansong-resume)
+    + [Musician.Song:Stop](#musiciansong-stop)
+    + [Musician.Song:IsPlaying](#musiciansong-isplaying)
+    + [Musician.Song:GetProgression](#musiciansong-getprogression)
+    + [Musician.Song:Stream](#musiciansong-stream)
+    + [Musician.Song:StopStreaming](#musiciansong-stopstreaming)
+    + [Musician.Song:Clone](#musiciansong-clone)
+    + [Musician.Song:SetTrackMuted](#musiciansong-settrackmuted)
+    + [Musician.Song:TrackIsMuted](#musiciansong-trackismuted)
+    + [Musician.Song:SetTrackSolo](#musiciansong-settracksolo)
   * [Musician.VolumeMeter](#musicianvolumemeter)
 - [Events](#events)
   * [Musician.Events.Frame](#musicianeventsframe)
@@ -1205,7 +1223,176 @@ Musician.Utils.SetFontStringTextFixedSize(fontString, text)
 * **text** _(string)_
 
 ## Classes
+
 ### Musician.Song
+
+Song class
+
+The [Musician.Song:OnUpdate](#musiciansongonupdate) member function of your song instance should be attached to a [Musician.Events.Frame](#musicianeventsframe) event in order to be able to play, stream and import.
+
+#### Fields
+* **id** _(int)_ Song ID, used for streaming
+* **crc32** _(int)_ CRC32 of imported song data
+* **tracks** _(table)_ Song tracks, including instrument and notes
+* **duration** _(float)_ Song duration in seconds
+* **name** _(string)_ Song title
+* **player** _(string)_ Player name, with realm slug
+* **notified** _(boolean)_ True when the notification for the song playing has been displayed
+* **playing** _(boolean)_ True when the song is playing
+* **streaming** _(boolean)_ True when the song is streaming
+* **importing** _(boolean)_ True when the song is being imported
+* **chunkDuration** _(number)_ Duration of a streaming chunk, in seconds
+* **mode** _(int)_ Song mode
+* **cropFrom** _(number)_ Play song from this position
+* **cropTo** _(number)_ Play song until this position
+* **cursor** _(number)_ Cursor position, in seconds
+* **soloTracks** _(int)_ Number of tracks in solo
+* **polyphony** _(int)_ Current polyphony
+* **drops** _(int)_ Dropped notes
+
+#### Musician.Song.create
+```lua
+Musician.Song.create()
+```
+
+#### Musician.Song:OnUpdate
+Main on frame update function
+```lua
+Musician.Song:OnUpdate(elapsed)
+```
+
+**Arguments**
+* **elapsed** _(number)_
+
+#### Musician.Song:GetId
+Return song ID
+```lua
+songId = Musician.Song:GetId()
+```
+
+**Returns**
+* **songId** _(int)_
+
+#### Musician.Song:Import
+Import song from a base 64 string
+```lua
+Musician.Song:Import(str, crop)
+```
+
+**Arguments**
+* **str** _(string)_
+* **crop** _(boolean)_
+
+#### Musician.Song:Play
+Play song
+```lua
+Musician.Song:Play(delay)
+```
+
+**Arguments**
+* **delay** _(number)_ Delay in seconds to wait before playing the song
+
+#### Musician.Song:Reset
+Reset song to initial position
+```lua
+Musician.Song:Reset()
+```
+
+#### Musician.Song:Seek
+Seek to position
+```lua
+Musician.Song:Seek(cursor)
+```
+
+**Arguments**
+* **cursor** _(number)_
+
+#### Musician.Song:Resume
+Resume a song playing
+```lua
+Musician.Song:Resume(eventSent)
+```
+
+**Arguments**
+* **eventSent** _(boolean)_
+
+#### Musician.Song:Stop
+Stop song
+```lua
+Musician.Song:Stop()
+```
+
+#### Musician.Song:IsPlaying
+Return true if the song is playing or about to be played (preloading).
+```lua
+isPlaying = Musician.Song:IsPlaying()
+```
+
+**Returns**
+* **isPlaying** _(boolean)_
+
+#### Musician.Song:GetProgression
+Return playing progression
+```lua
+progression = Musician.Song:GetProgression()
+```
+
+**Returns**
+* **progression** _(number)_
+
+#### Musician.Song:Stream
+Stream song
+```lua
+Musician.Song:Stream()
+```
+
+#### Musician.Song:StopStreaming
+Stop streaming song
+```lua
+Musician.Song:StopStreaming()
+```
+
+#### Musician.Song:Clone
+Clone song
+```lua
+song = Musician.Song:Clone()
+```
+
+**Returns**
+* **song** _(Musician.Song)_
+
+#### Musician.Song:SetTrackMuted
+Mute or unmute track
+```lua
+Musician.Song:SetTrackMuted(track, isMuted)
+```
+
+**Arguments**
+* **track** _(table)_
+* **isMuted** _(boolean)_
+
+#### Musician.Song:TrackIsMuted
+Return true if the track is muted
+```lua
+isMuted = Musician.Song:TrackIsMuted(track)
+```
+
+**Arguments**
+* **track** _(table)_
+
+**Returns**
+* **isMuted** _(boolean)_
+
+#### Musician.Song:SetTrackSolo
+Set/unset track solo
+```lua
+Musician.Song:SetTrackSolo(track, isSolo)
+```
+
+**Arguments**
+* **track** _(table)_
+* **isSolo** _(boolean)_
+
 ### Musician.VolumeMeter
 
 ## Events
