@@ -20,6 +20,26 @@ StopSound(soundHandle, fadeoutTime)
 Unfortunately, there is nothing more we can do with the WoW API. There is no way to change the volume, the panning, to set loop points or an envelope (except for the decay as explained above). Everything has to be pre-recorded in a sound file with a limited duration.
 
 ## Creating a sample library
+To be able to play music, we first need to create a sample library, with as much sound files as there are notes and instruments.
+
+This can be achieved by recording each individual note of each instrument but since it requires the help of an actual musician, a full recording setup and a lot of time, the easy way is to generate the samples out of virtual instruments using a DAW such as FL Studio.
+
+
+
+
+
+
+The maximum duration of each note is set to 6 seconds which covers 99% of the needs, without taking too much disk space. The note range start from the MIDI C0 (12 @ 16.3515 Hz) to C8 (108 @ 4186 Hz).
+
+A [MIDI file](https://github.com/LenweSaralonde/MusicianTools/blob/master/instrument-template/6-second-C0-C8.mid) containing all the notes is rendered using the virtual instrument we want to use in WoW into a single WAV file, that is then splitted into individual OGG files using [a Node.js script](https://github.com/LenweSaralonde/MusicianTools/tree/master/slicer) and [FFmpeg](https://www.ffmpeg.org/). 
+
+The slicer script also performs some normalization for each individual note sample file to ensure each instrument has a constant volume level, is loud enough to be properly heard in game among the other instruments and avoid clipping when many simultaneous notes are playing.
+
+The normalization settings usually applied are :
+* -10dB peak normalization for plucked instruments (harp, guitar etc.)
+* -20dB RMS normalization for continuous instruments (violin, flute, voice etc.)
+* -4dB peak normalization for drums (they need to be louder to preserve the dynamics)
+
 ## File caching
 ## MIDI converter
 ## Song import
