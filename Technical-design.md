@@ -36,10 +36,7 @@ The normalization settings usually applied are :
 * -4dB peak normalization for drums (they need to be louder to preserve the dynamics)
 
 ## File caching
-[Preloader](https://github.com/LenweSaralonde/Musician/blob/master/core/Musician.Preloader.lua) 
-[Preloader](../blob/master/core/Musician.Preloader.lua) 
-[Preloader](/blob/master/core/Musician.Preloader.lua) 
-[Preloader](blob/master/core/Musician.Preloader.lua) 
+[Preloader](../blob/master/core/Musician.Preloader.lua)
 
 ## MIDI converter
 ## Song import
