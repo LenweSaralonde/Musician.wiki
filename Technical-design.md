@@ -36,7 +36,17 @@ The normalization settings usually applied are :
 * -4dB peak normalization for drums (they need to be louder to preserve the dynamics)
 
 ## File caching
-[Preloader](../blob/master/core/Musician.Preloader.lua)
+Musician plays OGG files in time with the music using [PlaySoundFile](https://wow.gamepedia.com/API_PlaySoundFile). The main limitation of this function is it's synchronous: the entire WoW client process has to wait for the sound file to be loaded to continue.
+
+Loading a single sample file takes approximately 5 ms from an SSD but can take up to 30 ms from a 5400 RPM HDD. To avoid situations such as the game freezing while playing music, especially on computers running WoW from an HDD, the samples files should be preloaded in RAM.
+
+Operating systems such as Windows and macOS keep a copy of frequently accessed files in the unused portion of RAM: the [page cache](https://en.wikipedia.org/wiki/Page_cache). Loading a sample file that present in the page cache only takes a few microseconds which does not affect game performance at all.
+
+To ensure the sample files are already present the page cache while playing music, the [Preloader](../blob/master/core/Musician.Preloader.lua) first loads all the ~2000 samples when the player logs into the game (it just calls [PlaySoundFile](https://wow.gamepedia.com/API_PlaySoundFile) then [StopSound](https://wow.gamepedia.com/API_StopSound) right away so the sample file is loaded but is not actually played). The loading rate is calculated in real time to avoid FPS drop while loading for the first time after a cold start. If music starts playing during the process, the samples that have not been loaded yet will not play.
+
+When all the samples are loaded, the process starts again and keeps running over and over at a slower rate to ensure the OS keeps them inside the page cache.
+
+On computers having less RAM than recommended by Blizzard for WoW, some issues may occur if there is no enough free RAM to keep all the samples in page cache.
 
 ## MIDI converter
 ## Song import
