@@ -24,11 +24,6 @@ To be able to play music, we first need to create a sample library, with as much
 
 This can be achieved by recording each individual note of each instrument but since it requires the help of an actual musician, a full recording setup and a lot of time, the easy way is to generate the samples out of virtual instruments using a DAW such as FL Studio.
 
-
-
-
-
-
 The maximum duration of each note is set to 6 seconds which covers 99% of the needs, without taking too much disk space. The note range start from the MIDI C0 (12 @ 16.3515 Hz) to C8 (108 @ 4186 Hz).
 
 A [MIDI file](https://github.com/LenweSaralonde/MusicianTools/blob/master/instrument-template/6-second-C0-C8.mid) containing all the notes is rendered using the virtual instrument we want to use in WoW into a single WAV file, that is then splitted into individual OGG files using [a Node.js script](https://github.com/LenweSaralonde/MusicianTools/tree/master/slicer) and [FFmpeg](https://www.ffmpeg.org/). 
@@ -41,6 +36,11 @@ The normalization settings usually applied are :
 * -4dB peak normalization for drums (they need to be louder to preserve the dynamics)
 
 ## File caching
+[Preloader](https://github.com/LenweSaralonde/Musician/blob/master/core/Musician.Preloader.lua) 
+[Preloader](../blob/master/core/Musician.Preloader.lua) 
+[Preloader](/blob/master/core/Musician.Preloader.lua) 
+[Preloader](blob/master/core/Musician.Preloader.lua) 
+
 ## MIDI converter
 ## Song import
 ## Registry
