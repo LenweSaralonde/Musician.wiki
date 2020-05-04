@@ -3,6 +3,21 @@
     + [Musician.ImportSource](#musicianimportsource)
     + [Musician.MutePlayer](#musicianmuteplayer)
     + [Musician.PlayerIsMuted](#musicianplayerismuted)
+  * [Sampler](#sampler)
+    + [Musician.Sampler.Init](#musiciansamplerinit)
+    + [Musician.Sampler.NoteName](#musiciansamplernotename)
+    + [Musician.Sampler.NoteKey](#musiciansamplernotekey)
+    + [Musician.Sampler.GetInstrumentName](#musiciansamplergetinstrumentname)
+    + [Musician.Sampler.GetInstrumentData](#musiciansamplergetinstrumentdata)
+    + [Musician.Sampler.GetSoundFile](#musiciansamplergetsoundfile)
+    + [Musician.Sampler.PlayNote](#musiciansamplerplaynote)
+    + [Musician.Sampler.StopNote](#musiciansamplerstopnote)
+    + [Musician.Sampler.StopOldestNote](#musiciansamplerstopoldestnote)
+    + [Musician.Sampler.GetNoteData](#musiciansamplergetnotedata)
+    + [Musician.Sampler.GetSampleId](#musiciansamplergetsampleid)
+    + [Musician.Sampler.PlaySoundFile](#musiciansamplerplaysoundfile)
+    + [Musician.Sampler.SetMuted](#musiciansamplersetmuted)
+    + [Musician.Sampler.GetMuted](#musiciansamplergetmuted)
   * [Communication](#communication)
     + [Musician.Comm.CanBroadcast](#musiciancommcanbroadcast)
     + [Musician.Comm.CanPlay](#musiciancommcanplay)
@@ -39,7 +54,6 @@
   * [Utility functions](#utility-functions)
     + [Musician.Utils.Print](#musicianutilsprint)
     + [Musician.Utils.Debug](#musicianutilsdebug)
-    + [Musician.Utils.PlaySoundFile](#musicianutilsplaysoundfile)
     + [Musician.Utils.PrintError](#musicianutilsprinterror)
     + [Musician.Utils.Error](#musicianutilserror)
     + [Musician.Utils.Popup](#musicianutilspopup)
@@ -52,8 +66,6 @@
     + [Musician.Utils.GetChatIcon](#musicianutilsgetchaticon)
     + [Musician.Utils.DisplayEmote](#musicianutilsdisplayemote)
     + [Musician.Utils.RemoveChatMessage](#musicianutilsremovechatmessage)
-    + [Musician.Utils.NoteName](#musicianutilsnotename)
-    + [Musician.Utils.NoteKey](#musicianutilsnotekey)
     + [Musician.Utils.ReadBytes](#musicianutilsreadbytes)
     + [Musician.Utils.PackNumber](#musicianutilspacknumber)
     + [Musician.Utils.UnpackNumber](#musicianutilsunpacknumber)
@@ -66,8 +78,6 @@
     + [Musician.Utils.UnpackPlayerPosition](#musicianutilsunpackplayerposition)
     + [Musician.Utils.FromHex](#musicianutilsfromhex)
     + [Musician.Utils.ToHex](#musicianutilstohex)
-    + [Musician.Utils.GetInstrumentName](#musicianutilsgetinstrumentname)
-    + [Musician.Utils.GetSoundFile](#musicianutilsgetsoundfile)
     + [Musician.Utils.SongIsPlaying](#musicianutilssongisplaying)
     + [Musician.Utils.MuteGameMusic](#musicianutilsmutegamemusic)
     + [Musician.Utils.GetNormalizedRealmName](#musicianutilsgetnormalizedrealmname)
@@ -89,17 +99,13 @@
     + [Musician.Utils.PaddingZeros](#musicianutilspaddingzeros)
     + [Musician.Utils.FormatTime](#musicianutilsformattime)
     + [Musician.Utils.ParseTime](#musicianutilsparsetime)
-    + [Musician.Utils.GetInstrumentData](#musicianutilsgetinstrumentdata)
-    + [Musician.Utils.GetSampleId](#musicianutilsgetsampleid)
-    + [Musician.Utils.PlayNote](#musicianutilsplaynote)
-    + [Musician.Utils.PreloadNote](#musicianutilspreloadnote)
     + [Musician.Utils.DeepCopy](#musicianutilsdeepcopy)
     + [Musician.Utils.DeepMerge](#musicianutilsdeepmerge)
     + [Musician.Utils.FlipTable](#musicianutilsfliptable)
     + [Musician.Utils.GetOs](#musicianutilsgetos)
     + [Musician.Utils.EasyMenu](#musicianutilseasymenu)
     + [Musician.Utils.EasyMenu_Initialize](#musicianutilseasymenu-initialize)
-    + [Musician.Utils.SetFontStringTextFixedSize](#musicianutilssetfontstringtextfixedsize)	
+    + [Musician.Utils.SetFontStringTextFixedSize](#musicianutilssetfontstringtextfixedsize)
 - [Classes](#classes)
   * [Musician.Song](#musiciansong)
     + [Fields](#fields)
@@ -190,6 +196,172 @@ isMuted = Musician.PlayerIsMuted(playerName)
 ```
 **Arguments**
 * **playerName** _(string)_
+
+**Returns**
+* **isMuted** _(boolean)_
+
+### Sampler
+Sampler engine
+
+#### Musician.Sampler.Init
+Init sampler engine
+```lua
+Musician.Sampler.Init()
+```
+
+#### Musician.Sampler.NoteName
+Return the note name corresponding its MIDI key
+```lua
+name = Musician.Sampler.NoteName(key)
+```
+
+**Arguments**
+* **key** _(int)_ MIDI key index
+
+**Returns**
+* **name** _(string)_ from Musician.NOTE_NAMES
+
+#### Musician.Sampler.NoteKey
+Return the MIDI key of the note name
+```lua
+key = Musician.Sampler.NoteKey(noteName)
+```
+
+**Arguments**
+* **noteName** _(string)_ from Musician.NOTE_NAMES
+
+**Returns**
+* **key** _(int)_
+
+#### Musician.Sampler.GetInstrumentName
+Return instrument name from its MIDI ID and key number
+```lua
+instrumentName = Musician.Sampler.GetInstrumentName(instrument, key)
+```
+
+**Arguments**
+* **instrument** _(int)_
+* **key** _(int)_
+
+**Returns**
+* **instrumentName** _(string)_ used as key in Musician.INSTRUMENTS
+
+#### Musician.Sampler.GetInstrumentData
+Return instrument data for given MIDI key number
+```lua
+instrumentData = Musician.Sampler.GetInstrumentData(instrumentName, key)
+```
+
+**Arguments**
+* **instrumentName** _(string)_
+* **key** _(int)_ MIDI key number
+
+**Returns**
+* **instrumentData** _(table)_ from Musician.INSTRUMENTS
+
+#### Musician.Sampler.GetSoundFile
+Get the path to a sound file for an instrument and a key.
+
+Also returns the instrument data from Musician.INSTRUMENTS
+
+and all other suitable sound file paths for randomization.
+```lua
+filePath, instrumentData, soundFiles = Musician.Sampler.GetSoundFile(instrument, key)
+```
+
+**Arguments**
+* **instrument** _(int|string|table)_ MIDI instrument index, instrument name or instrument data
+* **key** _(int)_ MIDI key
+
+**Returns**
+* **filePath** _(string)_ file path to be played
+* **instrumentData** _(table)_ from Musician.INSTRUMENTS
+* **soundFiles** _(table)_ all suitable file paths for this instrument and note
+
+#### Musician.Sampler.PlayNote
+Start playing a note
+```lua
+noteHandle = Musician.Sampler.PlayNote(instrument, key, onPlay, onStop)
+```
+
+**Arguments**
+* **instrument** _(int|string|table)_ MIDI instrument index, instrument name or instrument data
+* **key** _(int)_ Note MIDI key
+* **onPlay** _(function)_ Called when the note audio starts playing. Args: noteHandle (int) _(optional)_
+* **onStop** _(function)_ Called when the note audio is stopped. Args: noteHandle (int), decay (number) _(optional)_
+
+**Returns**
+* **noteHandle** _(int)_
+
+#### Musician.Sampler.StopNote
+Stop playing note
+```lua
+Musician.Sampler.StopNote(handle, decay)
+```
+
+**Arguments**
+* **handle** _(int)_ The note handle returned by PlayNote()
+* **decay** _(number)_ Override instrument decay _(optional)_
+
+#### Musician.Sampler.StopOldestNote
+Stop playing the oldest note to release a polyphony slot
+```lua
+Musician.Sampler.StopOldestNote()
+```
+
+#### Musician.Sampler.GetNoteData
+Return note data
+```lua
+noteOnData = Musician.Sampler.GetNoteData(handle)
+```
+
+**Arguments**
+* **handle** _(int)_ The note handle returned by PlayNote()
+
+**Returns**
+* **noteOnData** _(table)_ Empty table if not valid
+
+#### Musician.Sampler.GetSampleId
+Return sample ID for note and instrument data
+```lua
+sampleId = Musician.Sampler.GetSampleId(instrumentData, key)
+```
+
+**Arguments**
+* **instrumentData** _(table)_ as returned by Musician.Sampler.GetInstrumentData()
+* **key** _(int)_ MIDI key number
+
+**Returns**
+* **sampleId** _(string)_
+
+#### Musician.Sampler.PlaySoundFile
+Safely play a sound file, even if the sound file does not exist.
+```lua
+willPlay, soundHandle = Musician.Sampler.PlaySoundFile(soundFile, channel)
+```
+
+**Arguments**
+* **soundFile** _(string)_
+* **channel** _(string)_
+
+**Returns**
+* **willPlay** _(boolean)_
+* **soundHandle** _(int)_
+
+#### Musician.Sampler.SetMuted
+Set global mute state
+```lua
+Musician.Sampler.SetMuted(isMuted)
+```
+
+**Arguments**
+* **isMuted** _(boolean)_
+
+#### Musician.Sampler.GetMuted
+Return global mute state
+```lua
+isMuted = Musician.Sampler.GetMuted()
+```
 
 **Returns**
 * **isMuted** _(boolean)_
@@ -515,20 +687,6 @@ Musician.Utils.Debug(module, ...)
 * **module** _(string)_
 * **...** _(string)_
 
-#### Musician.Utils.PlaySoundFile
-Safely play a sound file, even if the sound file does not exist.
-```lua
-willPlay, soundHandle = Musician.Utils.PlaySoundFile(soundFile, channel)
-```
-
-**Arguments**
-* **soundFile** _(string)_
-* **channel** _(string)_
-
-**Returns**
-* **willPlay** _(boolean)_
-* **soundHandle** _(int)_
-
 #### Musician.Utils.PrintError
 Display an error message in the console
 ```lua
@@ -670,30 +828,6 @@ Musician.Utils.RemoveChatMessage(lineID)
 **Arguments**
 * **lineID** _(int)_
 
-#### Musician.Utils.NoteName
-Return the note name corresponding its MIDI key
-```lua
-name = Musician.Utils.NoteName(key)
-```
-
-**Arguments**
-* **key** _(int)_ MIDI key index
-
-**Returns**
-* **name** _(string)_ from Musician.NOTE_NAMES
-
-#### Musician.Utils.NoteKey
-Return the MIDI key of the note name
-```lua
-key = Musician.Utils.NoteKey(noteName)
-```
-
-**Arguments**
-* **noteName** _(string)_ from Musician.NOTE_NAMES
-
-**Returns**
-* **key** _(int)_
-
 #### Musician.Utils.ReadBytes
 Read some bytes from a string and remove them
 ```lua
@@ -790,11 +924,11 @@ data = Musician.Utils.PackPlayerGuid()
 #### Musician.Utils.UnpackPlayerGuid
 Unpack player GUID from string
 ```lua
-guid = Musician.Utils.UnpackPlayerGuid(data)
+guid = Musician.Utils.UnpackPlayerGuid(str)
 ```
 
 **Arguments**
-* **data** _(string)_
+* **str** _(string)_
 
 **Returns**
 * **guid** _(string)_
@@ -847,38 +981,6 @@ hex = Musician.Utils.ToHex(str)
 
 **Returns**
 * **hex** _(string)_
-
-#### Musician.Utils.GetInstrumentName
-Return instrument name from its MIDI ID
-```lua
-instrumentName = Musician.Utils.GetInstrumentName(instrument, key)
-```
-
-**Arguments**
-* **instrument** _(int)_
-* **key** _(int)_
-
-**Returns**
-* **instrumentName** _(string)_ used as key in Musician.INSTRUMENTS
-
-#### Musician.Utils.GetSoundFile
-Get the path to a sound file for an instrument and a key.
-
-Also returns the instrument data from Musician.INSTRUMENTS
-
-and all other suitable sound file paths for randomization.
-```lua
-filePath, instrumentData, soundFiles = Musician.Utils.GetSoundFile(instrument, key)
-```
-
-**Arguments**
-* **instrument** _(int)_ MIDI instrument index
-* **key** _(int)_ MIDI key
-
-**Returns**
-* **filePath** _(string)_ file path to be played
-* **instrumentData** _(table)_ from Musician.INSTRUMENTS
-* **soundFiles** _(table)_ all suitable file paths for this instrument and note
 
 #### Musician.Utils.SongIsPlaying
 Return true if a song is actually playing and is audible
@@ -1101,63 +1203,6 @@ seconds = Musician.Utils.ParseTime(timestamp)
 
 **Returns**
 * **seconds** _(number)_
-
-#### Musician.Utils.GetInstrumentData
-Return instrument data for given MIDI key number
-```lua
-instrumentData = Musician.Utils.GetInstrumentData(instrumentName, key)
-```
-
-**Arguments**
-* **instrumentName** _(string)_
-* **key** _(int)_ MIDI key number
-
-**Returns**
-* **instrumentData** _(table)_ from Musician.INSTRUMENTS
-
-#### Musician.Utils.GetSampleId
-Return sample ID for note and instrument data
-```lua
-sampleId = Musician.Utils.GetSampleId(instrumentData, key)
-```
-
-**Arguments**
-* **instrumentData** _(table)_ as returned by Musician.Utils.GetSoundFile()
-* **key** _(int)_ MIDI key number
-
-**Returns**
-* **sampleId** _(string)_
-
-#### Musician.Utils.PlayNote
-Start playing a note
-
-Returns true if sound will actually be played, sound handle and instrument data
-```lua
-willPlay, soundHandle, instrumentData = Musician.Utils.PlayNote(instrument, key)
-```
-
-**Arguments**
-* **instrument** _(int)_ MIDI instrument
-* **key** _(int)_
-
-**Returns**
-* **willPlay** _(boolean)_
-* **soundHandle** _(int)_
-* **instrumentData** _(table)_ from Musician.INSTRUMENTS
-
-#### Musician.Utils.PreloadNote
-Preload note
-```lua
-hasSample, preloadTime = Musician.Utils.PreloadNote(instrument, key)
-```
-
-**Arguments**
-* **instrument** _(int)_
-* **key** _(int)_
-
-**Returns**
-* **hasSample** _(boolean)_
-* **preloadTime** _(number)_ in seconds
 
 #### Musician.Utils.DeepCopy
 Deep copy a table
