@@ -1,0 +1,152 @@
+Main module
+
+- [Functions](#functions)
+  * [Musician:OnInitialize](#musicianoninitialize)
+  * [Musician.AddModule](#musicianaddmodule)
+  * [Musician.GetCommands](#musiciangetcommands)
+  * [Musician.Help](#musicianhelp)
+  * [Musician.RunCommandLine](#musicianruncommandline)
+  * [Musician.StopPlayerSong](#musicianstopplayersong)
+  * [Musician.OnSongPlayed](#musicianonsongplayed)
+  * [Musician.ImportSource](#musicianimportsource)
+  * [Musician.OnSourceImportSuccessful](#musicianonsourceimportsuccessful)
+  * [Musician.OnSourceImportFailed](#musicianonsourceimportfailed)
+  * [Musician.OnUpdate](#musicianonupdate)
+  * [Musician.MutePlayer](#musicianmuteplayer)
+  * [Musician.PlayerIsMuted](#musicianplayerismuted)
+  * [Musician.SetupHooks](#musiciansetuphooks)
+  * [Musician.AddTipsAndTricks](#musicianaddtipsandtricks)
+  * [Musician.ShowTipsAndTricks](#musicianshowtipsandtricks)
+
+# Functions
+## Musician:OnInitialize
+OnInitialize
+```lua
+Musician:OnInitialize()
+```
+
+## Musician.AddModule
+Add a module
+```lua
+Musician.AddModule(moduleName)
+```
+**Arguments**
+* **moduleName** _(string)_
+
+## Musician.GetCommands
+Get command definitions
+```lua
+commands = Musician.GetCommands()
+```
+
+**Returns**
+* **commands** _(table)_
+
+## Musician.Help
+Display command-line help
+```lua
+Musician.Help()
+```
+
+## Musician.RunCommandLine
+Run command line
+```lua
+Musician.RunCommandLine(commandLine)
+```
+**Arguments**
+* **commandLine** _(string)_
+
+## Musician.StopPlayerSong
+Stop a song playing by a player
+```lua
+Musician.StopPlayerSong(playerName, remove)
+```
+**Arguments**
+* **playerName** _(string)_
+* **remove** _(boolean)_
+
+## Musician.OnSongPlayed
+Handle playing song
+```lua
+Musician.OnSongPlayed(event, song)
+```
+**Arguments**
+* **event** _(table)_
+* **song** _(Musician.Song)_
+
+## Musician.ImportSource
+Import song from encoded string
+```lua
+Musician.ImportSource(str)
+```
+**Arguments**
+* **str** _(string)_
+
+## Musician.OnSourceImportSuccessful
+Handle successful source import
+```lua
+Musician.OnSourceImportSuccessful(event, song, data)
+```
+**Arguments**
+* **event** _(string)_
+* **song** _(Musician.Song)_
+* **data** _(string)_
+
+## Musician.OnSourceImportFailed
+Handle failed source import
+```lua
+Musician.OnSourceImportFailed()
+```
+
+## Musician.OnUpdate
+Perform all on-frame actions
+```lua
+Musician.OnUpdate(frame, elapsed)
+```
+**Arguments**
+* **frame** _(Frame)_
+* **elapsed** _(number)_
+
+## Musician.MutePlayer
+Mute or unmute a player
+```lua
+Musician.MutePlayer(playerName, isMuted)
+```
+**Arguments**
+* **playerName** _(string)_
+* **isMuted** _(boolean)_
+
+## Musician.PlayerIsMuted
+Return true if the player is muted
+```lua
+isMuted = Musician.PlayerIsMuted(playerName)
+```
+**Arguments**
+* **playerName** _(string)_
+
+**Returns**
+* **isMuted** _(boolean)_
+
+## Musician.SetupHooks
+Setup hooks
+```lua
+Musician.SetupHooks()
+```
+
+## Musician.AddTipsAndTricks
+Add a tips and tricks callback
+```lua
+Musician.AddTipsAndTricks(callback, priority)
+```
+**Arguments**
+* **callback** _(function)_
+* **priority** _(boolean)_ If true, add the tip to the top of the list
+
+## Musician.ShowTipsAndTricks
+Show the first
+```lua
+Musician.ShowTipsAndTricks(callback)
+```
+**Arguments**
+* **callback** _(function)_
+

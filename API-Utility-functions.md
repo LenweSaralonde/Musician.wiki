@@ -1,0 +1,661 @@
+Utility functions
+
+- [Functions](#functions)
+  * [Musician.Utils.Print](#musicianutilsprint)
+  * [Musician.Utils.Debug](#musicianutilsdebug)
+  * [Musician.Utils.PrintError](#musicianutilsprinterror)
+  * [Musician.Utils.Error](#musicianutilserror)
+  * [Musician.Utils.Popup](#musicianutilspopup)
+  * [Musician.Utils.Highlight](#musicianutilshighlight)
+  * [Musician.Utils.GetColorCode](#musicianutilsgetcolorcode)
+  * [Musician.Utils.FormatText](#musicianutilsformattext)
+  * [Musician.Utils.GetLink](#musicianutilsgetlink)
+  * [Musician.Utils.GetPlayerLink](#musicianutilsgetplayerlink)
+  * [Musician.Utils.FormatPlayerName](#musicianutilsformatplayername)
+  * [Musician.Utils.GetChatIcon](#musicianutilsgetchaticon)
+  * [Musician.Utils.DisplayEmote](#musicianutilsdisplayemote)
+  * [Musician.Utils.RemoveChatMessage](#musicianutilsremovechatmessage)
+  * [Musician.Utils.ReadBytes](#musicianutilsreadbytes)
+  * [Musician.Utils.PackNumber](#musicianutilspacknumber)
+  * [Musician.Utils.UnpackNumber](#musicianutilsunpacknumber)
+  * [Musician.Utils.Base64Decode](#musicianutilsbase64decode)
+  * [Musician.Utils.PackTime](#musicianutilspacktime)
+  * [Musician.Utils.UnpackTime](#musicianutilsunpacktime)
+  * [Musician.Utils.PackPlayerGuid](#musicianutilspackplayerguid)
+  * [Musician.Utils.UnpackPlayerGuid](#musicianutilsunpackplayerguid)
+  * [Musician.Utils.PackPlayerPosition](#musicianutilspackplayerposition)
+  * [Musician.Utils.UnpackPlayerPosition](#musicianutilsunpackplayerposition)
+  * [Musician.Utils.FromHex](#musicianutilsfromhex)
+  * [Musician.Utils.ToHex](#musicianutilstohex)
+  * [Musician.Utils.SongIsPlaying](#musicianutilssongisplaying)
+  * [Musician.Utils.MuteGameMusic](#musicianutilsmutegamemusic)
+  * [Musician.Utils.GetNormalizedRealmName](#musicianutilsgetnormalizedrealmname)
+  * [Musician.Utils.GetRealmLocale](#musicianutilsgetrealmlocale)
+  * [Musician.Utils.NormalizePlayerName](#musicianutilsnormalizeplayername)
+  * [Musician.Utils.SimplePlayerName](#musicianutilssimpleplayername)
+  * [Musician.Utils.PlayerRealm](#musicianutilsplayerrealm)
+  * [Musician.Utils.PlayerIsInGroup](#musicianutilsplayerisingroup)
+  * [Musician.Utils.PlayerIsMyself](#musicianutilsplayerismyself)
+  * [Musician.Utils.PlayerIsOnSameRealm](#musicianutilsplayerisonsamerealm)
+  * [Musician.Utils.PlayerGuidIsVisible](#musicianutilsplayerguidisvisible)
+  * [Musician.Utils.GetPromoEmote](#musicianutilsgetpromoemote)
+  * [Musician.Utils.HasPromoEmote](#musicianutilshaspromoemote)
+  * [Musician.Utils.ResetFullPromoEmoteCooldown](#musicianutilsresetfullpromoemotecooldown)
+  * [Musician.Utils.OverrideNextFullPromoEmote](#musicianutilsoverridenextfullpromoemote)
+  * [Musician.Utils.SendPromoEmote](#musicianutilssendpromoemote)
+  * [Musician.Utils.GetVersionText](#musicianutilsgetversiontext)
+  * [Musician.Utils.VersionCompare](#musicianutilsversioncompare)
+  * [Musician.Utils.PaddingZeros](#musicianutilspaddingzeros)
+  * [Musician.Utils.FormatTime](#musicianutilsformattime)
+  * [Musician.Utils.ParseTime](#musicianutilsparsetime)
+  * [Musician.Utils.ShallowCopy](#musicianutilsshallowcopy)
+  * [Musician.Utils.DeepCopy](#musicianutilsdeepcopy)
+  * [Musician.Utils.DeepMerge](#musicianutilsdeepmerge)
+  * [Musician.Utils.FlipTable](#musicianutilsfliptable)
+  * [Musician.Utils.GetOs](#musicianutilsgetos)
+  * [Musician.Utils.EasyMenu](#musicianutilseasymenu)
+  * [Musician.Utils.EasyMenu_Initialize](#musicianutilseasymenu-initialize)
+  * [Musician.Utils.SetFontStringTextFixedSize](#musicianutilssetfontstringtextfixedsize)
+  * [Musician.Utils.GetByteReader](#musicianutilsgetbytereader)
+  * [Musician.Utils.ForEach](#musicianutilsforeach)
+
+# Functions
+## Musician.Utils.Print
+Display a message in the console
+```lua
+Musician.Utils.Print(msg)
+```
+**Arguments**
+* **msg** _(string)_
+
+## Musician.Utils.Debug
+Print debug stuff in the console
+```lua
+Musician.Utils.Debug(module, ...)
+```
+**Arguments**
+* **module** _(string)_
+* **...** _(string)_
+
+## Musician.Utils.PrintError
+Display an error message in the console
+```lua
+Musician.Utils.PrintError(msg)
+```
+**Arguments**
+* **msg** _(string)_
+
+## Musician.Utils.Error
+Display an error message in a popup
+```lua
+Musician.Utils.Error(msg)
+```
+**Arguments**
+* **msg** _(string)_
+
+## Musician.Utils.Popup
+Display a message in a popup
+```lua
+Musician.Utils.Popup(msg, callback, force)
+```
+**Arguments**
+* **msg** _(string)_
+* **callback** _(function)_
+* **force** _(boolean)_
+
+## Musician.Utils.Highlight
+Highlight text
+```lua
+highlightedText = Musician.Utils.Highlight(text, color)
+```
+**Arguments**
+* **text** _(string)_
+* **color** _(string|Color)_
+
+**Returns**
+* **highlightedText** _(string)_
+
+## Musician.Utils.GetColorCode
+Get color code from RGB values
+```lua
+colorCode = Musician.Utils.GetColorCode(r, g, b)
+```
+**Arguments**
+* **r** _(number)_ 0-1
+* **g** _(number)_ 0-1
+* **b** _(number)_ 0-1
+
+**Returns**
+* **colorCode** _(string)_
+
+## Musician.Utils.FormatText
+Format text, adding highlights etc.
+```lua
+formattedText = Musician.Utils.FormatText(text)
+```
+**Arguments**
+* **text** _(string)_
+
+**Returns**
+* **formattedText** _(string)_
+
+## Musician.Utils.GetLink
+Get hyperlink
+```lua
+link = Musician.Utils.GetLink(command, text, ...)
+```
+**Arguments**
+* **command** _(string)_
+* **text** _(string)_
+* **...** _(string)_
+
+**Returns**
+* **link** _(string)_
+
+## Musician.Utils.GetPlayerLink
+Get player hyperlink
+```lua
+playerLink = Musician.Utils.GetPlayerLink(player)
+```
+**Arguments**
+* **player** _(string)_
+
+**Returns**
+* **playerLink** _(string)_
+
+## Musician.Utils.FormatPlayerName
+Get player name for display
+```lua
+formattedPlayerName = Musician.Utils.FormatPlayerName(player)
+```
+**Arguments**
+* **player** _(string)_
+
+**Returns**
+* **formattedPlayerName** _(string)_
+
+## Musician.Utils.GetChatIcon
+Return the code to insert an icon in a chat message or a text string
+```lua
+chatIcon = Musician.Utils.GetChatIcon(path, r, g, b)
+```
+**Arguments**
+* **path** _(string)_
+* **r** _(number)_ 0-1 _(default=0)
+* **g** _(number)_ 0-1 _(default=0)
+* **b** _(number)_ 0-1 _(default=0)
+
+**Returns**
+* **chatIcon** _(string)_
+
+## Musician.Utils.DisplayEmote
+Display a faked emote
+```lua
+Musician.Utils.DisplayEmote(player, playerGUID, message)
+```
+**Arguments**
+* **player** _(string)_
+* **playerGUID** _(string)_
+* **message** _(string)_
+
+## Musician.Utils.RemoveChatMessage
+Remove a chat message by its line ID
+```lua
+Musician.Utils.RemoveChatMessage(lineID)
+```
+**Arguments**
+* **lineID** _(int)_
+
+## Musician.Utils.ReadBytes
+Read some bytes from a string and remove them
+```lua
+data, str = Musician.Utils.ReadBytes(str, bytes)
+```
+**Arguments**
+* **str** _(string)_
+* **bytes** _(int)_
+
+**Returns**
+* **data** _(string)_ read bytes
+* **str** _(string)_ new string
+
+## Musician.Utils.PackNumber
+Pack an integer number into a string
+```lua
+data = Musician.Utils.PackNumber(num, bytes)
+```
+**Arguments**
+* **num** _(int)_ integer to pack
+* **bytes** _(int)_ number of bytes
+
+**Returns**
+* **data** _(string)_
+
+## Musician.Utils.UnpackNumber
+Unpack a string into an integer number
+```lua
+num = Musician.Utils.UnpackNumber(data)
+```
+**Arguments**
+* **data** _(string)_
+
+**Returns**
+* **num** _(int)_
+
+## Musician.Utils.Base64Decode
+Decode base 64 string
+
+Lua 5.1+ base64 v3.0 (c) 2009 by Alex Kloss <alexthkloss@web.de>
+
+licensed under the terms of the LGPL2
+
+http://lua-users.org/wiki/BaseSixtyFour
+```lua
+str = Musician.Utils.Base64Decode(data)
+```
+**Arguments**
+* **data** _(string)_
+
+**Returns**
+* **str** _(string)_
+
+## Musician.Utils.PackTime
+Pack a time or duration in seconds into a string
+```lua
+data = Musician.Utils.PackTime(seconds, bytes, fps)
+```
+**Arguments**
+* **seconds** _(float)_
+* **bytes** _(int)_ Number of bytes
+* **fps** _(float)_ Precision in frames par second
+
+**Returns**
+* **data** _(string)_
+
+## Musician.Utils.UnpackTime
+Unpack a string into a time or duration in seconds
+```lua
+seconds = Musician.Utils.UnpackTime(data, fps)
+```
+**Arguments**
+* **data** _(string)_
+* **fps** _(float)_ Precision in frames par second
+
+**Returns**
+* **seconds** _(float)_
+
+## Musician.Utils.PackPlayerGuid
+Pack player GUID into a 6-byte string
+```lua
+data = Musician.Utils.PackPlayerGuid()
+```
+
+**Returns**
+* **data** _(string)_
+
+## Musician.Utils.UnpackPlayerGuid
+Unpack player GUID from string
+```lua
+guid = Musician.Utils.UnpackPlayerGuid(str)
+```
+**Arguments**
+* **str** _(string)_
+
+**Returns**
+* **guid** _(string)_
+
+## Musician.Utils.PackPlayerPosition
+Pack player position into a 18-byte chunk string
+```lua
+data = Musician.Utils.PackPlayerPosition()
+```
+
+**Returns**
+* **data** _(string)_
+
+## Musician.Utils.UnpackPlayerPosition
+Unpack player position from chunk string
+```lua
+posY, posX, posZ, instanceID, guid = Musician.Utils.UnpackPlayerPosition(str)
+```
+**Arguments**
+* **str** _(string)_
+
+**Returns**
+* **posY** _(number)_
+* **posX** _(number)_
+* **posZ** _(number)_
+* **instanceID** _(int)_
+* **guid** _(string)_
+
+## Musician.Utils.FromHex
+Convert hex string to string
+```lua
+str = Musician.Utils.FromHex(hex)
+```
+**Arguments**
+* **hex** _(string)_
+
+**Returns**
+* **str** _(string)_
+
+## Musician.Utils.ToHex
+Convert string to hex string
+```lua
+hex = Musician.Utils.ToHex(str)
+```
+**Arguments**
+* **str** _(string)_
+
+**Returns**
+* **hex** _(string)_
+
+## Musician.Utils.SongIsPlaying
+Return true if a song is actually playing and is audible
+```lua
+isPlaying = Musician.Utils.SongIsPlaying()
+```
+
+**Returns**
+* **isPlaying** _(boolean)_
+
+## Musician.Utils.MuteGameMusic
+Start or stop the actual game music if a song can actually be heard
+```lua
+Musician.Utils.MuteGameMusic(force)
+```
+**Arguments**
+* **force** _(boolean)_
+
+## Musician.Utils.GetNormalizedRealmName
+Return the normalized realm name the player belongs to
+
+Safer than the standard GetNormalizedRealmName() that may return nil sometimes
+```lua
+realmName = Musician.Utils.GetNormalizedRealmName()
+```
+
+**Returns**
+* **realmName** _(string)_
+
+## Musician.Utils.GetRealmLocale
+Return the short locale code of the realm the player belongs to
+```lua
+locale = Musician.Utils.GetRealmLocale()
+```
+
+**Returns**
+* **locale** _(string)_ 'en', 'fr' etc.
+
+## Musician.Utils.NormalizePlayerName
+Return the normalized player name, including realm slug
+```lua
+normalizedPlayerName = Musician.Utils.NormalizePlayerName(playerName)
+```
+**Arguments**
+* **playerName** _(string)_
+
+**Returns**
+* **normalizedPlayerName** _(string)_
+
+## Musician.Utils.SimplePlayerName
+Return the simple player name, including the realm slug if needed
+```lua
+simpleName = Musician.Utils.SimplePlayerName(playerName)
+```
+**Arguments**
+* **playerName** _(string)_
+
+**Returns**
+* **simpleName** _(string)_
+
+## Musician.Utils.PlayerRealm
+Return the player realm slug
+```lua
+realmSlug = Musician.Utils.PlayerRealm(playerName)
+```
+**Arguments**
+* **playerName** _(string)_
+
+**Returns**
+* **realmSlug** _(string)_
+
+## Musician.Utils.PlayerIsInGroup
+Return true if the player is in my party or raid
+```lua
+isInMyGroup = Musician.Utils.PlayerIsInGroup(playerName)
+```
+**Arguments**
+* **playerName** _(string)_
+
+**Returns**
+* **isInMyGroup** _(boolean)_
+
+## Musician.Utils.PlayerIsMyself
+Return true if the provided player name is myself
+```lua
+isMyself = Musician.Utils.PlayerIsMyself(playerName)
+```
+**Arguments**
+* **playerName** _(string)_
+
+**Returns**
+* **isMyself** _(boolean)_
+
+## Musician.Utils.PlayerIsOnSameRealm
+Return true if the provided player name is on the same realm or connected realm as me
+```lua
+isOnSameRealm = Musician.Utils.PlayerIsOnSameRealm(playerName)
+```
+**Arguments**
+* **playerName** _(string)_
+
+**Returns**
+* **isOnSameRealm** _(boolean)_
+
+## Musician.Utils.PlayerGuidIsVisible
+Return true if the player whose GUID is provided is visible (loaded) by the game client
+```lua
+isVisible = Musician.Utils.PlayerGuidIsVisible(guid)
+```
+**Arguments**
+* **guid** _(string)_
+
+**Returns**
+* **isVisible** _(boolean)_
+
+## Musician.Utils.GetPromoEmote
+Return the "Player is playing music" emote with promo message
+```lua
+promoEmote = Musician.Utils.GetPromoEmote()
+```
+
+**Returns**
+* **promoEmote** _(string)_
+
+## Musician.Utils.HasPromoEmote
+Return true if the message contains the promo emote, in any language
+```lua
+hasPromoEmote, isFullPromoEmote = Musician.Utils.HasPromoEmote(message)
+```
+**Arguments**
+* **message** _(string)_
+
+**Returns**
+* **hasPromoEmote** _(boolean)_
+* **isFullPromoEmote** _(boolean)_ true if the emote contains the part invinting other players to install Musician
+
+## Musician.Utils.ResetFullPromoEmoteCooldown
+Mark the full promo emote as recently seen
+```lua
+Musician.Utils.ResetFullPromoEmoteCooldown()
+```
+
+## Musician.Utils.OverrideNextFullPromoEmote
+Override the next full promo emote
+```lua
+Musician.Utils.OverrideNextFullPromoEmote()
+```
+
+## Musician.Utils.SendPromoEmote
+Send the "Player is playing music" emote with promo message
+```lua
+Musician.Utils.SendPromoEmote()
+```
+
+## Musician.Utils.GetVersionText
+Return the current version as text for the end user
+```lua
+version = Musician.Utils.GetVersionText()
+```
+
+**Returns**
+* **version** _(string)_
+
+## Musician.Utils.VersionCompare
+Compare two version numbers
+```lua
+difference = Musician.Utils.VersionCompare(versionA, versionB)
+```
+**Arguments**
+* **versionA** _(string)_
+* **versionB** _(string)_
+
+**Returns**
+* **difference** _(number)_ 0 if A = B, 1 if A > B, -1 if A < B
+
+## Musician.Utils.PaddingZeros
+Add padding zeros
+```lua
+formattedNumber = Musician.Utils.PaddingZeros(number, zeros)
+```
+**Arguments**
+* **number** _(int)_
+* **zeros** _(int)_
+
+**Returns**
+* **formattedNumber** _(string)_
+
+## Musician.Utils.FormatTime
+Format time to mm:ss.ss format
+```lua
+formattedTime = Musician.Utils.FormatTime(time, simple)
+```
+**Arguments**
+* **time** _(number)_
+* **simple** _(boolean)_
+
+**Returns**
+* **formattedTime** _(string)_
+
+## Musician.Utils.ParseTime
+Parse time in seconds from mm:ss.ss format
+```lua
+seconds = Musician.Utils.ParseTime(timestamp)
+```
+**Arguments**
+* **timestamp** _(string)_
+
+**Returns**
+* **seconds** _(number)_
+
+## Musician.Utils.ShallowCopy
+Shallow copy a table
+
+http://lua-users.org/wiki/CopyTable
+```lua
+copy = Musician.Utils.ShallowCopy(orig)
+```
+**Arguments**
+* **orig** _(table)_
+
+**Returns**
+* **copy** _(table)_
+
+## Musician.Utils.DeepCopy
+Deep copy a table
+
+http://lua-users.org/wiki/CopyTable
+```lua
+copy = Musician.Utils.DeepCopy(orig)
+```
+**Arguments**
+* **orig** _(table)_
+
+**Returns**
+* **copy** _(table)_
+
+## Musician.Utils.DeepMerge
+Deep merge two tables
+```lua
+merged = Musician.Utils.DeepMerge(merged, orig)
+```
+**Arguments**
+* **merged** _(table)_
+* **orig** _(table)_
+
+**Returns**
+* **merged** _(table)_
+
+## Musician.Utils.FlipTable
+Flip a table
+```lua
+flipped = Musician.Utils.FlipTable(orig)
+```
+**Arguments**
+* **orig** _(table)_
+
+**Returns**
+* **flipped** _(table)_
+
+## Musician.Utils.GetOs
+Return operating system name
+```lua
+os = Musician.Utils.GetOs()
+```
+
+**Returns**
+* **os** _(string)_
+
+## Musician.Utils.EasyMenu
+Blizzard's EasyMenu using MSA_DropDownMenu
+```lua
+Musician.Utils.EasyMenu()
+```
+
+## Musician.Utils.EasyMenu_Initialize
+Blizzard's EasyMenu_Initialize using MSA_DropDownMenu
+```lua
+Musician.Utils.EasyMenu_Initialize()
+```
+
+## Musician.Utils.SetFontStringTextFixedSize
+Set text to a FontString element ensuring the visual text size is respected
+```lua
+Musician.Utils.SetFontStringTextFixedSize(fontString, text)
+```
+**Arguments**
+* **fontString** _(FontString)_
+* **text** _(string)_
+
+## Musician.Utils.GetByteReader
+Return a byte reader function for provided data string
+```lua
+readBytes = Musician.Utils.GetByteReader(data, err)
+```
+**Arguments**
+* **data** _(string)_
+* **err** _(string)_ Error to be returned in case of reading error
+
+**Returns**
+* **readBytes** _(function)_
+
+## Musician.Utils.ForEach
+Call function for each item of the provided table
+```lua
+Musician.Utils.ForEach(list, func)
+```
+**Arguments**
+* **list** _(table)_
+* **func** _(function)_ Takes 3 arguments: value, key and the provided table.
+

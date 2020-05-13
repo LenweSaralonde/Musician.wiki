@@ -1,0 +1,242 @@
+- [Musician.Events.Frame](#musicianeventsframe)
+- [Musician.Events.RegistryReady](#musicianeventsregistryready)
+- [Musician.Events.CommChannelUpdate](#musicianeventscommchannelupdate)
+- [Musician.Events.CommSendAction](#musicianeventscommsendaction)
+- [Musician.Events.CommSendActionComplete](#musicianeventscommsendactioncomplete)
+- [Musician.Events.SongPlay](#musicianeventssongplay)
+- [Musician.Events.SongStop](#musicianeventssongstop)
+- [Musician.Events.SongChunk](#musicianeventssongchunk)
+- [Musician.Events.StreamStart](#musicianeventsstreamstart)
+- [Musician.Events.StreamStop](#musicianeventsstreamstop)
+- [Musician.Events.SongCursor](#musicianeventssongcursor)
+- [Musician.Events.SongInstrumentChange](#musicianeventssonginstrumentchange)
+- [Musician.Events.NoteOn](#musicianeventsnoteon)
+- [Musician.Events.NoteOff](#musicianeventsnoteoff)
+- [Musician.Events.VisualNoteOn](#musicianeventsvisualnoteon)
+- [Musician.Events.VisualNoteOff](#musicianeventsvisualnoteoff)
+- [Musician.Events.LiveNoteOn](#musicianeventslivenoteon)
+- [Musician.Events.LiveNoteOff](#musicianeventslivenoteoff)
+- [Musician.Events.LiveModeChange](#musicianeventslivemodechange)
+- [Musician.Events.NoteDropped](#musicianeventsnotedropped)
+- [Musician.Events.PreloadingProgress](#musicianeventspreloadingprogress)
+- [Musician.Events.PreloadingComplete](#musicianeventspreloadingcomplete)
+- [Musician.Events.SongImportStart](#musicianeventssongimportstart)
+- [Musician.Events.SongImportProgress](#musicianeventssongimportprogress)
+- [Musician.Events.SongImportComplete](#musicianeventssongimportcomplete)
+- [Musician.Events.SongImportSucessful](#musicianeventssongimportsucessful)
+- [Musician.Events.SongImportFailed](#musicianeventssongimportfailed)
+- [Musician.Events.SourceSongLoaded](#musicianeventssourcesongloaded)
+- [Musician.Events.PromoEmote](#musicianeventspromoemote)
+- [Musician.Events.Bandwidth](#musicianeventsbandwidth)
+- [Musician.Events.BandPlay](#musicianeventsbandplay)
+- [Musician.Events.BandStop](#musicianeventsbandstop)
+- [Musician.Events.BandPlayReady](#musicianeventsbandplayready)
+- [Musician.Events.BandReadyPlayersUpdated](#musicianeventsbandreadyplayersupdated)
+- [Musician.Events.LiveBandSync](#musicianeventslivebandsync)
+
+# Musician.Events.Frame
+Fired at every screen refresh. OnUpdate functions can be attached to this event without needing to create a new frame.
+
+**Arguments**
+* **elapsed** _(number)_ Time in seconds since last frame
+# Musician.Events.RegistryReady
+Fired when the player registry is ready to use.
+# Musician.Events.CommChannelUpdate
+Fired when the status of the communication channel has changed
+
+**Arguments**
+* **isConnected** _(boolean)_ True when connected to the channel
+# Musician.Events.CommSendAction
+Fired when a communication action has been initiated
+
+**Arguments**
+* **action** _(string)_ Action name, from Musician.Comm.action
+# Musician.Events.CommSendActionComplete
+Fired when a communication action has been completed
+
+**Arguments**
+* **action** _(string)_ Action name, from Musician.Comm.action
+# Musician.Events.SongPlay
+Fired when a song starts playing
+
+**Arguments**
+* **song** _(Musician.Song)_
+# Musician.Events.SongStop
+Fired when a song stops playing
+
+**Arguments**
+* **song** _(Musician.Song)_
+# Musician.Events.SongChunk
+Fired when a song chunk has been received
+
+**Arguments**
+* **sender** _(string)_ Player name
+* **mode** _(number)_ Song mode (Musician.Song.MODE_DURATION or Musician.Song.MODE_LIVE)
+* **songId** _(number)_
+* **chunkDuration** _(number)_ in seconds
+* **playtimeLeft** _(number)_ in seconds
+* **posY** _(number)_ Player world position Y
+* **posX** _(number)_ Player world position X
+* **posZ** _(number)_ Player world position Z
+* **instanceID** _(number)_ Player instance ID
+* **guid** _(string)_ Player GUID
+# Musician.Events.StreamStart
+Fired when a song starts streaming
+
+**Arguments**
+* **song** _(Musician.Song)_
+# Musician.Events.StreamStop
+Fired when a song stops streaming
+
+**Arguments**
+* **song** _(Musician.Song)_
+# Musician.Events.SongCursor
+Fired when the song cursor position has changed
+
+**Arguments**
+* **song** _(Musician.Song)_
+# Musician.Events.SongInstrumentChange
+Fired when the instrument of a song track has changed in the song editor
+
+**Arguments**
+* **song** _(Musician.Song)_
+* **track** _(table)_ Track object of the song
+* **midiId** _(number)_ MIDI id of the instrument
+# Musician.Events.NoteOn
+Fired when a song note starts playing and is audible
+
+**Arguments**
+* **song** _(Musician.Song)_
+* **track** _(table)_ Track object of the song
+* **key** _(number)_ MIDI key of the note
+# Musician.Events.NoteOff
+Fired when a song note stops playing
+
+**Arguments**
+* **song** _(Musician.Song)_
+* **track** _(table)_ Track object of the song
+* **key** _(number)_ MIDI key of the note
+# Musician.Events.VisualNoteOn
+Fired when a song note starts playing, even when it's not audible (track muted, note dropped due to low polyphony etc.)
+
+Used for visual feedback
+
+**Arguments**
+* **song** _(Musician.Song)_
+* **track** _(table)_ Track object of the song
+* **key** _(number)_ MIDI key of the note
+* **play** _(boolean)_ true when the note is audible
+# Musician.Events.VisualNoteOff
+Fired when a song note stops playing, even when it was not audible (track muted, note dropped due to low polyphony etc.)
+
+Used for visual feedback
+
+**Arguments**
+* **song** _(Musician.Song)_
+* **track** _(table)_ Track object of the song
+* **key** _(number)_ MIDI key of the note
+# Musician.Events.LiveNoteOn
+Fired when a note on event is being sent in live mode
+
+**Arguments**
+* **key** _(number)_ MIDI key of the note
+* **layer** _(number)_ Keyboard layer from Musician.KEYBOARD_LAYER
+* **instrumentData** _(table)_ Instrument data from Musician.INSTRUMENTS
+* **isChordNote** _(boolean)_ true when note is a power chord
+# Musician.Events.LiveNoteOff
+Fired when a note off event is being sent in live mode
+
+**Arguments**
+* **key** _(number)_ MIDI key of the note
+* **layer** _(number)_ Keyboard layer from Musician.KEYBOARD_LAYER
+* **isChordNote** _(boolean)_ true when note is a power chord
+# Musician.Events.LiveModeChange
+Fired when the live mode state is changed, by user's action or any other event that affects the live mode.
+# Musician.Events.NoteDropped
+Fired when one or more note have been dropped due to a lack of polyphony during one frame while playing
+
+**Arguments**
+* **song** _(Musician.Song)_
+* **totalDrops** _(number)_ Total dropped notes since the song has been created
+* **drops** _(number)_ Number of notes dropped during the same frame
+# Musician.Events.PreloadingProgress
+Fired when the preloading process is making progress
+
+**Arguments**
+* **progress** _(number)_ Progression between 0 and 1
+# Musician.Events.PreloadingComplete
+Fired when the preloading process is complete and all samples are now in disk cache
+# Musician.Events.SongImportStart
+Fired when the song importing process is starting
+
+**Arguments**
+* **song** _(Musician.Song)_
+# Musician.Events.SongImportProgress
+Fired when the song importing process is making progress
+
+**Arguments**
+* **song** _(Musician.Song)_
+* **progress** _(number)_ Progression between 0 and 1
+# Musician.Events.SongImportComplete
+Fired when the song importing process is complete, regardless if it failed or not
+
+**Arguments**
+* **song** _(Musician.Song)_
+# Musician.Events.SongImportSucessful
+Fired when the song importing process is complete successfully
+
+**Arguments**
+* **song** _(Musician.Song)_
+* **data** _(string)_ Raw binary song data
+# Musician.Events.SongImportFailed
+Fired when the song importing process failed
+
+**Arguments**
+* **song** _(Musician.Song)_
+# Musician.Events.SourceSongLoaded
+Fired when the source song Musician.sourceSong has been successfully loaded
+
+**Arguments**
+* **song** _(Musician.Song)_
+* **data** _(string)_ Raw binary song data
+# Musician.Events.PromoEmote
+Fired when a "promo" emote has been received and filtered in the chat
+
+**Arguments**
+* **isPromoEmoteSuccessful** _(boolean)_ true if the music can be heard
+* **msg** _(string)_
+* **fullPlayerName** _(string)_
+* **...** _(string)_ Other arguments provided by ChatFrame_AddMessageEventFilter() (languageName, channelName...)
+# Musician.Events.Bandwidth
+Fired when bandwidth limit indicator has changed while streaming a song
+
+**Arguments**
+* **bandwidth** _(number)_ Equals to 0 when < Musician.BANDWIDTH_LIMIT_MIN and > 1 when exceeding Musician.BANDWIDTH_LIMIT_MAX
+# Musician.Events.BandPlay
+Fired when a player of the party or raid starts playing a song as a band
+
+**Arguments**
+* **sender** _(string)_ Player name
+* **songCrc32** _(number)_ The song CRC32 that will play
+# Musician.Events.BandStop
+Fired when a player of the party or raid stops playing a song as a band
+
+**Arguments**
+* **sender** _(string)_ Player name
+* **songCrc32** _(number)_ The song CRC32 that will be stopped
+# Musician.Events.BandPlayReady
+Fired when a player of the party or raid is ready (or no longer ready) for band play
+
+**Arguments**
+* **player** _(string)_ Player name
+* **songCrc32** _(number)_ The song CRC32 the player has loaded
+* **isReady** _(boolean)_ Player is ready when true
+* **eventPrefix** _(string)_ Message prefix from Musician.Comm.event
+# Musician.Events.BandReadyPlayersUpdated
+Fired every time the list of players ready for band play should be updated
+# Musician.Events.LiveBandSync
+Fired when a player of the party or raid is synchronized (or no longer synchronized) for band play in live mode
+
+**Arguments**
+* **player** _(string)_ Player name
+* **isSynced** _(boolean)_
