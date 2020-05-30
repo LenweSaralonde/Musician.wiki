@@ -8,11 +8,9 @@ Some cool tips and tricks you can try to improve your experience with Musician.
 
 ## Play live using a MIDI keyboard
 
-It's not natively implemented, but you can use a 3rd party software to emulate your PC keyboard with a MIDI keyboard.
+Playing live with a MIDI keyboard can be achieved very easily using a combination of third party software and the extra module [Musician MIDI](https://musician.lenwe.io/midi). Check out [Musician MIDI](https://musician.lenwe.io/midi) to learn more.
 
-Follow [this tutorial](Play-live-using-a-MIDI-Keyboard) to learn how to achieve this.
-
-[![Live play with a MIDI keyboard](video/midi-keyboard-test.jpeg)](https://youtu.be/FWOUyOMQJIk)
+![Live play with a MIDI keyboard](video/midi-keyboard-test.jpeg)
 
 ## Character animation while playing music
 
@@ -29,7 +27,7 @@ To start/stop playing with the item, you can use the following macro :
 /use Didacticiel du dessin des circuits du Bling-o-tron
 ```
 
-This macro works for both English and French versions. 
+This macro works for both English and French versions.
 
 If you play in another language, you should edit the item name in the `/use` command.
 
