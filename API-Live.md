@@ -41,7 +41,7 @@ Musician.Live.Enable(enabled)
 * **enabled** _(boolean)_
 
 ## Musician.Live.IsEnabled
-Indicate whenever the live mode is enabled stream
+Indicate whenever the live mode is enabled
 ```lua
 isLiveEnabled = Musician.Live.IsEnabled()
 ```
