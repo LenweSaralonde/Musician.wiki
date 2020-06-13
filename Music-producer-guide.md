@@ -1,5 +1,13 @@
-# Create music for Musician
+- [Create music for Musician](#create-music-for-musician)
+  * [General MIDI support](#general-midi-support)
+  * [Limitations](#limitations)
+  * [Use Musician's instruments in music software](#use-musician-s-instruments-in-music-software)
+- [Play live](#play-live)
+- [Available instruments](#available-instruments)
+  * [Melodic instruments](#melodic-instruments)
+  * [Percussions](#percussions)
 
+# Create music for Musician
 You can compose your own music for Musician using any MIDI software / hardware able to produce a standard MIDI file. 
 
 ## General MIDI support
