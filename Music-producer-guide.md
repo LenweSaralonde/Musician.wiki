@@ -1,18 +1,26 @@
 # Create music for Musician
 
-You can compose music for Musician using any MIDI software / hardware able to produce a standard MIDI file. However, there are some limitations to take into account :
-* All notes play with the same volume, regardless to the velocity, pan and volume control.
-* The polyphony is very limited, avoid playing more than 12 notes simultaneously.
-* No pitch bend. Pitch control changes will be converted into slided "autotuned" notes by the add-on.
+You can compose your own music for Musician using any MIDI software / hardware able to produce a standard MIDI file. 
+
+## General MIDI support
+* All notes from C0 (12) to C8 (108) will play (others are just ignored).
+* General MIDI instruments that are not implemented in the add-on (see the list below) will be substituted by another one. For example, the hammered dulcimer substitutes to piano, lute to guitars etc. Check [Musician.MidiMapping.lua](https://github.com/LenweSaralonde/Musician/blob/master/constants/Musician.MidiMapping.lua) to learn more.
+* Tracks with program (instrument) change events will be splitted into one separate track per instrument.
 * The sustain pedal control change is supported.
 
-## Available instruments
+## Limitations
+There are some limitations to take into account :
+* All notes play with the same volume, regardless to the velocity, panning and channel volume information.
+* The polyphony is very limited, avoid playing more than 12 notes simultaneously.
+* No pitch bend. Pitch control changes will be converted into slided "autotuned" notes by the add-on.
 
-### Melodic instruments
+# Available instruments
+
+## Melodic instruments
 * **Lute** _(24 Acoustic guitar)_ - Renaissance lute. Plays nice for medieval songs but also for classical guitar pieces.
 * **Recorder** _(74)_ - Set of 4 renaissance recorders: bass, tenor, alto and soprano
 * **Celtic harp** _(46)_
-* **Hammered dulcimer** _(15)_
+* **Hammered dulcimer** _(15)_ - Ancestor of the piano
 * **Bagpipe** _(109)_
 * **Accordion** _(22)_
 * **Fiddle** _(110)_ - Cheap 19<sup>th</sup> century violin [bought in the street](https://www.youtube.com/watch?v=xxhOi1TTc54). Sounds closer to a street musician instrument than a concert one.
@@ -28,7 +36,7 @@ You can compose music for Musician using any MIDI software / hardware able to pr
 * **Clean Guitar** _(27)_
 * **Bass guitar** _(33 Fingered bass)_
 
-### Percussions
+## Percussions
 * **Traditional percussion set** _(drum kit 0)_ - Collection of traditional percussions including frame drums (bodhrán), tambourines (riq), shakers, djembe etc.
 * **Standard drum set** _(drum kit 16)_ - The typical General MIDI standard drum kit. Suitable for pop and heavy metal songs.
 * **War drums** _(47 Timpani)_ - Single octave frame drum (bodhrán). Notes are repeated among octaves.
