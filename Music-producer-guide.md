@@ -22,6 +22,11 @@ SFZ soundfonts can be played using the free [Sforzando VST plugin](https://www.p
 
 Don't move or copy the .sfz files out of the add-on's `soundfonts` folder because they directly point to the .ogg files located in the `instruments` folder.
 
+# Play live
+You can play live using your computer keyboard like a piano. However, it's not the most convenient way to play. 
+
+If you own a MIDI keyboard, you can use it to play live. Check out the [Musician MIDI add-on](https://musician.lenwe.io/midi) to learn how to achieve this.
+
 # Available instruments
 
 ## Melodic instruments
