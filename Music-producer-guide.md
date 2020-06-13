@@ -10,9 +10,17 @@ You can compose your own music for Musician using any MIDI software / hardware a
 
 ## Limitations
 There are some limitations to take into account :
+* Max note duration is approx 5 seconds. Longer notes will just stop playing.
 * All notes play with the same volume, regardless to the velocity, panning and channel volume information.
 * The polyphony is very limited, avoid playing more than 12 notes simultaneously.
 * No pitch bend. Pitch control changes will be converted into slided "autotuned" notes by the add-on.
+
+## Use Musician's instruments in music software
+All Musician instruments consists in OGG files, with one file per note. Each instrument has a soundfont version in SFZ format, located under Musician's `soundfonts` folder that you can use in your music production software.
+
+SFZ soundfonts can be played using the free [Sforzando VST plugin](https://www.plogue.com/products/sforzando.html). Just drag and drop the .sfz file of the instrument you want to play into Sforzando and you're ready to go. 
+
+Don't move or copy the .sfz files out of the add-on's `soundfonts` folder because they directly point to the .ogg files located in the `instruments` folder.
 
 # Available instruments
 
