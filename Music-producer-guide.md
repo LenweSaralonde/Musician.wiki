@@ -18,17 +18,17 @@ There are some limitations to take into account :
 
 ## Melodic instruments
 * **Lute** _(24 Acoustic guitar)_ - Renaissance lute. Plays nice for medieval songs but also for classical guitar pieces.
-* **Recorder** _(74)_ - Set of 4 renaissance recorders: bass, tenor, alto and soprano
+* **Recorder** _(74)_ - Set of 4 renaissance recorders: bass, tenor, alto and soprano.
 * **Celtic harp** _(46)_
-* **Hammered dulcimer** _(15)_ - Ancestor of the piano
+* **Hammered dulcimer** _(15)_ - Ancestor of the piano.
 * **Bagpipe** _(109)_
 * **Accordion** _(22)_
-* **Fiddle** _(110)_ - Cheap 19<sup>th</sup> century violin [bought in the street](https://www.youtube.com/watch?v=xxhOi1TTc54). Sounds closer to a street musician instrument than a concert one.
-* **Viola da gamba** _(42)_ - The Viola da gamba is an ancient cello from the Renaissance era
-* **Female voice** _(53 Voice Oohs)_ - Very soft and breathy voice. Great for traditional and pop songs
+* **Fiddle** _(110)_ - Cheap 19<sup>th</sup> century violin [bought in the street](https://www.youtube.com/watch?v=xxhOi1TTc54). Sounds closer to a street musician / tavern instrument than a concert one.
+* **Viola da gamba** _(42)_ - The Viola da gamba is an ancient cello from the Renaissance era. The sound is more resonant but lacks vibrato due to the presence of frets on the neck of the instrument.
+* **Female voice** _(53 Voice Oohs)_ - Very soft and breathy voice. Great for traditional and pop songs.
 * **Male voice** _(52 Choir Aahs)_ - Medieval tenor voice, made for Gregorian chant and opera but suits for pop songs as well. High-pitched notes sound like a kid's voice while the low-pitched ones would suit well for a large creature such as an orc or a tauren.
 * **Trumpet** _(56)_
-* **Sackbut** _(57)_ - Ancient trombone from the Renaissance era
+* **Sackbut** _(57)_ - Ancient trombone from the Renaissance era.
 * **War horn** _(60 French horn)_ - The actual instrument is a shofar, an ancient middle-eastern instrument typically made of a ram's horn.
 * **Clarinet** _(71)_
 * **Bassoon** _(70)_
