@@ -1,5 +1,6 @@
 **Table of contents**
 * [User guide](../blob/master/README.md) ([FR](https://www.lenwe.info/guide-musician/))
+* [[Optional modules]]
 * [[What the FAQ]]
 * [[Tips and Tricks]]
 * [[Music producer guide]]
