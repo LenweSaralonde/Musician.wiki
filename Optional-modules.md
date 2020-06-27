@@ -12,7 +12,7 @@ Play live using a MIDI controller and free software.
 
 ## Extra instruments
 The following plugins add more instruments to Musician. 
-* [Piano](https://musician.lenwe.io/piano) — Grand piano, based on the lengendary Yamaha C7.
+* [Piano](https://musician.lenwe.io/piano) — Grand piano, based on the legendary Yamaha C7.
 * [Instruments v1](https://musician.lenwe.io/piano) — This pack restores the old version of some instruments from the v1 of Musician before they were reworked in v1.6 .
 
 The players who don't have the extra instrument plugin installed will just hear the default mapped instrument instead.
