@@ -1,5 +1,5 @@
 ## Play music with the WoW API
-The basic principle of Musician consists in playing audio recordings of instrument notes in time with a musical score or manually by the player using the computer keyboard. 
+The basic principle of Musician consists in playing audio recordings of instrument notes in time with a musical score or manually by the player using the computer keyboard.
 
 The inspiration was taken from the [Mellotron](https://en.wikipedia.org/wiki/Mellotron), an electro-mechanical keyboard instrument from the 1960’s on which each key plays a magnetic tape of the recorded note. This instrument and it’s very distinctive sound was made popular by artists such as The Beatles and David Bowie.
 
@@ -26,7 +26,7 @@ This can be achieved by recording each individual note of each instrument but si
 
 The maximum duration of each note is set to 6 seconds which covers 99% of the needs, without taking too much disk space. The note range start from the MIDI C0 (12 @ 16.3515 Hz) to C8 (108 @ 4186 Hz).
 
-A [MIDI file](https://github.com/LenweSaralonde/MusicianTools/blob/master/instrument-template/6-second-C0-C8.mid) containing all the notes is rendered using the virtual instrument we want to use in WoW into a single WAV file, that is then splitted into individual OGG files using [a Node.js script](https://github.com/LenweSaralonde/MusicianTools/tree/master/slicer) and [FFmpeg](https://www.ffmpeg.org/). 
+A [MIDI file](https://github.com/LenweSaralonde/MusicianTools/blob/master/instrument-template/6-second-C0-C8.mid) containing all the notes is rendered using the virtual instrument we want to use in WoW into a single WAV file, that is then splitted into individual OGG files using [a Node.js script](https://github.com/LenweSaralonde/MusicianTools/tree/master/slicer) and [FFmpeg](https://www.ffmpeg.org/).
 
 The slicer script also performs some normalization for each individual note sample file to ensure each instrument has a constant volume level, is loud enough to be properly heard in game among the other instruments and avoid clipping when many simultaneous notes are playing.
 
@@ -49,6 +49,16 @@ When all the samples are loaded, the process starts again and keeps running over
 On computers having less RAM than recommended by Blizzard for WoW, some issues may occur if there is no enough free RAM to keep all the samples in page cache.
 
 ## MIDI converter
+The WoW UI does not allow to open files that do not belong to the add-on or the game itself. The only way to import an external file is to copy-paste it's contents as text in a text field.
+
+MIDI files, aka "SMF" format is quite complex and it's a binary format. They can't safely be opened in a text editor and copy-pasted. The only way to import a MIDI file in a WoW add-on is to convert it into text.
+
+The idea is to simply use a forked/modified version of the web [MIDI to JSON converter](https://github.com/Tonejs/Midi) from [Tonejs](https://github.com/Tonejs). The converted JSON is very convenient to work with as it contains human-readable note timings, durations, instrument settings etc. However, raw JSON is far from being optimal for importing.
+
+In addition, MIDI files contain a lot of information that is not needed or supported by the WoW UI such as the control changes. The volume, pitch, pan etc. of the notes can't be adjusted. Pitch bend is simulated by splitting the notes to the closest one, as an autotune would do. This is made by the web converter. The sustain pedal control changes are applied within the converter as well.
+
+Finally, a new binary music file is generated in a format that is designed for Musician. The file is converted into text using base64 encoding so it can be copy-pasted in WoW.
+
 ## Song import
 ## Registry
 ## Communication
