@@ -2,6 +2,7 @@ Main module
 
 - [Functions](#functions)
   * [Musician:OnInitialize](#musicianoninitialize)
+  * [Musician:OnEnable](#musicianonenable)
   * [Musician.AddModule](#musicianaddmodule)
   * [Musician.GetCommands](#musiciangetcommands)
   * [Musician.Help](#musicianhelp)
@@ -23,6 +24,12 @@ Main module
 OnInitialize
 ```lua
 Musician:OnInitialize()
+```
+
+## Musician:OnEnable
+OnEnable
+```lua
+Musician:OnEnable()
 ```
 
 ## Musician.AddModule
@@ -143,7 +150,7 @@ Musician.AddTipsAndTricks(callback, priority)
 * **priority** _(boolean)_ If true, add the tip to the top of the list
 
 ## Musician.ShowTipsAndTricks
-Show the first
+Show the first tips and tricks
 ```lua
 Musician.ShowTipsAndTricks(callback)
 ```

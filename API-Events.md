@@ -143,6 +143,7 @@ Fired when a note on event is being sent in live mode
 * **layer** _(number)_ Keyboard layer from Musician.KEYBOARD_LAYER
 * **instrumentData** _(table)_ Instrument data from Musician.INSTRUMENTS
 * **isChordNote** _(boolean)_ true when note is a power chord
+* **source** _(table)_ UI component triggering the note
 # Musician.Events.LiveNoteOff
 Fired when a note off event is being sent in live mode
 
@@ -150,6 +151,7 @@ Fired when a note off event is being sent in live mode
 * **key** _(number)_ MIDI key of the note
 * **layer** _(number)_ Keyboard layer from Musician.KEYBOARD_LAYER
 * **isChordNote** _(boolean)_ true when note is a power chord
+* **source** _(table)_ UI component triggering the note
 # Musician.Events.LiveModeChange
 Fired when the live mode state is changed, by user's action or any other event that affects the live mode.
 # Musician.Events.NoteDropped

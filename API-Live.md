@@ -98,13 +98,14 @@ Musician.Live.SetSustain(enable, layer)
 ## Musician.Live.NoteOn
 Send note on
 ```lua
-Musician.Live.NoteOn(key, layer, instrument, isChordNote)
+Musician.Live.NoteOn(key, layer, instrument, isChordNote, source)
 ```
 **Arguments**
 * **key** _(int)_ MIDI key index
 * **layer** _(int)_
 * **instrument** _(int)_
-* **isChordNote** _(boolean)_
+* **isChordNote** _(boolean)_ _(default=false)
+* **source** _(table)_ UI component triggering the note _(optional)_
 
 ## Musician.Live.NoteOff
 Send note off
@@ -115,7 +116,7 @@ Musician.Live.NoteOff(key, layer, instrument, isChordNote, ignoreSustain)
 * **key** _(int)_ MIDI key index
 * **layer** _(int)_
 * **instrument** _(int)_
-* **isChordNote** _(boolean)_
+* **isChordNote** _(boolean)_ _(default=false)
 * **ignoreSustain** _(boolean)_ Force note off even is sustain is enabled for this layer _(default=false)
 
 ## Musician.Live.BandNote
