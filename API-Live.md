@@ -2,8 +2,8 @@ Live play module
 
 - [Functions](#functions)
   * [Musician.Live.Init](#musicianliveinit)
-  * [Musician.Live.Enable](#musicianliveenable)
-  * [Musician.Live.IsEnabled](#musicianliveisenabled)
+  * [Musician.Live.EnableLive](#musicianliveenablelive)
+  * [Musician.Live.IsLiveEnabled](#musicianliveisliveenabled)
   * [Musician.Live.IsPlayingLive](#musicianliveisplayinglive)
   * [Musician.Live.CanStream](#musicianlivecanstream)
   * [Musician.Live.CreateLiveSong](#musicianlivecreatelivesong)
@@ -32,18 +32,18 @@ Init live mode
 Musician.Live.Init()
 ```
 
-## Musician.Live.Enable
+## Musician.Live.EnableLive
 Enable or disable live mode
 ```lua
-Musician.Live.Enable(enabled)
+Musician.Live.EnableLive(enabled)
 ```
 **Arguments**
 * **enabled** _(boolean)_
 
-## Musician.Live.IsEnabled
+## Musician.Live.IsLiveEnabled
 Indicate whenever the live mode is enabled
 ```lua
-isLiveEnabled = Musician.Live.IsEnabled()
+isLiveEnabled = Musician.Live.IsLiveEnabled()
 ```
 
 **Returns**
