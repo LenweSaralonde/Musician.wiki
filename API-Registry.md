@@ -102,7 +102,7 @@ Musician.Registry.UpdateTooltipInfo(tooltip, player, fontSize)
 **Arguments**
 * **tooltip** _(table)_
 * **player** _(string)_
-* **fontSize** _(int)_
+* **fontSize** _(int)_ _(default=nil)
 
 ## Musician.Registry.UpdatePlayerTooltip
 Update player tooltip to add missing Musician client version, if applicable.
