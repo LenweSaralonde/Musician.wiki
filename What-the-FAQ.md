@@ -53,7 +53,7 @@ Check the [Tips and tricks] section to learn more.
 
 On MacOS, you can get [Garage Band](https://www.apple.com/mac/garageband/) from the App Store.
 
-On Windows, you can use [MidiEditor](https://www.midieditor.org/) that you can download for free in [midieditor.org](https://www.midieditor.org/).
+On Windows and Linux, you can use [MidiEditor](https://www.midieditor.org/) that you can download for free in [midieditor.org](https://www.midieditor.org/).
 
 Once installed, all you have to do is to configure it to use Windows' synthesizer.
 
