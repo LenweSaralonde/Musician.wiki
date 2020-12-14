@@ -1,7 +1,7 @@
 - [Create music for Musician](#create-music-for-musician)
   * [General MIDI support](#general-midi-support)
   * [Limitations](#limitations)
-  * [Use Musician's instruments in music software](#use-musician-s-instruments-in-music-software)
+  * [Use Musician's instruments in music software](#use-musicians-instruments-in-music-software)
 - [Play live](#play-live)
 - [Available instruments](#available-instruments)
   * [Melodic instruments](#melodic-instruments)
