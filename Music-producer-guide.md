@@ -2,6 +2,7 @@
   * [General MIDI support](#general-midi-support)
   * [Limitations](#limitations)
   * [Use Musician's instruments in music software](#use-musicians-instruments-in-music-software)
+  * [Play MIDI files on Windows using Musician's instruments](#play-midi-files-on-windows-using-musicians-instruments)
 - [Play live](#play-live)
 - [Available instruments](#available-instruments)
   * [Melodic instruments](#melodic-instruments)
@@ -29,6 +30,21 @@ All Musician instruments consist in OGG files, with one file per note. Each inst
 SFZ soundfonts can be played using the free [Sforzando VST plugin](https://www.plogue.com/products/sforzando.html). Just drag and drop the .sfz file of the instrument you want to play into Sforzando and you're ready to go. 
 
 Don't move or copy the .sfz files out of the add-on's `soundfonts` folder because they directly point to the .ogg files located in the `instruments` folder.
+
+## Play MIDI files on Windows using Musician's instruments 
+
+[VirtualMIDISynth](https://coolsoft.altervista.org/en/virtualmidisynth) is a software MIDI synthesizer implemented as a Windows multimedia user driver, accessible as a standard MIDI Out device. It can be used by any MIDI software such as Windows Media Player and [MidiEditor](https://www.midieditor.org/) in place of the standard Windows MIDI Mapper.
+
+1. Install [VirtualMIDISynth](https://coolsoft.altervista.org/en/virtualmidisynth) ;
+2. Run the `generate_vmssf_soundfont_list.bat` script under the add-on's `soundfonts` folder to generate the `Musician_GM_soundfonts.vmssf` soundfont list file for VirtualMIDISynth ;
+3. Launch VirtualMIDISynth ;
+4. Under the **Soundfonts** tab, click the **Import soundfonts list from file** button then import the generated `Musician_GM_soundfonts.vmssf` file ;
+5. Click **Apply** (The software may freeze for a few seconds because the list is long but it's not crashed) ;
+6. Under the **MIDI Mapper** tab, you can now change the **Default MIDI Out device** and **Windows Media Player default device** to **VirtualMIDISynth #1**.
+
+You may also need to explicitly select **VirtualMIDISynth #1** as **MIDI Out** device in your MIDI software.
+
+Keep in mind that even if your music sounds very close to as it would do in-game, some of the [limitations](#limitations) do not apply with VirtualMIDISynth and should be taken in consideration while composing your MIDI sequence.
 
 # Play live
 You can play live using your computer keyboard like a piano. However, it's not the most convenient way to play. 
