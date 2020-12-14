@@ -24,7 +24,7 @@ There are some limitations to take into account :
 * No pitch bend. Pitch control changes will be converted into slided "autotuned" notes by the add-on.
 
 ## Use Musician's instruments in music software
-All Musician instruments consists in OGG files, with one file per note. Each instrument has a soundfont version in SFZ format, located under Musician's `soundfonts` folder that you can use in your music production software.
+All Musician instruments consist in OGG files, with one file per note. Each instrument has a soundfont version in SFZ format, located under Musician's `soundfonts` folder that you can use in your music production software.
 
 SFZ soundfonts can be played using the free [Sforzando VST plugin](https://www.plogue.com/products/sforzando.html). Just drag and drop the .sfz file of the instrument you want to play into Sforzando and you're ready to go. 
 
