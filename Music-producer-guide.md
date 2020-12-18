@@ -2,7 +2,7 @@
   * [General MIDI support](#general-midi-support)
   * [Limitations](#limitations)
   * [Use Musician's instruments in music software](#use-musicians-instruments-in-music-software)
-  * [Play MIDI files on Windows using Musician's instruments](#play-midi-files-on-windows-using-musicians-instruments)
+  * [Play MIDI on Windows using Musician's instruments](#play-midi-on-windows-using-musicians-instruments)
 - [Play live](#play-live)
 - [Available instruments](#available-instruments)
   * [Melodic instruments](#melodic-instruments)
