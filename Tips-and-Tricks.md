@@ -58,4 +58,4 @@ You can check out [the Wikipedia page of the General MIDI standard](https://en.w
 
 Total RP Extended allows you to create sheet music in the form of roleplaying items that you can trade with the other players.
 
-Since version 1.7.0.0, Musician now includes a build-in feature to generate sheet music items from the loaded song. Just click the **Export** button on the main window to make one.
+Since version 1.7.0.0, Musician includes a build-in feature to generate sheet music items from the loaded song. Just click the **Export** button on the main window to make one.
