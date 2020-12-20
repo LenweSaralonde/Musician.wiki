@@ -25,6 +25,9 @@
 - [Musician.Events.SongImportComplete](#musicianeventssongimportcomplete)
 - [Musician.Events.SongImportSucessful](#musicianeventssongimportsucessful)
 - [Musician.Events.SongImportFailed](#musicianeventssongimportfailed)
+- [Musician.Events.SongExportStart](#musicianeventssongexportstart)
+- [Musician.Events.SongExportProgress](#musicianeventssongexportprogress)
+- [Musician.Events.SongExportComplete](#musicianeventssongexportcomplete)
 - [Musician.Events.SourceSongLoaded](#musicianeventssourcesongloaded)
 - [Musician.Events.PromoEmote](#musicianeventspromoemote)
 - [Musician.Events.Bandwidth](#musicianeventsbandwidth)
@@ -33,6 +36,13 @@
 - [Musician.Events.BandPlayReady](#musicianeventsbandplayready)
 - [Musician.Events.BandReadyPlayersUpdated](#musicianeventsbandreadyplayersupdated)
 - [Musician.Events.LiveBandSync](#musicianeventslivebandsync)
+- [Musician.Events.SongReceiveStart](#musicianeventssongreceivestart)
+- [Musician.Events.SongReceiveProgress](#musicianeventssongreceiveprogress)
+- [Musician.Events.SongReceiveComplete](#musicianeventssongreceivecomplete)
+- [Musician.Events.SongReceiveCanceled](#musicianeventssongreceivecanceled)
+- [Musician.Events.SongReceiveSucessful](#musicianeventssongreceivesucessful)
+- [Musician.Events.SongReceiveFailed](#musicianeventssongreceivefailed)
+- [Musician.Events.SongLink](#musicianeventssonglink)
 
 # Musician.Events.Frame
 Fired at every screen refresh. OnUpdate functions can be attached to this event without needing to create a new frame.
@@ -195,6 +205,22 @@ Fired when the song importing process failed
 
 **Arguments**
 * **song** _(Musician.Song)_
+# Musician.Events.SongExportStart
+Fired when the song exporting process is starting
+
+**Arguments**
+* **song** _(Musician.Song)_
+# Musician.Events.SongExportProgress
+Fired when the song exporting process is making progress
+
+**Arguments**
+* **song** _(Musician.Song)_
+* **progress** _(number)_ Progression between 0 and 1
+# Musician.Events.SongExportComplete
+Fired when the song exporting process is complete, regardless if it failed or not
+
+**Arguments**
+* **song** _(Musician.Song)_
 # Musician.Events.SourceSongLoaded
 Fired when the source song Musician.sourceSong has been successfully loaded
 
@@ -242,3 +268,44 @@ Fired when a player of the party or raid is synchronized (or no longer synchroni
 **Arguments**
 * **player** _(string)_ Player name
 * **isSynced** _(boolean)_
+# Musician.Events.SongReceiveStart
+Fired when the song reception process is starting
+
+**Arguments**
+* **sender** _(string)_
+# Musician.Events.SongReceiveProgress
+Fired when the song reception process is making progress
+
+**Arguments**
+* **sender** _(string)_
+* **progress** _(number)_ Progression between 0 and 1
+# Musician.Events.SongReceiveComplete
+Fired when the song reception process is complete, regardless if it failed or not
+
+**Arguments**
+* **sender** _(string)_
+# Musician.Events.SongReceiveCanceled
+Fired when the song reception process has been canceled
+
+**Arguments**
+* **sender** _(string)_
+# Musician.Events.SongReceiveSucessful
+Fired when the song reception process is complete successfully
+
+**Arguments**
+* **sender** _(string)_
+* **songData** _(string)_
+* **song** _(Musician.Song)_ _(optional)_
+# Musician.Events.SongReceiveFailed
+Fired when the song reception process failed
+
+**Arguments**
+* **sender** _(string)_
+* **reason** _(string)_
+* **title** _(string)_
+# Musician.Events.SongLink
+Fired when the user clicks on a song link
+
+**Arguments**
+* **title** _(string)_
+* **playerName** _(string)_

@@ -7,12 +7,15 @@ Song class
   * [duration](#duration)
   * [name](#name)
   * [player](#player)
+  * [sender](#sender)
   * [notified](#notified)
   * [playing](#playing)
   * [streaming](#streaming)
   * [importing](#importing)
+  * [exporting](#exporting)
   * [chunkDuration](#chunkduration)
   * [mode](#mode)
+  * [isLiveStreamingSong](#islivestreamingsong)
   * [cropFrom](#cropfrom)
   * [cropTo](#cropto)
   * [cursor](#cursor)
@@ -40,9 +43,14 @@ Song class
   * [Musician.Song:TrackNotesOff](#musiciansongtracknotesoff)
   * [Musician.Song:SongNotesOff](#musiciansongsongnotesoff)
   * [Musician.Song:ImportFromBase64](#musiciansongimportfrombase64)
+  * [Musician.Song:ImportCompressed](#musiciansongimportcompressed)
   * [Musician.Song:Import](#musiciansongimport)
+  * [Musician.Song:Export](#musiciansongexport)
+  * [Musician.Song:ExportCompressed](#musiciansongexportcompressed)
   * [Musician.Song:CancelImport](#musiciansongcancelimport)
+  * [Musician.Song:CancelExport](#musiciansongcancelexport)
   * [Musician.Song:OnImportError](#musiciansongonimporterror)
+  * [Musician.Song:OnExportError](#musiciansongonexporterror)
   * [Musician.Song:Clone](#musiciansongclone)
   * [Musician.Song:Stream](#musiciansongstream)
   * [Musician.Song:StopStreaming](#musiciansongstopstreaming)
@@ -59,15 +67,18 @@ Song class
 * **id** _(int)_  Song ID, used for streaming
 * **crc32** _(int)_  CRC32 of imported song data
 * **tracks** _(table)_  Song tracks, including instrument and notes
-* **duration** _(float)_  Song duration in seconds
+* **duration** _(int)_  Song duration in seconds
 * **name** _(string)_  Song title
 * **player** _(string)_  Player name, with realm slug
+* **sender** _(string)_  Name of the player who sent the song
 * **notified** _(boolean)_  True when the notification for the song playing has been displayed
 * **playing** _(boolean)_  True when the song is playing
 * **streaming** _(boolean)_  True when the song is streaming
 * **importing** _(boolean)_  True when the song is being imported
+* **exporting** _(boolean)_  True when the song is being exported
 * **chunkDuration** _(number)_  Duration of a streaming chunk, in seconds
 * **mode** _(int)_  Song mode
+* **isLiveStreamingSong** _(boolean)_  Song is used for, or results from live streaming from the current player
 * **cropFrom** _(number)_  Play song from this position
 * **cropTo** _(number)_  Play song until this position
 * **cursor** _(number)_  Cursor position, in seconds
@@ -244,6 +255,16 @@ Musician.Song:ImportFromBase64(base64data, crop, onComplete)
 * **crop** _(boolean)_ Automatically crop song to first and last note
 * **onComplete** _(function)_ Called when the whole import process is complete. Argument is true when successful _(optional)_
 
+## Musician.Song:ImportCompressed
+Import song from a compressed string
+```lua
+Musician.Song:ImportCompressed(compressedData, crop, onComplete)
+```
+**Arguments**
+* **compressedData** _(string)_
+* **crop** _(boolean)_ Automatically crop song to first and last note
+* **onComplete** _(function)_ Called when the whole import process is complete. Argument is true when successful _(optional)_
+
 ## Musician.Song:Import
 Import song from string
 ```lua
@@ -255,17 +276,52 @@ Musician.Song:Import(data, crop, previousProgression, onComplete)
 * **previousProgression** _(number)_ Add previous progression (0-1) _(default=0)
 * **onComplete** _(function)_ Called when the whole import process is complete. Argument is true when successful _(optional)_
 
+## Musician.Song:Export
+Export song to string
+```lua
+Musician.Song:Export(onComplete, progressionFactor)
+```
+**Arguments**
+* **onComplete** _(function)_ Called when the whole export process is complete. Data is provided when successful
+* **progressionFactor** _(number)_ (0-1) _(default=1)
+
+## Musician.Song:ExportCompressed
+Export song to compressed string
+```lua
+Musician.Song:ExportCompressed(onComplete)
+```
+**Arguments**
+* **onComplete** _(function)_ Called when the whole export process is complete. Data is provided when successful
+
 ## Musician.Song:CancelImport
 Cancel current import
 ```lua
 Musician.Song:CancelImport()
 ```
 
+## Musician.Song:CancelExport
+Cancel current export
+```lua
+Musician.Song:CancelExport()
+```
+
 ## Musician.Song:OnImportError
 Handle importing error
 ```lua
-Musician.Song:OnImportError()
+Musician.Song:OnImportError(msg, onComplete)
 ```
+**Arguments**
+* **msg** _(string)_ Error message
+* **onComplete** _(function)_ _(optional)_
+
+## Musician.Song:OnExportError
+Handle exporting error
+```lua
+Musician.Song:OnExportError(msg, onComplete)
+```
+**Arguments**
+* **msg** _(string)_ Error message
+* **onComplete** _(function)_ _(optional)_
 
 ## Musician.Song:Clone
 Clone song

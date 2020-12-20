@@ -7,18 +7,21 @@ Utility functions
   * [Musician.Utils.Error](#musicianutilserror)
   * [Musician.Utils.Popup](#musicianutilspopup)
   * [Musician.Utils.Highlight](#musicianutilshighlight)
+  * [Musician.Utils.RemoveHighlight](#musicianutilsremovehighlight)
   * [Musician.Utils.GetColorCode](#musicianutilsgetcolorcode)
   * [Musician.Utils.FormatText](#musicianutilsformattext)
   * [Musician.Utils.GetLink](#musicianutilsgetlink)
   * [Musician.Utils.GetPlayerLink](#musicianutilsgetplayerlink)
   * [Musician.Utils.FormatPlayerName](#musicianutilsformatplayername)
   * [Musician.Utils.GetChatIcon](#musicianutilsgetchaticon)
+  * [Musician.Utils.GetPlayerPosition](#musicianutilsgetplayerposition)
   * [Musician.Utils.DisplayEmote](#musicianutilsdisplayemote)
   * [Musician.Utils.RemoveChatMessage](#musicianutilsremovechatmessage)
   * [Musician.Utils.ReadBytes](#musicianutilsreadbytes)
   * [Musician.Utils.PackNumber](#musicianutilspacknumber)
   * [Musician.Utils.UnpackNumber](#musicianutilsunpacknumber)
   * [Musician.Utils.Base64Decode](#musicianutilsbase64decode)
+  * [Musician.Utils.Base64Encode](#musicianutilsbase64encode)
   * [Musician.Utils.PackTime](#musicianutilspacktime)
   * [Musician.Utils.UnpackTime](#musicianutilsunpacktime)
   * [Musician.Utils.PackPlayerGuid](#musicianutilspackplayerguid)
@@ -29,15 +32,19 @@ Utility functions
   * [Musician.Utils.ToHex](#musicianutilstohex)
   * [Musician.Utils.SongIsPlaying](#musicianutilssongisplaying)
   * [Musician.Utils.MuteGameMusic](#musicianutilsmutegamemusic)
+  * [Musician.Utils.SetInstrumentToysMuted](#musicianutilssetinstrumenttoysmuted)
   * [Musician.Utils.GetNormalizedRealmName](#musicianutilsgetnormalizedrealmname)
   * [Musician.Utils.GetRealmLocale](#musicianutilsgetrealmlocale)
   * [Musician.Utils.NormalizePlayerName](#musicianutilsnormalizeplayername)
+  * [Musician.Utils.NormalizeSongName](#musicianutilsnormalizesongname)
   * [Musician.Utils.SimplePlayerName](#musicianutilssimpleplayername)
   * [Musician.Utils.PlayerRealm](#musicianutilsplayerrealm)
   * [Musician.Utils.PlayerIsInGroup](#musicianutilsplayerisingroup)
   * [Musician.Utils.PlayerIsMyself](#musicianutilsplayerismyself)
   * [Musician.Utils.PlayerIsOnSameRealm](#musicianutilsplayerisonsamerealm)
   * [Musician.Utils.PlayerGuidIsVisible](#musicianutilsplayerguidisvisible)
+  * [Musician.Utils.Ellipsis](#musicianutilsellipsis)
+  * [Musician.Utils.GetMsg](#musicianutilsgetmsg)
   * [Musician.Utils.GetPromoEmote](#musicianutilsgetpromoemote)
   * [Musician.Utils.HasPromoEmote](#musicianutilshaspromoemote)
   * [Musician.Utils.ResetFullPromoEmoteCooldown](#musicianutilsresetfullpromoemotecooldown)
@@ -58,6 +65,7 @@ Utility functions
   * [Musician.Utils.SetFontStringTextFixedSize](#musicianutilssetfontstringtextfixedsize)
   * [Musician.Utils.GetByteReader](#musicianutilsgetbytereader)
   * [Musician.Utils.ForEach](#musicianutilsforeach)
+  * [Musician.Utils.GetRandomArgument](#musicianutilsgetrandomargument)
 
 # Functions
 ## Musician.Utils.Print
@@ -114,6 +122,17 @@ highlightedText = Musician.Utils.Highlight(text, color)
 
 **Returns**
 * **highlightedText** _(string)_
+
+## Musician.Utils.RemoveHighlight
+Remove text coloring
+```lua
+text = Musician.Utils.RemoveHighlight(highlightedText)
+```
+**Arguments**
+* **highlightedText** _(string)_
+
+**Returns**
+* **text** _(string)_
 
 ## Musician.Utils.GetColorCode
 Get color code from RGB values
@@ -188,6 +207,18 @@ chatIcon = Musician.Utils.GetChatIcon(path, r, g, b)
 **Returns**
 * **chatIcon** _(string)_
 
+## Musician.Utils.GetPlayerPosition
+Get the player position in the 3D world
+```lua
+posY, posX, posZ, instanceID = Musician.Utils.GetPlayerPosition()
+```
+
+**Returns**
+* **posY** _(number)_
+* **posX** _(number)_
+* **posZ** _(number)_
+* **instanceID** _(number)_
+
 ## Musician.Utils.DisplayEmote
 Display a faked emote
 ```lua
@@ -258,6 +289,22 @@ str = Musician.Utils.Base64Decode(data)
 
 **Returns**
 * **str** _(string)_
+
+## Musician.Utils.Base64Encode
+Encode base 64 string
+
+Lua 5.1+ base64 v3.0 (c) 2009 by Alex Kloss <alexthkloss@web.de>
+
+licensed under the terms of the LGPL2
+
+http://lua-users.org/wiki/BaseSixtyFour
+
+@return string
+```lua
+Musician.Utils.Base64Encode(data)
+```
+**Arguments**
+* **data** _(string)_
 
 ## Musician.Utils.PackTime
 Pack a time or duration in seconds into a string
@@ -367,6 +414,14 @@ Musician.Utils.MuteGameMusic(force)
 **Arguments**
 * **force** _(boolean)_
 
+## Musician.Utils.SetInstrumentToysMuted
+Mute or unmute music from instrument toys
+```lua
+Musician.Utils.SetInstrumentToysMuted(isMuted)
+```
+**Arguments**
+* **isMuted** _(boolean)_
+
 ## Musician.Utils.GetNormalizedRealmName
 Return the normalized realm name the player belongs to
 
@@ -397,6 +452,17 @@ normalizedPlayerName = Musician.Utils.NormalizePlayerName(playerName)
 
 **Returns**
 * **normalizedPlayerName** _(string)_
+
+## Musician.Utils.NormalizeSongName
+Return the normalized song name
+```lua
+normalizedSongName = Musician.Utils.NormalizeSongName(songName)
+```
+**Arguments**
+* **songName** _(string)_
+
+**Returns**
+* **normalizedSongName** _(string)_
 
 ## Musician.Utils.SimplePlayerName
 Return the simple player name, including the realm slug if needed
@@ -463,6 +529,30 @@ isVisible = Musician.Utils.PlayerGuidIsVisible(guid)
 
 **Returns**
 * **isVisible** _(boolean)_
+
+## Musician.Utils.Ellipsis
+Shortens the UTF-8 text with ellipsis if its size in bytes is longer than specified
+```lua
+ellipsisText = Musician.Utils.Ellipsis(text, maxBytes)
+```
+**Arguments**
+* **text** _(string)_
+* **maxBytes** _(int)_
+
+**Returns**
+* **ellipsisText** _(string)_
+
+## Musician.Utils.GetMsg
+Returns localized message
+```lua
+localizedMsg = Musician.Utils.GetMsg(msg, locale)
+```
+**Arguments**
+* **msg** _(string)_
+* **locale** _(string)_ Defaults to the realm locale _(optional)_
+
+**Returns**
+* **localizedMsg** _(string)_
 
 ## Musician.Utils.GetPromoEmote
 Return the "Player is playing music" emote with promo message
@@ -639,7 +729,7 @@ Musician.Utils.SetFontStringTextFixedSize(fontString, text)
 * **text** _(string)_
 
 ## Musician.Utils.GetByteReader
-Return a byte reader function for provided data string
+Return byte reader functions for provided data string
 ```lua
 readBytes = Musician.Utils.GetByteReader(data, err)
 ```
@@ -648,7 +738,7 @@ readBytes = Musician.Utils.GetByteReader(data, err)
 * **err** _(string)_ Error to be returned in case of reading error
 
 **Returns**
-* **readBytes** _(function)_
+* **readBytes** _(function)_ , getCursor (function)
 
 ## Musician.Utils.ForEach
 Call function for each item of the provided table
@@ -658,4 +748,10 @@ Musician.Utils.ForEach(list, func)
 **Arguments**
 * **list** _(table)_
 * **func** _(function)_ Takes 3 arguments: value, key and the provided table.
+
+## Musician.Utils.GetRandomArgument
+Randomly returns one of the provided arguments
+```lua
+Musician.Utils.GetRandomArgument()
+```
 

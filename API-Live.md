@@ -4,7 +4,8 @@ Live play module
   * [Musician.Live.Init](#musicianliveinit)
   * [Musician.Live.EnableLive](#musicianliveenablelive)
   * [Musician.Live.IsLiveEnabled](#musicianliveisliveenabled)
-  * [Musician.Live.IsPlayingLive](#musicianliveisplayinglive)
+  * [Musician.Live.IsPlaying](#musicianliveisplaying)
+  * [Musician.Live.IsStreaming](#musicianliveisstreaming)
   * [Musician.Live.CanStream](#musicianlivecanstream)
   * [Musician.Live.CreateLiveSong](#musicianlivecreatelivesong)
   * [Musician.Live.InsertNote](#musicianliveinsertnote)
@@ -49,14 +50,23 @@ isLiveEnabled = Musician.Live.IsLiveEnabled()
 **Returns**
 * **isLiveEnabled** _(boolean)_
 
-## Musician.Live.IsPlayingLive
-Indicate whenever the player is playing live, regardless if in solo or live mode
+## Musician.Live.IsPlaying
+Indicate whenever the player is playing live music, regardless if in solo or live mode
 ```lua
-isPlayingLive = Musician.Live.IsPlayingLive()
+isPlaying = Musician.Live.IsPlaying()
 ```
 
 **Returns**
-* **isPlayingLive** _(boolean)_
+* **isPlaying** _(boolean)_
+
+## Musician.Live.IsStreaming
+Indicate whenever the player is streaming live music
+```lua
+isStreaming = Musician.Live.IsStreaming()
+```
+
+**Returns**
+* **isStreaming** _(boolean)_
 
 ## Musician.Live.CanStream
 Indicate whenever the live mode can stream
