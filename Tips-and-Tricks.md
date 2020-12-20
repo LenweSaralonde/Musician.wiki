@@ -57,21 +57,5 @@ You can check out [the Wikipedia page of the General MIDI standard](https://en.w
 ## Create sheet music items with Total RP Extended
 
 Total RP Extended allows you to create sheet music in the form of roleplaying items that you can trade with the other players.
-This trick is very easy to do and does not require any programming.
 
-![Total RP 3 sheet music item](img/trp3-sheet-music-item.png)
-
-1. Copy the [example sheet music item code](https://wago.io/6rEUYbjcQ) from [wago.io](https://wago.io/6rEUYbjcQ) (or the [french version](https://wago.io/h5k_JdO_0))
-2. Open Total RP Extended objects database
-3. Click **Quick object import**
-4. Paste code and click **Import**
-5. Click **Create item** > **Create from ...** then choose the example song
-6. Import your song MIDI using [musician.lenwe.io/import](https://musician.lenwe.io/import/) as usual
-7. Paste the music code into the **Free notes** text box. (CTRL-A, CTRL-V)
-8. Edit item name, description, icon and whatever you like to customize your sheet music item
-9. Save
-10. Right click the item and choose **Add to main inventory**.
-
-You can now trade your sheet music items with other players. Right click on the item to use it and load the song.
-
-Notice: The sheet music items include a macro that can be blocked due to TRP's default security settings. The player should adjust the security settings of the item to allow it to run macros. Otherwise, an error message will show up inviting the player to do so.
+Since version 1.7.0.0, Musician now includes a build-in feature to generate sheet music items from the loaded song. Just click the **Export** button on the main window to make one.
