@@ -4,6 +4,7 @@ Main module
   * [Musician:OnInitialize](#musicianoninitialize)
   * [Musician:OnEnable](#musicianonenable)
   * [Musician.AddModule](#musicianaddmodule)
+  * [Musician.InitLocale](#musicianinitlocale)
   * [Musician.GetCommands](#musiciangetcommands)
   * [Musician.Help](#musicianhelp)
   * [Musician.RunCommandLine](#musicianruncommandline)
@@ -39,6 +40,20 @@ Musician.AddModule(moduleName)
 ```
 **Arguments**
 * **moduleName** _(string)_
+
+## Musician.InitLocale
+Initialize a locale and returns the initialized message table
+```lua
+msg = Musician.InitLocale(languageCode, languageName, localeCode, ...)
+```
+**Arguments**
+* **languageCode** _(string)_ Short language code (ie 'en')
+* **languageName** _(string)_ Locale name (ie "English")
+* **localeCode** _(string)_ Long locale code (ie 'enUS')
+* **...** _(string)_ Additional locale codes _(optional)_
+
+**Returns**
+* **msg** _(table)_ Initialized message table
 
 ## Musician.GetCommands
 Get command definitions

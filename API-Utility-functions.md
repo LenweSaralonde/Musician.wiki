@@ -216,7 +216,7 @@ posY, posX, posZ, instanceID = Musician.Utils.GetPlayerPosition()
 **Returns**
 * **posY** _(number)_
 * **posX** _(number)_
-* **posZ** _(number)_
+* **posZ** _(number)_ Always 0
 * **instanceID** _(number)_
 
 ## Musician.Utils.DisplayEmote
