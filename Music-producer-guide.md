@@ -46,6 +46,8 @@ You may also need to explicitly select **VirtualMIDISynth #1** as **MIDI Out** d
 
 Keep in mind that even if your music sounds very close to as it would do in-game, some of the [limitations](#limitations) do not apply with VirtualMIDISynth and should be taken in consideration while composing your MIDI sequence.
 
+If you have installed optional instruments such as the [piano](https://www.curseforge.com/wow/addons/musician-piano), you will have to edit all the MIDI programs the instrument is mapped to assign its .sfz soundfont.
+
 # Play live
 You can play live using your computer keyboard like a piano. However, it's not the most convenient way to play.
 
