@@ -2,7 +2,7 @@ Some cool tips and tricks you can try to improve your experience with Musician.
 - [Play live using a MIDI keyboard](#play-live-using-a-midi-keyboard)
 - [Character animation while playing music](#character-animation-while-playing-music)
 - [Synchronize and backup the songs  in MusicianList using a cloud service](#synchronize-and-backup-the-songs-in-musicianlist-using-a-cloud-service)
-- [Copy the songs saved in MusicianList from WoW Retail to WoW Classic](#copy-the-songs-saved-in-musicianlist-from-wow-retail-to-wow-classic)
+- [Copy the songs saved in MusicianList from WoW Retail to WoW Classic or another WoW account](#copy-the-songs-saved-in-musicianlist-from-wow-retail-to-wow-classic-or-another-wow-account)
 - [Live play percussions that are not available on the keyboard](#live-play-percussions-that-are-not-available-on-the-keyboard)
 - [Create sheet music items with Total RP Extended](#create-sheet-music-items-with-total-rp-extended)
 
@@ -36,11 +36,11 @@ This is useful if you play on multiple computers (ie a desktop and a laptop) and
 
 [This tutorial](https://github.com/Total-RP/Total-RP-3/wiki/How-to-backup-and-synchronize-your-add-ons-settings-using-a-cloud-service) is for Total RP 3 but the steps are exactly the same for MusicianList and all your other add-ons.
 
-## Copy the songs saved in MusicianList from WoW Retail to WoW Classic
+## Copy the songs saved in MusicianList from WoW Retail to WoW Classic or another WoW account
 1. Log off your character from WoW Classic
 2. Copy the `MusicianList.lua` file that belongs to your `World of Warcraft\_retail_\WTF\Account\AccountName\SavedVariables` directory into your `World of Warcraft\_classic_\WTF\Account\AccountName\SavedVariables` directory.
 
-The reverse (WoW Classic to WoW Retail) can also be done.
+The reverse (WoW Classic to WoW Retail) can also be done. This trick also works to copy your song list to another WoW account.
 
 ## Live play percussions that are not available on the keyboard
 The live keyboard mode only allows to play 22 percussion sounds but Musician (and the General MIDI standard) has actually more.
