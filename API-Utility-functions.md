@@ -12,7 +12,11 @@ Utility functions
   * [Musician.Utils.FormatText](#musicianutilsformattext)
   * [Musician.Utils.GetLink](#musicianutilsgetlink)
   * [Musician.Utils.GetPlayerLink](#musicianutilsgetplayerlink)
+  * [Musician.Utils.GetFullPlayerName](#musicianutilsgetfullplayername)
   * [Musician.Utils.FormatPlayerName](#musicianutilsformatplayername)
+  * [Musician.Utils.IsBattleNetID](#musicianutilsisbattlenetid)
+  * [Musician.Utils.GetBattleNetGameAccountID](#musicianutilsgetbattlenetgameaccountid)
+  * [Musician.Utils.IsBattleNetGameAccountOnline](#musicianutilsisbattlenetgameaccountonline)
   * [Musician.Utils.GetChatIcon](#musicianutilsgetchaticon)
   * [Musician.Utils.GetPlayerPosition](#musicianutilsgetplayerposition)
   * [Musician.Utils.DisplayEmote](#musicianutilsdisplayemote)
@@ -182,6 +186,17 @@ playerLink = Musician.Utils.GetPlayerLink(player)
 **Returns**
 * **playerLink** _(string)_
 
+## Musician.Utils.GetFullPlayerName
+Get player full name with realm slug or Battle.net account name if a Battle.net game account ID is provided
+```lua
+fullPlayerName = Musician.Utils.GetFullPlayerName(player)
+```
+**Arguments**
+* **player** _(string)_
+
+**Returns**
+* **fullPlayerName** _(string)_
+
 ## Musician.Utils.FormatPlayerName
 Get player name for display
 ```lua
@@ -192,6 +207,39 @@ formattedPlayerName = Musician.Utils.FormatPlayerName(player)
 
 **Returns**
 * **formattedPlayerName** _(string)_
+
+## Musician.Utils.IsBattleNetID
+Return true when the provided player name is a Battle.net ID
+```lua
+isBattleNetID = Musician.Utils.IsBattleNetID(playerName)
+```
+**Arguments**
+* **playerName** _(string)_
+
+**Returns**
+* **isBattleNetID** _(boolean)_
+
+## Musician.Utils.GetBattleNetGameAccountID
+Get Battle.net game account ID from the Battle.net account ID.
+```lua
+battleNetGameAccountId = Musician.Utils.GetBattleNetGameAccountID(battleNetAccountId)
+```
+**Arguments**
+* **battleNetAccountId** _(string)_
+
+**Returns**
+* **battleNetGameAccountId** _(string)_
+
+## Musician.Utils.IsBattleNetGameAccountOnline
+Indicates whenever the provided game account ID is online
+```lua
+isOnline = Musician.Utils.IsBattleNetGameAccountOnline(gameAccountId)
+```
+**Arguments**
+* **gameAccountId** _(int)_
+
+**Returns**
+* **isOnline** _(string)_
 
 ## Musician.Utils.GetChatIcon
 Return the code to insert an icon in a chat message or a text string
