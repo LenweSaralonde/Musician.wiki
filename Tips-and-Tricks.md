@@ -1,16 +1,10 @@
 Some cool tips and tricks you can try to improve your experience with Musician.
-- [Play live using a MIDI keyboard](#play-live-using-a-midi-keyboard)
 - [Character animation while playing music](#character-animation-while-playing-music)
+- [Play live using a MIDI keyboard](#play-live-using-a-midi-keyboard)
 - [Synchronize and backup the songs  in MusicianList using a cloud service](#synchronize-and-backup-the-songs-in-musicianlist-using-a-cloud-service)
 - [Copy the songs saved in MusicianList from WoW Retail to WoW Classic or another WoW account](#copy-the-songs-saved-in-musicianlist-from-wow-retail-to-wow-classic-or-another-wow-account)
 - [Live play percussions that are not available on the keyboard](#live-play-percussions-that-are-not-available-on-the-keyboard)
 - [Create sheet music items with Total RP Extended](#create-sheet-music-items-with-total-rp-extended)
-
-## Play live using a MIDI keyboard
-
-Playing live with a MIDI keyboard can be achieved very easily using a combination of third party software and the extra module [Musician MIDI](https://musician.lenwe.io/midi). Check out [Musician MIDI](https://musician.lenwe.io/midi) to learn more.
-
-![Live play with a MIDI keyboard](video/midi-keyboard-test.jpeg)
 
 ## Character animation while playing music
 
@@ -32,6 +26,12 @@ To start/stop playing with the item, you can use the following macro :
 This macro works for both English and French versions.
 
 If you play in another language, you should edit the item name in the `/use` command.
+
+## Play live using a MIDI keyboard
+
+Playing live with a MIDI keyboard can be achieved very easily using a combination of third party software and the extra module [Musician MIDI](https://musician.lenwe.io/midi). Check out [Musician MIDI](https://musician.lenwe.io/midi) to learn more.
+
+![Live play with a MIDI keyboard](video/midi-keyboard-test.jpeg)
 
 ## Synchronize and backup the songs in MusicianList using a cloud service
 This is useful if you play on multiple computers (ie a desktop and a laptop) and want your song list to be automatically synchronized on both machines.
