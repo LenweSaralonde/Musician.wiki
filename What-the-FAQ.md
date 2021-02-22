@@ -45,7 +45,7 @@ Alternatively, you can use the [Twitch Client](https://www.curseforge.com/twitch
 
 It's technically not feasible for an add-on such as Musician to interact with your character model and make it hold a musical instrument.
 
-However, you can use some tricks such as the [Blingtron's Circuit Design Tutorial](https://www.wowhead.com/item=132518/blingtrons-circuit-design-tutorial) toy to make your character's hands move while playing and provide a more immersive roleplay experience.
+For a more immersive roleplay experience, you can use toys such as the [Blingtron's Circuit Design Tutorial](https://www.wowhead.com/item=132518/blingtrons-circuit-design-tutorial) to make your character's hands to move while playing or the [Fae Harp](https://www.wowhead.com/item=184489/fae-harp).
 
 Check the [Tips and tricks] section to learn more.
 
