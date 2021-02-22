@@ -47,7 +47,7 @@ It's technically not feasible for an add-on such as Musician to interact with yo
 
 For a more immersive roleplay experience, you can use toys such as the [Blingtron's Circuit Design Tutorial](https://www.wowhead.com/item=132518/blingtrons-circuit-design-tutorial) to make your character's hands to move while playing or the [Fae Harp](https://www.wowhead.com/item=184489/fae-harp).
 
-Check the [Tips and tricks] section to learn more.
+Check the [Tips and Tricks] section to learn more.
 
 ## Where can I find a free MIDI editor ?
 
