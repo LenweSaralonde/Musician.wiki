@@ -14,7 +14,9 @@ Playing live with a MIDI keyboard can be achieved very easily using a combinatio
 
 ## Character animation while playing music
 
-You can use the toy [Blingtron's Circuit Design Tutorial](https://www.wowhead.com/item=132518/blingtrons-circuit-design-tutorial) to make your character's hands move while playing, as if you were actually holding and playing an instrument.
+For a more immersive roleplay experience, you can use instrument toys such as the [Fae Harp](https://www.wowhead.com/item=184489/fae-harp) while playing music. The audio from the instrument toy is automatically muted so you can play your own music.
+
+For the other instruments, you can use the [Blingtron's Circuit Design Tutorial](https://www.wowhead.com/item=132518/blingtrons-circuit-design-tutorial) toy to make your character's hands to move while playing, as if you were actually holding and playing an instrument.
 
 ![Character animation](img/hands-animation.gif)
 
