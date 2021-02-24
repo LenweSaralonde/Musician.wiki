@@ -17,6 +17,8 @@ Main module
   * [Musician.MutePlayer](#musicianmuteplayer)
   * [Musician.PlayerIsMuted](#musicianplayerismuted)
   * [Musician.SetupHooks](#musiciansetuphooks)
+  * [Musician.SaveFramePosition](#musiciansaveframeposition)
+  * [Musician.RestoreFramePosition](#musicianrestoreframeposition)
   * [Musician.AddTipsAndTricks](#musicianaddtipsandtricks)
   * [Musician.ShowTipsAndTricks](#musicianshowtipsandtricks)
 
@@ -154,6 +156,22 @@ Setup hooks
 ```lua
 Musician.SetupHooks()
 ```
+
+## Musician.SaveFramePosition
+Save the frame after it was moved
+```lua
+Musician.SaveFramePosition(frame)
+```
+**Arguments**
+* **frame** _(Frame)_
+
+## Musician.RestoreFramePosition
+Restore the frame position on startup
+```lua
+Musician.RestoreFramePosition(frame)
+```
+**Arguments**
+* **frame** _(Frame)_
 
 ## Musician.AddTipsAndTricks
 Add a tips and tricks callback
