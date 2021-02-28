@@ -15,7 +15,10 @@ Utility functions
   * [Musician.Utils.GetFullPlayerName](#musicianutilsgetfullplayername)
   * [Musician.Utils.FormatPlayerName](#musicianutilsformatplayername)
   * [Musician.Utils.IsBattleNetID](#musicianutilsisbattlenetid)
-  * [Musician.Utils.GetBattleNetGameAccountID](#musicianutilsgetbattlenetgameaccountid)
+  * [Musician.Utils.GetBattleNetAccountID](#musicianutilsgetbattlenetaccountid)
+  * [Musician.Utils.GetBattleNetAccount](#musicianutilsgetbattlenetaccount)
+  * [Musician.Utils.GetBattleNetGameAccount](#musicianutilsgetbattlenetgameaccount)
+  * [Musician.Utils.GetBattleNetGameAccounts](#musicianutilsgetbattlenetgameaccounts)
   * [Musician.Utils.IsBattleNetGameAccountOnline](#musicianutilsisbattlenetgameaccountonline)
   * [Musician.Utils.GetChatIcon](#musicianutilsgetchaticon)
   * [Musician.Utils.GetPlayerPosition](#musicianutilsgetplayerposition)
@@ -187,12 +190,12 @@ playerLink = Musician.Utils.GetPlayerLink(player)
 * **playerLink** _(string)_
 
 ## Musician.Utils.GetFullPlayerName
-Get player full name with realm slug or Battle.net account name if a Battle.net game account ID is provided
+Get player full name with realm slug or Battle.net account name if a Battle.net game account ID is provided.
 ```lua
-fullPlayerName = Musician.Utils.GetFullPlayerName(player)
+fullPlayerName = Musician.Utils.GetFullPlayerName(playerOrGameAccountID)
 ```
 **Arguments**
-* **player** _(string)_
+* **playerOrGameAccountID** _(string|number)_
 
 **Returns**
 * **fullPlayerName** _(string)_
@@ -209,37 +212,70 @@ formattedPlayerName = Musician.Utils.FormatPlayerName(player)
 * **formattedPlayerName** _(string)_
 
 ## Musician.Utils.IsBattleNetID
-Return true when the provided player name is a Battle.net ID
+Return true when the provided player name is a Battle.net account ID or Battle.net game account ID.
 ```lua
 isBattleNetID = Musician.Utils.IsBattleNetID(playerName)
 ```
 **Arguments**
-* **playerName** _(string)_
+* **playerName** _(string|number)_
 
 **Returns**
 * **isBattleNetID** _(boolean)_
 
-## Musician.Utils.GetBattleNetGameAccountID
-Get Battle.net game account ID from the Battle.net account ID.
+## Musician.Utils.GetBattleNetAccountID
+Get the Battle.net account ID from the Battle.net game account ID.
 ```lua
-battleNetGameAccountId = Musician.Utils.GetBattleNetGameAccountID(battleNetAccountId)
+accountID = Musician.Utils.GetBattleNetAccountID(gameAccountID)
 ```
 **Arguments**
-* **battleNetAccountId** _(string)_
+* **gameAccountID** _(number)_
 
 **Returns**
-* **battleNetGameAccountId** _(string)_
+* **accountID** _(number)_
+
+## Musician.Utils.GetBattleNetAccount
+Get Battle.net account info for provided Battle.net account ID.
+```lua
+accountInfo = Musician.Utils.GetBattleNetAccount(accountID)
+```
+**Arguments**
+* **accountID** _(number)_
+
+**Returns**
+* **accountInfo** _(table)_
+
+## Musician.Utils.GetBattleNetGameAccount
+Get Battle.net WoW game account info for provided Battle.net game account ID.
+```lua
+gameAccountInfo = Musician.Utils.GetBattleNetGameAccount(gameAccountID)
+```
+**Arguments**
+* **gameAccountID** _(number)_
+
+**Returns**
+* **gameAccountInfo** _(table)_
+
+## Musician.Utils.GetBattleNetGameAccounts
+Get WoW game accounts info for provided Battle.net account ID.
+```lua
+gameAccountsInfo = Musician.Utils.GetBattleNetGameAccounts(accountID)
+```
+**Arguments**
+* **accountID** _(number)_
+
+**Returns**
+* **gameAccountsInfo** _(table)_
 
 ## Musician.Utils.IsBattleNetGameAccountOnline
-Indicates whenever the provided game account ID is online
+Indicates whenever the provided Battle.net game account ID is online
 ```lua
-isOnline = Musician.Utils.IsBattleNetGameAccountOnline(gameAccountId)
+isOnline = Musician.Utils.IsBattleNetGameAccountOnline(gameAccountID)
 ```
 **Arguments**
-* **gameAccountId** _(int)_
+* **gameAccountID** _(number)_
 
 **Returns**
-* **isOnline** _(string)_
+* **isOnline** _(boolean)_
 
 ## Musician.Utils.GetChatIcon
 Return the code to insert an icon in a chat message or a text string
@@ -491,15 +527,15 @@ locale = Musician.Utils.GetRealmLocale()
 * **locale** _(string)_ 'en', 'fr' etc.
 
 ## Musician.Utils.NormalizePlayerName
-Return the normalized player name, including realm slug
+Return the normalized player name, including realm slug. Normalized player name is a number if a Battle.net account ID or Battle.net game account ID is provided.
 ```lua
 normalizedPlayerName = Musician.Utils.NormalizePlayerName(playerName)
 ```
 **Arguments**
-* **playerName** _(string)_
+* **playerName** _(string|number)_
 
 **Returns**
-* **normalizedPlayerName** _(string)_
+* **normalizedPlayerName** _(string|number)_
 
 ## Musician.Utils.NormalizeSongName
 Return the normalized song name
