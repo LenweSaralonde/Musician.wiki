@@ -44,9 +44,11 @@ Don't move or copy the .sfz files out of the add-on's `soundfonts` folder becaus
 
 You may also need to explicitly select **VirtualMIDISynth #1** as **MIDI Out** device in your MIDI software.
 
-Keep in mind that even if your music sounds very close to as it would do in-game, some of the [limitations](#limitations) do not apply with VirtualMIDISynth and should be taken in consideration while composing your MIDI sequence.
-
 If you have installed additional instruments such as the [piano](https://www.curseforge.com/wow/addons/musician-piano) and wish to use them in VirtualMIDISynth, you will have to edit each MIDI program the instrument is mapped to assign its .sfz soundfont.
+
+Don't copy/move the .sfz/.ogg files out of the add-on folders. Always use the original files within the add-on since those can have updates in the future.
+
+Keep in mind that even if your music sounds very close to as it would do in-game, some of the [limitations](#limitations) do not apply with VirtualMIDISynth and should be taken in consideration while composing your MIDI sequence.
 
 # Play live
 You can play live using your computer keyboard like a piano. However, it's not the most convenient way to play.
