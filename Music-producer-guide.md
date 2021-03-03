@@ -77,7 +77,7 @@ In this document, MIDI programs are indexed from 0 to 127.
 * **Bass guitar** _(33 Electric Fingered Bass)_
 
 ## Percussions
-* **Traditional "bardcore" percussion set** _(0 Standard kit / Acoustic Grand Piano on MIDI channel 10)_ - Collection of traditional percussions including frame drums (bodhrán), tambourines (riq), shakers, djembe etc.
+* **Traditional "bardcore" percussion set** _(0 Standard kit / Acoustic Grand Piano on MIDI channel 10)_ - Collection of traditional percussions including frame drums (bodhrán), tambourines (riq), shakers, djembe etc. Check the mapping [here](https://github.com/LenweSaralonde/Musician/blob/master/constants/Musician.MidiMapping.lua#L187)
 * **Standard drum set** _(16 Power kit / Drawbar Organ on MIDI channel 10)_ - The typical General MIDI standard drum kit. Suitable for pop and heavy metal songs.
 * **War drums** _(47 Timpani)_ - Single octave frame drum (bodhrán). Notes are repeated among octaves.
 * **Woodblock** _(115 Woodblock)_
