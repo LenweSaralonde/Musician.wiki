@@ -7,7 +7,7 @@ Frequently asked questions
 - [Why don't we see any animation on my character while playing ?](#why-dont-we-see-any-animation-on-my-character-while-playing)
 - [Where can I find a free MIDI editor ?](#where-can-i-find-a-free-midi-editor)
 - [I get the error "*Invalid music code*" for every MIDI file I try to import. What's going on ?](#i-get-the-error-invalid-music-code-for-every-midi-file-i-try-to-import-whats-going-on)
-- [Can I play copyrighted songs with Musician ?](#can-i-play-copyrighted-songs-with-musician)
+- [Can I play copyrighted songs with Musician ?](#can-i-play-copyrighted-songs-with-musician-)
 
 ## Where can I find music to play with Musician ?
 
