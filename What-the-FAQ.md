@@ -6,7 +6,8 @@ Frequently asked questions
 - [How to update my add-on ?](#how-to-update-my-add-on)
 - [Why don't we see any animation on my character while playing ?](#why-dont-we-see-any-animation-on-my-character-while-playing)
 - [Where can I find a free MIDI editor ?](#where-can-i-find-a-free-midi-editor)
-- [I get the error "*Invalid music code*" for every MIDI file I try to import. What's going on?](#i-get-the-error-invalid-music-code-for-every-midi-file-i-try-to-import-whats-going-on)
+- [I get the error "*Invalid music code*" for every MIDI file I try to import. What's going on ?](#i-get-the-error-invalid-music-code-for-every-midi-file-i-try-to-import-whats-going-on)
+- [Can I play copyrighted songs with Musician ?](#can-i-play-copyrighted-songs-with-musician)
 
 ## Where can I find music to play with Musician ?
 
@@ -75,3 +76,19 @@ Be sure you run the latest version of the add-on. Check that the version number 
 
 If you use the Twitch Client, it has a bug that sometimes incorrectly shows your add-ons as "up-to-date" while they're not.
 Head to [musician.lenwe.io](https://musician.lenwe.io/) to download the latest version and install it manually see [How to update my add-on ?](#how-to-update-my-add-on-) above.
+
+## Can I play copyrighted songs with Musician ?
+
+tl;dr **Yes**
+
+Billions of songs are available to download for free as MIDI files on the Internet. Like audio recordings and sheet music, MIDI files may be copyrighted, even if they're available for free. The copyright may cover the original composition and/or the MIDI sequencing work and/or the recording of the live performance.
+
+This means you should not publicly play, broadcast or share a MIDI file without consent of the composer and/or the creator of the MIDI file, or without a proper license such as *Creative Commons* or *Public Domain*. 
+
+On the other hand, for the private use of copyrighted material, you don't need any form of consent or license.
+
+World of Warcraft is a subscription-based game, which means that WoW realms are not publicly accessible to non-subscribers. It's perfectly fine to play and share copyrighted songs with a handful of players in World of Warcraft. You don't risk anything by doing so since you're unlikely to encounter music copyright lawyers lurking around WoW realms that would sue you or report you to Blizzard for some reason.
+
+However, if you upload a recording of a copyrighted song being played in WoW using Musician on a publicly accessible space such as YouTube or if you broadcast live a Musician performance on Twitch, you might receive a copyright/DMCA claim. This results most of the time in your video being identified as a cover of the song but in the worst case scenario, this might end up in your video being muted, removed or even your channel banned.
+
+In addition, it's OK to share free MIDI files with your friends or in game using the song links. However, you should refrain from posting publicly in social media or in Discord public channels any MIDI file that could be copyrighted. Instead, share the URL of the web page where the MIDI can be downloaded from or the direct URL to the MIDI file.
