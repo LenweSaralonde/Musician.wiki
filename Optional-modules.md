@@ -3,12 +3,12 @@ Optional modules for Musician
 ## Musician List
 Save and load your songs in game, without needing to use the web converter every time.
 
-[Download Musician List](https://musician.lenwe.io/list)
+[Download Musician List](https://musician.lenwe.io/list) / [GitHub repo](https://github.com/LenweSaralonde/MusicianList/)
 
 ## Musician MIDI
 Play live using a MIDI controller and free software.
 
-[Download Musician MIDI](https://musician.lenwe.io/midi)
+[Download Musician MIDI](https://musician.lenwe.io/midi) / [GitHub repo](https://github.com/LenweSaralonde/MusicianMIDI/)
 
 ## Extra instruments
 The following plugins add more instruments to Musician. 
