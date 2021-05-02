@@ -26,8 +26,7 @@ msg.SOME_LIST_NAME["some-list-key"] = "Some value"
 * Only the text after the `=` sign should be modified. 
 * Untranslated strings are in English and are commented out by a double dash `--`. Remove the `--` when you're done.
 * The text is always within double quotes `"` (ie `"text"`). If you need to put double quotes inside your string, you should escape them with a backslash (`\`), as follows `"Get the \"Musician\" add-on to become a bard!"`
-* Text between curly braces `{` and `}` are variables and should not be translated.
-* Always keep your strings as a single line. You can use the `\n` character for carriage returns.
+* Text between curly braces `{` and `}` are placeholders and should not be translated.
+* Always keep your text as a single line. You can use the `\n` character for carriage returns.
 * You can add a comment after your string using a double dash `--`
-* Comments on a single line that start with `--` or `---` are sections. Don't edit them
-* In addition, there are also some bits of LUA code, don't modify them.
+* Comments on a single line that start with `--` or `---` are sections. Don't edit them.
