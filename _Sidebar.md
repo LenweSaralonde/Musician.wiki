@@ -4,6 +4,7 @@
 * [[What the FAQ]]
 * [[Tips and Tricks]]
 * [[Music producer guide]]
+* [[Localization]]
 * [[Technical design]]
 * [[API documentation]]
 
