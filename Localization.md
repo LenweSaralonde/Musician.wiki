@@ -15,11 +15,11 @@ The translation in the following languages was made using [Google Translate](htt
 * Russian
 * Traditional Chinese (Taiwan)
 
+The [localization tab on CurseForge](https://www.curseforge.com/wow/addons/story-teller/localization) is the most straightforward way to edit translations. However its UI is very limited and it might be a hassle to translate a large amount of strings. We may recommend using the GitHub method instead. If you are not familiar with any of those methods, feel free to get in touch with the dev team on [Discord](https://discord.gg/ypfpGxK) so we can find out what is the easiest solution for you.
+
 You may also like to translate the [[Optional modules]].
 
-If you are not familiar with the localization process, feel free to get in touch with the dev team on [Discord](https://discord.gg/ypfpGxK) so we can find out what is the easiest solution for you.
-
-### Contribute using GitHub
+## Contribute using GitHub
 
 The git localization process is very straightforward. All you need is a GitHub account:
 1. Fork the project on your account ;
@@ -28,7 +28,7 @@ The git localization process is very straightforward. All you need is a GitHub a
 4. Commit and push changes ;
 5. Issue a pull request to the main project.
 
-### Localization guide
+## Localization guide
 
 The translation files are located under the add-on `locale` folder. These are `.lua` files named after the add-on and locale code. For example, Musician's spanish locale file is `Musician.es.lua`. You can edit them with any text editor or even directly on GitHub so you don't need to install anything on your machine.
 
