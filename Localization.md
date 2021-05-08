@@ -6,7 +6,7 @@ For now, the add-on and its [[Optional modules]] have been translated in the fol
 * French
 * Simplified Chinese (by Grayson Blackclaw)
 
-The translation in the following languages was made using [http://translate.google.com/](Google Translate) so they need to be reworked by humans:
+The translation in the following languages was made using [https://translate.google.com/](Google Translate) so they need to be reworked by humans:
 * German
 * Spanish
 * Italian
