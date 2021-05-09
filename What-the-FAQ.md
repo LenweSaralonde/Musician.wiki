@@ -11,7 +11,7 @@ Frequently asked questions
 
 ## Where can I find music to play with Musician ?
 
-Musician works with MIDI files, which are basically electronic sheet music. You can search for MIDI files on the web by adding the keyword `midi`.
+Musician works with MIDI files, which are basically electronic sheet music. You can search for songs in MIDI format on the web by adding the keyword `midi` in your query.
 
 Finally, the [#cool-midi](https://discord.gg/HjFyCWY) channel on [Discord](https://discord.gg/HjFyCWY) is a good place to find some music to start with!
 
