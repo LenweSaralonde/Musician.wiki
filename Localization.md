@@ -1,12 +1,11 @@
-## How can I contribute to the add-on localization ?
-If you want to contribute to the project and translate Musician in your language, you can do so by forking the project on GitHub or using the [localization tab on CurseForge](https://www.curseforge.com/wow/addons/story-teller/localization).
-
-For now, the add-on and its [[Optional modules]] have been translated in the following languages:
+[Musician](https://github.com/LenweSaralonde/Musician) and its plugins [MusicianList](https://github.com/LenweSaralonde/MusicianList) and [MusicianMIDI](https://github.com/LenweSaralonde/MusicianMIDI) are available in the following languages:
 * English
 * French
 * Simplified Chinese (by Grayson Blackclaw)
 
-The translation in the following languages was made using [Google Translate](https://translate.google.com/) so they need to be reworked by humans:
+The add-ons also have been translated in other languages supported by WoW but using [Google Translate](https://translate.google.com/). The resulting translations may be erratic so they need to be verified and corrected by real humans.
+
+The translations that need to be reworked are:
 * German
 * Spanish
 * Italian
@@ -15,22 +14,15 @@ The translation in the following languages was made using [Google Translate](htt
 * Russian
 * Traditional Chinese (Taiwan)
 
-The [localization tab on CurseForge](https://www.curseforge.com/wow/addons/story-teller/localization) is the most straightforward way to edit translations. However its UI is very limited and it might be a hassle to translate a large amount of strings. We may recommend using the GitHub method instead. If you are not familiar with any of those methods, feel free to get in touch with the dev team on [Discord](https://discord.gg/ypfpGxK) so we can find out what is the easiest solution for you.
+If you want to contribute to the project and translate Musician and its [[Optional modules]] in your language, you can do so by forking the project on GitHub or using the localization tab on CurseForge.
 
-You may also like to translate the [[Optional modules]].
+The GitHub method is preferred because you can test the result by yourself in-game and is much more faster than Curseforge which is very limited and may be a hassle to deal with a large amount of string. Feel free to get in touch with the dev team on [Discord](https://discord.gg/ypfpGxK) so we can find out what is the best solution for you.
 
 ## Contribute using GitHub
 
-The git localization process is very straightforward. All you need is a GitHub account:
-1. Fork the project on your account ;
-2. Pull the latest changes from the main repo into your forked repo ;
-3. Perform the modifications in the locale file of your language (see guide below) ;
-4. Commit and push changes ;
-5. Issue a pull request to the main project.
+The GitHub localization workflow is the same as for any git project: clone the project in your own GitHub account, make your changes then create a pull request.
 
-## Localization guide
-
-The translation files are located under the add-on `locale` folder. These are `.lua` files named after the add-on and locale code. For example, Musician's spanish locale file is `Musician.es.lua`. You can edit them with any text editor or even directly on GitHub so you don't need to install anything on your machine.
+The translation files are located under the add-on `locale` folder. These are `.lua` files named after the add-on and locale code. For example, Musician's spanish locale file is `Musician.es.lua`. You can edit them with any text editor.
 
 Translation strings always begin with `msg.` as follows:
 ```lua
@@ -43,7 +35,7 @@ msg.SOME_LIST_NAME["some-list-key"] = "Some value"
 * Only the text after the `=` sign should be modified. 
 * Untranslated strings are in English and are commented out by a double dash `--`. Remove the `--` when you're done.
 * The text is always within double quotes `"` (ie `"text"`). If you need to put double quotes inside your string, you should escape them with a backslash (`\`), as follows `"Get the \"Musician\" add-on to become a bard!"`
-* Text between curly braces `{` and `}` are placeholders and should not be translated.
+* Text between curly braces `{` and `}` are placeholders and **should not** be translated.
 * Always keep your text as a single line. You can use the `\n` character for carriage returns.
 * You can add a comment after your string using a double dash `--`
 * Comments on a single line that start with `--` or `---` are sections. Don't edit them.
