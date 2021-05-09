@@ -18,7 +18,7 @@ If you want to contribute to the project and translate Musician and its [[Option
 
 The GitHub method is preferred because you can test the result by yourself in-game and is much more faster than Curseforge which is very limited and may be a hassle to deal with a large amount of string. Feel free to get in touch with the dev team on [Discord](https://discord.gg/ypfpGxK) so we can find out what is the best solution for you.
 
-## Contribute using GitHub
+## Contribute using GitHub (recommended)
 
 The GitHub localization workflow is the same as for any git project: clone the project in your own GitHub account, make your changes then create a pull request.
 
@@ -39,3 +39,8 @@ msg.SOME_LIST_NAME["some-list-key"] = "Some value"
 * Always keep your text as a single line. You can use the `\n` character for carriage returns.
 * You can add a comment after your string using a double dash `--`
 * Comments on a single line that start with `--` or `---` are sections. Don't edit them.
+
+## Contribute using CurseForge
+* [Musician](https://www.curseforge.com/wow/addons/musician/localization)
+* [MusicianList](https://www.curseforge.com/wow/addons/musicianlist/localization)
+* [MusicianMIDI](https://www.curseforge.com/wow/addons/musicianmidi/localization)
