@@ -16,13 +16,15 @@ The translations that need to be reworked are:
 
 If you want to contribute to the project and translate Musician and its [[Optional modules]] in your language, you can do so by forking the project on GitHub or using the localization tab on CurseForge.
 
-The GitHub method is preferred because you can test the result by yourself in-game and is much more faster than Curseforge which is very limited and may be a hassle to deal with a large amount of string. Feel free to get in touch with the dev team on [Discord](https://discord.gg/ypfpGxK) so we can find out what is the best solution for you.
+The GitHub method is preferred because you can test the result by yourself in-game and is much more faster than Curseforge which is very limited and may be a hassle to deal with a large amount of strings. In addition, changes made to the GitHub repo have priority over CurseForge so if several translators make modifications in the GitHub repo while others do so on CurseForge for the same language, the work done on CurseForge might be lost.
+
+Get in touch with the dev team on [Discord](https://discord.gg/ypfpGxK) so we can find out what is the best solution for you.
 
 ## Contribute using GitHub (recommended)
 
 The GitHub localization workflow is the same as for any git project: clone the project in your own GitHub account, make your changes then create a pull request.
 
-The translation files are located under the add-on `locale` folder. These are `.lua` files named after the add-on and locale code. For example, Musician's spanish locale file is `Musician.es.lua`. You can edit them with any text editor.
+The translation files are located under the add-on `locale` folder. These are `.lua` files named after the add-on and locale code. For example, Musician's spanish locale file is `Musician.es.lua`.
 
 Translation strings always begin with `msg.` as follows:
 ```lua
@@ -41,6 +43,11 @@ msg.SOME_LIST_NAME["some-list-key"] = "Some value"
 * Comments on a single line that start with `--` or `---` are sections. Don't edit them.
 
 ## Contribute using CurseForge
+You need a CurseForge account to be able to edit the add-ons' localization. Just head to the add-on's Localization tab and make the modifications you want:
 * [Musician](https://www.curseforge.com/wow/addons/musician/localization)
 * [MusicianList](https://www.curseforge.com/wow/addons/musicianlist/localization)
 * [MusicianMIDI](https://www.curseforge.com/wow/addons/musicianmidi/localization)
+
+**Please always notify the dev team on [Discord](https://discord.gg/ypfpGxK)** about the changes you made so they can be included in the add-on and you be credited for your work. This also prevents your work from being lost.
+
+Don't translate the text between curly braces `{` and `}`. These are placeholders and **should not** be translated.
