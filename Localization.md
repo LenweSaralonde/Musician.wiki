@@ -16,7 +16,7 @@ The translations that need to be reworked are:
 
 If you want to contribute to the project and translate Musician and its [[Optional modules]] in your language, you can do so by forking the project on GitHub or using the localization tab on CurseForge.
 
-The GitHub method is preferred because you can test the result by yourself in-game and is much more faster than Curseforge which is very limited and may be a hassle to deal with a large amount of strings. In addition, changes made to the GitHub repo have priority over CurseForge so if several translators make modifications in the GitHub repo while others do so on CurseForge for the same language, the work done on CurseForge might be lost.
+The GitHub method is preferred because you can test the result by yourself in-game and is much more faster than Curseforge which is very limited and may be a hassle to deal with a large amount of strings. In addition, changes made to the GitHub repo have priority over CurseForge so if several translators make modifications in the GitHub repo while others do so on CurseForge for the same language, the work done on CurseForge can be lost.
 
 Get in touch with the dev team on [Discord](https://discord.gg/ypfpGxK) so we can find out what is the best solution for you.
 
