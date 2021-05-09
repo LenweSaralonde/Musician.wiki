@@ -52,5 +52,5 @@ You need a CurseForge account to be able to edit the add-ons' localization. Just
 
 Don't translate the text between curly braces `{` and `}`. These are placeholders and **should not** be translated.
 
-**Please always notify the dev team on [Discord](https://discord.gg/ypfpGxK)** whan you made changes on CurseForge so they can be included in the add-on and you can be credited for your work. This also prevents your work from being lost accidentally.
+**Please always notify the dev team on [Discord](https://discord.gg/ypfpGxK)** after you made changes on CurseForge so they can be included in the add-on and you can be credited for your work. This also prevents your work from being lost accidentally.
 
