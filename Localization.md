@@ -42,12 +42,15 @@ msg.SOME_LIST_NAME["some-list-key"] = "Some value"
 * You can add a comment after your string using a double dash `--`
 * Comments on a single line that start with `--` or `---` are sections. Don't edit them.
 
+Always test your changes in-game before commiting. Make sure all the texts fit properly in the the UI, frames, buttons etc.
+
 ## Contribute using CurseForge
-You need a CurseForge account to be able to edit the add-ons' localization. Just head to the add-on's Localization tab and make the modifications you want:
+You need a CurseForge account to be able to edit the add-ons' localization. Just head to the add-on's Localization tab and make the modifications you like:
 * [Musician](https://www.curseforge.com/wow/addons/musician/localization)
 * [MusicianList](https://www.curseforge.com/wow/addons/musicianlist/localization)
 * [MusicianMIDI](https://www.curseforge.com/wow/addons/musicianmidi/localization)
 
-**Please always notify the dev team on [Discord](https://discord.gg/ypfpGxK)** about the changes you made so they can be included in the add-on and you can be credited for your work. This also prevents your work from being lost accidentally.
-
 Don't translate the text between curly braces `{` and `}`. These are placeholders and **should not** be translated.
+
+**Please always notify the dev team on [Discord](https://discord.gg/ypfpGxK)** whan you made changes on CurseForge so they can be included in the add-on and you can be credited for your work. This also prevents your work from being lost accidentally.
+
