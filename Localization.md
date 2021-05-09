@@ -1,18 +1,18 @@
 [Musician](https://github.com/LenweSaralonde/Musician) and its plugins [MusicianList](https://github.com/LenweSaralonde/MusicianList) and [MusicianMIDI](https://github.com/LenweSaralonde/MusicianMIDI) are available in the following languages:
-* English
-* French
-* Simplified Chinese (by Grayson Blackclaw)
+* 🇺🇸 English
+* 🇫🇷 French
+* 🇨🇳 Simplified Chinese (by Grayson Blackclaw)
 
 The add-ons also have been translated in other languages supported by WoW but using [Google Translate](https://translate.google.com/). The resulting translations may be erratic so they need to be verified and corrected by real humans.
 
 The translations that need to be reworked are:
-* German
-* Spanish
-* Italian
-* Korean
-* Portugese
-* Russian
-* Traditional Chinese (Taiwan)
+* 🇩🇪 German
+* 🇪🇸 Spanish
+* 🇮🇹 Italian
+* 🇰🇷 Korean
+* 🇵🇹 Portugese
+* 🇷🇺 Russian
+* 🇹🇼 Traditional Chinese
 
 If you want to contribute to the project and translate Musician and its [[Optional modules]] in your language, you can do so by forking the project on GitHub or using the localization tab on CurseForge.
 
@@ -48,6 +48,6 @@ You need a CurseForge account to be able to edit the add-ons' localization. Just
 * [MusicianList](https://www.curseforge.com/wow/addons/musicianlist/localization)
 * [MusicianMIDI](https://www.curseforge.com/wow/addons/musicianmidi/localization)
 
-**Please always notify the dev team on [Discord](https://discord.gg/ypfpGxK)** about the changes you made so they can be included in the add-on and you be credited for your work. This also prevents your work from being lost.
+**Please always notify the dev team on [Discord](https://discord.gg/ypfpGxK)** about the changes you made so they can be included in the add-on and you can be credited for your work. This also prevents your work from being lost accidentally.
 
 Don't translate the text between curly braces `{` and `}`. These are placeholders and **should not** be translated.
