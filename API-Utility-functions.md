@@ -499,7 +499,7 @@ Musician.Utils.MuteGameMusic(force)
 * **force** _(boolean)_
 
 ## Musician.Utils.SetInstrumentToysMuted
-Mute or unmute music from instrument toys
+Mute or unmute music from instrument toys (Retail only)
 ```lua
 Musician.Utils.SetInstrumentToysMuted(isMuted)
 ```
