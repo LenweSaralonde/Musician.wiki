@@ -5,6 +5,7 @@ Some cool tips and tricks you can try to improve your experience with Musician.
 - [Copy the songs saved in MusicianList from WoW Retail to WoW Classic or another WoW account](#copy-the-songs-saved-in-musicianlist-from-wow-retail-to-wow-classic-or-another-wow-account)
 - [Live play percussions that are not available on the keyboard](#live-play-percussions-that-are-not-available-on-the-keyboard)
 - [Create sheet music items with Total RP Extended](#create-sheet-music-items-with-total-rp-extended)
+- [Deal with long notes](#deal-with-long-notes)
 
 ## Character animation while playing music
 
@@ -61,3 +62,13 @@ You can check out [the Wikipedia page of the General MIDI standard](https://en.w
 Total RP Extended allows you to create sheet music in the form of roleplaying items that you can trade with the other players.
 
 Since version 1.7.0.0, Musician includes a build-in feature to generate sheet music items from the loaded song. Just click the **Export** button on the main window to make one.
+
+## Deal with long notes
+
+Due to technical limitations of the Blizzard UI sound API, the notes in Musician can't be held longer than 6 seconds. This may sound odd for some songs, for example with bagpipe drones.
+
+The trick is to open the song in a MIDI editor then to split long notes at some point it won't be noticeable, for example at the begining of a bar.
+
+Here is a [quick example using FL Studio](https://i.ytimg.com/vi/8KQfWFg9rYk/maxresdefault.jpg):
+
+[![[Musician] Splitting long MIDI notes](https://i.ytimg.com/vi/8KQfWFg9rYk/hqdefault.jpg)](https://youtu.be/8KQfWFg9rYk)
