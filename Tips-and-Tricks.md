@@ -67,7 +67,7 @@ Since version 1.7.0.0, Musician includes a build-in feature to generate sheet mu
 
 Due to technical limitations of the Blizzard UI sound API, the notes in Musician can't be held longer than 6 seconds. This may sound odd for some songs, for example with bagpipe drones.
 
-The trick is to open the song in a MIDI editor then to split long notes at some point it won't be noticeable, for example at the begining of a bar.
+The trick is to open the song in a MIDI editor to manually split long notes at some point it won't be noticeable, for example at the begining of a bar.
 
 Here is a [quick example using FL Studio](https://i.ytimg.com/vi/8KQfWFg9rYk/maxresdefault.jpg):
 
