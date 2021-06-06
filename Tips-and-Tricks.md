@@ -71,4 +71,4 @@ The trick is to open the song in a MIDI editor then to split long notes at some 
 
 Here is a [quick example using FL Studio](https://i.ytimg.com/vi/8KQfWFg9rYk/maxresdefault.jpg):
 
-[![[Musician] Splitting long MIDI notes](https://i.ytimg.com/vi/8KQfWFg9rYk/hqdefault.jpg)](https://youtu.be/8KQfWFg9rYk)
+[![[Musician] Splitting long MIDI notes](img/long-note-split.gif)](https://youtu.be/8KQfWFg9rYk)
