@@ -8,7 +8,7 @@ Musician relies on 2 core functions of the WoW API: [PlaySoundFile](https://wow.
 ```lua
 willPlay, soundHandle = PlaySoundFile(soundFile, channel)
 ```
-[PlaySoundFile](https://wow.gamepedia.com/API_PlaySoundFile) accepts a path to an OGG  file and a game sound channel. In our case, sounds are always played through the `SFX` channel so they are affected by the environmental audio effects (i.e. reverb when inside the Stormwind Cathedral etc.) which provides a more immersive experience.
+[PlaySoundFile](https://wow.gamepedia.com/API_PlaySoundFile) accepts a path to an OGG file and a game audio channel. In our case, sounds are always played through the `SFX` channel so they are affected by the environmental audio effects (i.e. reverb when inside the Stormwind Cathedral etc.) which provides a more immersive experience.
 
 The note keeps playing until [StopSound](https://wow.gamepedia.com/API_StopSound) is called or when the note exceeds the actual sound file duration.
 
