@@ -40,6 +40,11 @@ Utility functions
   * [Musician.Utils.SongIsPlaying](#musicianutilssongisplaying)
   * [Musician.Utils.MuteGameMusic](#musicianutilsmutegamemusic)
   * [Musician.Utils.SetInstrumentToysMuted](#musicianutilssetinstrumenttoysmuted)
+  * [Musician.Utils.GetMaxPolyphony](#musicianutilsgetmaxpolyphony)
+  * [Musician.Utils.GetCurrentAudioSettings](#musicianutilsgetcurrentaudiosettings)
+  * [Musician.Utils.GetNewAudioSettings](#musicianutilsgetnewaudiosettings)
+  * [Musician.Utils.UpdateAudioSettings](#musicianutilsupdateaudiosettings)
+  * [Musician.Utils.AdjustAudioSettings](#musicianutilsadjustaudiosettings)
   * [Musician.Utils.GetNormalizedRealmName](#musicianutilsgetnormalizedrealmname)
   * [Musician.Utils.GetRealmLocale](#musicianutilsgetrealmlocale)
   * [Musician.Utils.NormalizePlayerName](#musicianutilsnormalizeplayername)
@@ -505,6 +510,52 @@ Musician.Utils.SetInstrumentToysMuted(isMuted)
 ```
 **Arguments**
 * **isMuted** _(boolean)_
+
+## Musician.Utils.GetMaxPolyphony
+Calculate the maximum polyphony depending on the enabled audio channels.
+```lua
+polyphony = Musician.Utils.GetMaxPolyphony()
+```
+
+**Returns**
+* **polyphony** _(number)_
+
+## Musician.Utils.GetCurrentAudioSettings
+Get the current audio settings.
+```lua
+audioSettings = Musician.Utils.GetCurrentAudioSettings()
+```
+
+**Returns**
+* **audioSettings** _(table)_
+
+## Musician.Utils.GetNewAudioSettings
+Get the new audio settings that differs from the provided ones.
+```lua
+newSettings = Musician.Utils.GetNewAudioSettings(oldSettings)
+```
+**Arguments**
+* **oldSettings** _(table)_ as returned by Musician.Utils.GetCurrentAudioSettings()
+
+**Returns**
+* **newSettings** _(table)_
+
+## Musician.Utils.UpdateAudioSettings
+Update the audio settings to the new provided parameters
+```lua
+Musician.Utils.UpdateAudioSettings(newSettings, [noSoundSystemRestart=false])
+```
+**Arguments**
+* **newSettings** _(table)_ as returned by Musician.Utils.GetCurrentAudioSettings() or Musician.Utils.GetNewAudioSettings()
+* **[noSoundSystemRestart=false]** _(boolean)_ Don't restart sound system when true
+
+## Musician.Utils.AdjustAudioSettings
+Automatically adjust the audio settings, if needed.
+```lua
+Musician.Utils.AdjustAudioSettings([noSoundSystemRestart=false])
+```
+**Arguments**
+* **[noSoundSystemRestart=false]** _(boolean)_ Don't restart sound system when true
 
 ## Musician.Utils.GetNormalizedRealmName
 Return the normalized realm name the player belongs to
