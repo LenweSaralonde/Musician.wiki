@@ -1,13 +1,14 @@
 Frequently asked questions
-- [Where can I find music to play with Musician ?](#where-can-i-find-music-to-play-with-musician)
-- [Importing a MIDI file every time I want to play a song is a hassle. Can't I keep my songs in game ?](#importing-a-midi-file-every-time-i-want-to-play-a-song-is-a-hassle-cant-i-keep-my-songs-in-game)
-- [Can I convert a MP3 or a YouTube video into MIDI ?](#can-i-convert-a-mp3-or-a-youtube-video-into-midi)
-- [I'm trying to configure my keyboard to play live but some keys are missing. What should I do ?](#im-trying-to-configure-my-keyboard-to-play-live-but-some-keys-are-missing-what-should-i-do)
-- [How to update my add-on ?](#how-to-update-my-add-on)
-- [Why don't we see any animation on my character while playing ?](#why-dont-we-see-any-animation-on-my-character-while-playing)
-- [Where can I find a free MIDI editor ?](#where-can-i-find-a-free-midi-editor)
-- [I get the error "*Invalid music code*" for every MIDI file I try to import. What's going on ?](#i-get-the-error-invalid-music-code-for-every-midi-file-i-try-to-import-whats-going-on)
-- [Can I play copyrighted songs with Musician ?](#can-i-play-copyrighted-songs-with-musician-)
+- [Where can I find music to play with Musician?](#where-can-i-find-music-to-play-with-musician)
+- [Importing a MIDI file every time I want to play a song is a hassle. Can't I keep my songs in game?](#importing-a-midi-file-every-time-i-want-to-play-a-song-is-a-hassle-cant-i-keep-my-songs-in-game)
+- [Can I convert a MP3 or a YouTube video into MIDI?](#can-i-convert-a-mp3-or-a-youtube-video-into-midi)
+- [I'm trying to configure my keyboard to play live but some keys are missing. What should I do?](#im-trying-to-configure-my-keyboard-to-play-live-but-some-keys-are-missing-what-should-i-do)
+- [How to update my add-on?](#how-to-update-my-add-on)
+- [Why don't we see any animation on my character while playing?](#why-dont-we-see-any-animation-on-my-character-while-playing)
+- [Why are my Sound and Dialog volume settings constantly being adjusted to the maximum?](#why-are-my-sound-and-dialog-volume-settings-constantly-being-adjusted-to-the-maximum)
+- [Where can I find a free MIDI editor?](#where-can-i-find-a-free-midi-editor)
+- [I get the error "*Invalid music code*" for every MIDI file I try to import. What's going on?](#i-get-the-error-invalid-music-code-for-every-midi-file-i-try-to-import-whats-going-on)
+- [Can I play copyrighted songs with Musician?](#can-i-play-copyrighted-songs-with-musician-)
 
 ## Where can I find music to play with Musician ?
 
@@ -50,6 +51,36 @@ For a more immersive roleplay experience, you can use toys such as the [Blingtro
 
 Check the [[Tips and tricks]] section to learn more.
 
+## Why are my Sound and Dialog volume settings constantly being adjusted to the maximum?
+
+Since version **1.7.4.0**, Musician can exploit a combination of up to 3 audio channels to play music in order to increase the maximum number of notes the add-on can play simultaneously to up to **65 notes**: **Master Volume**, **Sound** and **Dialog**.
+
+Prior to **1.7.4.0**, only **Sound** was used, allowing a polyphony of only up to **15 notes**.
+
+All 3 channels are enabled by default but you can adjust this at your will in the add-on's settings. You can also prevent your audio settings from being adjusted automatically.
+
+![Audio channels settings](img/audio-channels.png)
+
+Unlike **Master Volume** that is directly tied to the… **Master Volume** slider, **Sound** and **Dialog** have their own volume sliders. To avoid notes played through the **Sound** and **Dialog** channels to sound quieter as those played through the **Master Volume** channel, the volume of the two sub-channels should be maxed out.
+
+![Audio volume settings](img/sound-volume.png)
+
+When checked, the add-on's **Automatically adjust audio settings…** option will automatically adjust the volume of the **Sound** and **Dialog** channels when necessary, as follows:
+* **Master Volume** checked along with **Sound**: **Sound** volume is maxed out.
+* **Master Volume** checked along with **Dialog**: **Dialog** volume is maxed out.
+* **Sound** checked along with **Dialog**: The volume of the quieter channel will be adjusted to the volume of the louder.
+* No volume adjustement is made if only one channel is selected.
+
+In addition, if the resulting **Total max polyphony** is higher than the selected number of **Sound Channels** under the game sound settings, the latter will be increased as well.
+
+![Hardware sound channels](img/hardware-sound-channels.png)
+
+ The maximum value allowed by the dropdown is **High (64)** but it can actually be set to an even more higher value such as **128**. In this case, the dropdown shows **Custom**.
+
+ It's strongly recommended that you leave this setting to **Custom / 128** or at least **High (64)** since it won't noticeably affect your computer's performance, even if its specs are low.
+
+ Other add-ons relying on sound alerts such as *BigWigs* and *DBM* may also automatically adjust this setting.
+
 ## Where can I find a free MIDI editor ?
 
 On MacOS, you can get [Garage Band](https://www.apple.com/mac/garageband/) from the App Store.
@@ -61,7 +92,7 @@ Once installed, all you have to do is to configure it to use Windows' synthesize
 1. Click Midi > Settings
 
     ![MIDI Editor settings](img/MidiEditor-settings1.png)
-    
+
 2. Check **Microsoft GS Wavetable Synth 0** as **Midi output** then click **Close**
 
     ![MIDI I/O settings](img/MidiEditor-settings2.png)
@@ -83,7 +114,7 @@ tl;dr **Yes**
 
 Billions of songs are available to download for free as MIDI files on the Internet. Like audio recordings and sheet music, MIDI files may be copyrighted, even if they're available for free. The copyright may cover the original composition and/or the MIDI sequencing work and/or the recording of the live performance.
 
-This means you should not publicly play, broadcast or share a MIDI file without consent of the composer and/or the creator of the MIDI file, or without a proper license such as *Creative Commons* or *Public Domain*. 
+This means you should not publicly play, broadcast or share a MIDI file without consent of the composer and/or the creator of the MIDI file, or without a proper license such as *Creative Commons* or *Public Domain*.
 
 On the other hand, for the private use of copyrighted material, you don't need any form of consent or license.
 
