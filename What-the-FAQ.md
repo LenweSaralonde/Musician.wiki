@@ -41,7 +41,7 @@ Follow this [video tutorial](https://youtu.be/9LaQg39bcaY) to learn more.
 1. Shut the game off so you don't make things break. Download Musician's latest update from [musician.lenwe.io](https://musician.lenwe.io) and open the zip folder.
 2. Delete `Musician` in your `World of Warcraft\_retail_\Interface\AddOns` directory. Replace it with the contents in the zip folder so it looks just as it did before. (Sometimes you can just drag and drop to replace the files, but I find it safer to delete everything and replace so nothing leftover stays around.)
 
-Alternatively, you can use the [Twitch Client](https://www.curseforge.com/twitch-client) that will keep all your add-ons up to date.
+Alternatively, you can use an add-on manager such as the official [Curseforge Client](https://curseforge.overwolf.com/) that will keep all your add-ons up to date.
 
 ## Why don't we see any animation on my character while playing ?
 
@@ -105,7 +105,7 @@ Be sure you run the latest version of the add-on. Check that the version number 
 
 ![Check version on MIDI import page](img/check-version.png)
 
-If you use the Twitch Client, it has a bug that sometimes incorrectly shows your add-ons as "up-to-date" while they're not.
+If you use an app to manage your add-ons, make sure it has installed the update properly.
 Head to [musician.lenwe.io](https://musician.lenwe.io/) to download the latest version and install it manually see [How to update my add-on ?](#how-to-update-my-add-on-) above.
 
 ## Can I play copyrighted songs with Musician ?
