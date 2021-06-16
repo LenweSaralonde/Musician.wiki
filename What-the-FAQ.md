@@ -61,7 +61,7 @@ All 3 channels are enabled by default but you can adjust this at your will in th
 
 ![Audio channels settings](img/audio-channels.png)
 
-Unlike **Master Volume** that is directly tied to the… **Master Volume** slider, **Sound** and **Dialog** have their own volume sliders. To avoid notes played through the **Sound** and **Dialog** channels to sound quieter as those played through the **Master Volume** channel, the volume of the two sub-channels should be maxed out.
+Unlike **Master Volume** that is directly tied to the… **Master Volume** slider, **Sound** and **Dialog** have their own volume sliders. To avoid notes played through the **Sound** and **Dialog** channels to sound quieter than those played through the **Master Volume** channel, the volume of the two sub-channels should be maxed out.
 
 ![Audio volume settings](img/sound-volume.png)
 
