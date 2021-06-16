@@ -40,6 +40,7 @@ Follow this [video tutorial](https://youtu.be/9LaQg39bcaY) to learn more.
 
 1. Shut the game off so you don't make things break. Download Musician's latest update from [musician.lenwe.io](https://musician.lenwe.io) and open the zip folder.
 2. Delete `Musician` in your `World of Warcraft\_retail_\Interface\AddOns` directory. Replace it with the contents in the zip folder so it looks just as it did before. (Sometimes you can just drag and drop to replace the files, but I find it safer to delete everything and replace so nothing leftover stays around.)
+3. Repeat the process for all the [[Optional modules]] you may have installed.
 
 Alternatively, you can use an add-on manager such as the official [Curseforge Client](https://curseforge.overwolf.com/) that will keep all your add-ons up to date.
 
