@@ -120,14 +120,14 @@ Musician.Live.NoteOn(key, layer, instrument, isChordNote, source)
 ## Musician.Live.NoteOff
 Send note off
 ```lua
-Musician.Live.NoteOff(key, layer, instrument, isChordNote, ignoreSustain)
+Musician.Live.NoteOff(key, layer, instrument, isChordNote, sustainedNote)
 ```
 **Arguments**
 * **key** _(int)_ MIDI key index
 * **layer** _(int)_
 * **instrument** _(int)_
 * **isChordNote** _(boolean)_ _(default=false)
-* **ignoreSustain** _(boolean)_ Force note off even is sustain is enabled for this layer _(default=false)
+* **sustainedNote** _(table)_ Stop this previously sustained note instead of the note on _(default=false)
 
 ## Musician.Live.BandNote
 Send note event in band mode
