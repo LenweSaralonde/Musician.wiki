@@ -82,7 +82,7 @@ The file starts with a header.
 
 #### Track information
 There is as many track information blocks than **Number of tracks**.
-* **MIDI instrument** (1) Original MIDI instrument ID (0-127). For drums, 128 is added. This value can be overridden.
+* **MIDI instrument** (1) Original MIDI instrument ID (0-127). For drums, 128 is added. This value can be overridden in the [Track options](track-options).
 * **MIDI channel** (1) Only used as reference for display
 * **Note count** (2) Tracks can't have more than 65536 notes
 
@@ -106,7 +106,7 @@ This part is optional. It's added by Musician when the song is saved for export 
 * **Crop to** (4) in 1/100<sup>th</sup> of second.
 
 #### Track options
-Mandatory if Song settings are present. There is one block per track.
+Mandatory if [Song settings](song-settings) are present. There is one block per track.
 * **Track options** (1) Bitmask of options
   * **has instrument** (first bit, mask 0x1) `1` When an instrument is selected in the song editor
   * **is muted** (second bit, mask 0x2) `1` When the track is muted in the song editor
