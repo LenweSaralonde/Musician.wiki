@@ -49,15 +49,17 @@ When all the samples are loaded, the process starts again and keeps running over
 On computers having less RAM than recommended by Blizzard for WoW, some issues may occur if there is no enough free RAM to keep all the samples in page cache.
 
 ## MIDI converter
-The WoW UI does not allow to open files that do not belong to the add-on or the game itself. The only way to import an external file is to copy-paste it's contents as text in a text field.
+The WoW UI does not allow to open files except assets that belong to the add-on or the game itself. The only way to import an external file is to copy-paste its contents as text in a text field.
 
 MIDI files, aka "SMF" format is quite complex and it's a binary format. They can't safely be opened in a text editor and copy-pasted. The only way to import a MIDI file in a WoW add-on is to convert it into text.
 
-The idea is to simply use a forked/modified version of the web [MIDI to JSON converter](https://github.com/Tonejs/Midi) from [Tonejs](https://github.com/Tonejs). The converted JSON is very convenient to work with as it contains human-readable note timings, durations, instrument settings etc. However, raw JSON is far from being optimal for importing.
+The idea of a basic web application that converts MIDI files into text quickly appeared to be the most obvious solution. The web page can be [hosted online](https://musician.lenwe.io/import) and accessed from a shortened easy-to-remember URL. In addition, it can be bundled with the add-on as it runs entirely on client side in the browser.
 
-In addition, MIDI files contain a lot of information that is not needed or supported by the WoW UI such as the control changes. The volume, pitch, pan etc. of the notes can't be adjusted. Pitch bend is simulated by splitting the notes to the closest one, as an autotune would do. This is made by the web converter. The sustain pedal control changes are applied within the converter as well.
+The converter was initially made from a forked version of the web [MIDI to JSON converter](https://github.com/Tonejs/Midi) from [Tonejs](https://github.com/Tonejs). It was then rewritten using [midi-file](https://github.com/carter-thaxton/midi-file) to work at a lower level, closer to the initial MIDI format.
 
-Finally, a new binary music file is generated in a format that is designed for Musician. The file is converted into text using base64 encoding so it can be copy-pasted in WoW.
+Some processing has to be made to the song prior to importing it into the add-on. The note-on / note-off events are adjusted accordingly to sustain pedal events. In addition, due to the fact that WoW's sound API doesn't allow pitch variation, the notes affected by pitch-bend events are sliced to the closest semitone, as an autotune would do.
+
+Finally, a new binary music file is generated in a format that is designed for Musician. The binary file is then converted into text using base64 encoding so it can be copy-pasted in WoW.
 
 ## Song import
 ## Registry
