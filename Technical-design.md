@@ -62,6 +62,58 @@ Some processing has to be made to the song prior to importing it into the add-on
 Finally, a new binary music file is generated in a format that is designed for Musician. The binary file is then converted into text using base64 encoding so it can be copy-pasted in WoW.
 
 ## Song import
+Musician accepts songs in MUS format. Songs can be encoded in a base64 string or compressed using the Deflate algorithm. The MUS file structure reflects the way songs are stored in memory in game.
+
+A song has 2 possible ways of storing the note information:
+* Using note on / note off events, as a MIDI file a.k.a. "Live mode"
+* Using note events with a fixed duration a.k.a. "Duration mode"
+
+The "Live mode" is only used for live play (see below) since the note duration is unknown while playing. The "Duration mode" is used for importing the song from MIDI.
+
+### MUS file structure
+
+#### Header
+The file starts with a header.
+* **Format identifier** (4) `MUSX` where `X` is the version number of the file format
+* **Song title** (2 bytes for the title length + title string)
+* **Song mode** (1) `0x10` for "Duration mode" and `0x20` for "Live mode"
+* **Duration** (3) Song duration in seconds (rounded to the closed second)
+* **Number of tracks** (1) Songs can't have more than 256 tracks
+
+#### Track information
+There is as many track information blocks than **Number of tracks**.
+* **MIDI instrument** (1) Original MIDI instrument ID (0-127). For drums, 128 is added. This value can be overridden.
+* **MIDI channel** (1) Only used as reference for display
+* **Note count** (2) Tracks can't have more than 65536 notes
+
+#### Note information
+All track notes are arranged end-to-end.
+* **MIDI key** (1)
+  * **MIDI note key** (first 7 bits, mask 0x7F) from 12 (C0) to 108 (C8)
+  * **Note type** (last bit, mask 0x80) on `1` or off `0`. Only used in "Live mode".
+* **Time** (2) in 1/240<sup>th</sup> of a second from the previous note event.
+* **Duration** (1) in 1/255<sup>th</sup> of 6-second which is the maximum duration of an instrument sample. Only used in "Duration mode".
+
+If the current note is too far away from the previous one and exceeds 65535/240 seconds, a `0xFF` byte is inserted before it and the resulting time is subtracted from the current note time. Several `0xFF` bytes can be added if needed.
+
+#### Track names
+There is as many track name blocks than **Number of tracks**.
+* **Track name** (2 bytes for the track name length + track name string)
+
+#### Song settings
+This part is optional. It's added by Musician when the song is saved for export but it's not included by the web MIDI converter.
+* **Crop from** (4) in 1/100<sup>th</sup> of second.
+* **Crop to** (4) in 1/100<sup>th</sup> of second.
+
+#### Track options
+Mandatory if Song settings are present. There is one block per track.
+* **Track options** (1) Bitmask of options
+  * **has instrument** (first bit, mask 0x1) `1` When an instrument is selected in the song editor
+  * **is muted** (second bit, mask 0x2) `1` When the track is muted in the song editor
+  * **is solo** (third bit, mask 0x4) `1` When the track is solo in the song editor
+* **Instrument** (1) MIDI instrument ID selected in the song editor (0-255). Values above 127 are for drums.
+* **Transpose** (1) In semitones + 127
+
 ## Registry
 ## Communication
 ## Live play
