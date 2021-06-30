@@ -115,6 +115,38 @@ Mandatory if [Song settings](#song-settings) are present. There is one block per
 * **Transpose** (1) In semitones + 127
 
 ## Registry
+
+The Registry is a key component in Musician. It has 2 purposes:
+* Determine who are the other players who run a compatible version of Musician we can interact with.
+* Track the position of the active musicians to simulate the "hearing range" of the music being played.
+
+When a player logs into the game, they first request the list of players inside the communication channel then all players are added to the registry. The message *"There are X other musicians around!"* is displayed in the chat window with the number of players in the communication channel/Registry. If nameplates are enabled, a musical note icon shows up next to the player names who are in the Registry, indicating they also have Musician.
+
+Every 5 minutes, each player sends a "Hello" message with their add-on and protocol version numbers. This information is used to determine if the player runs a compatible version and to issue a notification or a warning if their add-on is outdated.
+
+The add-on version is also shown in the player tooltip. If the other player has no version information in the Registry yet, it will be requested via a whisper add-on message then the tooltip is updated accordingly.
+
+When another player is playing a song, their position in the 3D world has to be known to calculate the distance from them and determine if we are able to hear them.
+
+The hearing range is set to 40 yards which corresponds to the same range as a healing spell and the [UnitInRange](https://wowpedia.fandom.com/wiki/API_UnitInRange) API function.
+
+The [UnitPosition](https://wowpedia.fandom.com/wiki/API_UnitPosition) and [UnitInRange](https://wowpedia.fandom.com/wiki/API_UnitInRange) API functions do not work for players who don't belong to our party or group. Each active musician has to broadcast their own position in the communication channel along with the music data of the song being played.
+
+The player GUID and position is stored into the registry and is updated every 1 to 2 seconds as long as a song is playing. There is no way to know or request the other players' position when they're not playing music.
+
+The Z position can't be determined and is always set to 0 so proximity calculations are actually in 2D, not 3D. In addition, player coordinates can't be determined in instances so the proximity will be determined only for other group members using the [UnitInRange](https://wowpedia.fandom.com/wiki/API_UnitInRange) API function.
+
+The active musician position is also used to show their position on the map.
+
 ## Communication
+
+Explain protocol and format
+
 ## Live play
+
+Explain live play and band live play protocol
+
 ## Visual feedback
+
+### Events for visual feedback
+### Nameplates module
