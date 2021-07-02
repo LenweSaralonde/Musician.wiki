@@ -91,10 +91,8 @@ All track notes are arranged end-to-end.
 * **MIDI key** (1)
   * **MIDI note key** (first 7 bits, mask 0x7F) from 12 (C0) to 108 (C8)
   * **Note type** (last bit, mask 0x80) on `1` or off `0`. Only used in "Live mode".
-* **Time** (2) in 1/240<sup>th</sup> of a second from the previous note event.
+* **Time interval from the previous note** (2) in 1/240<sup>th</sup> of a second. If the interval exceeds the 16-bit limit, a `0xFF` byte is inserted before the note and the resulting time is subtracted from the current note interval. Several `0xFF` bytes can be added if needed.
 * **Duration** (1) in 1/255<sup>th</sup> of 6-second which is the maximum duration of an instrument sample. Only used in "Duration mode".
-
-If the current note is too far away from the previous one and exceeds 65535/240 seconds, a `0xFF` byte is inserted before it and the resulting time is subtracted from the current note time. Several `0xFF` bytes can be added if needed.
 
 #### Track names
 There is as many track name blocks than **Number of tracks**.
@@ -140,13 +138,52 @@ The active musician position is also used to show their position on the map.
 
 ## Communication
 
-Explain protocol and format
+The music is streamed in chunks, sent periodically over the communication channel.
+
+Depending on the song type, the periodicity and the length of song chunk differ:
+* 2-second chunks (representing 2 seconds of the song), sent every 2 seconds for imported MIDI files with notes and durations.
+* 1-second chunks for song played live with note on/note off events.
+
+The bandwidth is limited to 256 bytes/second so the the chunks are compressed using the Deflate algorithm.
+
+Due to limitations and poor implementation from Blizzard in an attempt to break group finding add-ons in WoW Classic and BC Classic, the song data can't be sent over the communication channel in the Classic versions of WoW. Instead, it's sent locally over the YELL method that requires the data to be encoded in base 64, resulting in lower bandwidth and increased the risk of chunk drop.
+
+When the player is in a party or raid, the song data is also sent in the group channel since the other group members may not be from the same realm as the player.
+
+In addition, a module for the [CrossRP add-on](https://github.com/tmg-pub/crossrp) allows to send and receive song data with players from the other faction and/or another realm.
+
+### Song chunks structure
+
+A song chunk consists in a header and song data.
+
+* **Header** (24) The header is decoded by every player to keep the [Registry](#registry) up to date, show the musician's position on the world map and to determine if the player is in loading range (~100 units/yards). If the player is not within the loading range, only the header is decoded, track and note data is discarded.
+	* **Version and mode** (1)
+ 		* **Version** (first 4 bits, mask 0x0f) Chunk version
+  		* **Mode** (last 4 bits, mask 0xf0) Song mode, with note durations (`0x10`) or "live" with note on/note off events (`0x20`)
+	* **Chunk duration** (1) in 1/10<sup>th</sup> of a second
+	* **Song ID** (1) It's not a real identifier but only a way to distinct 2 different songs that could be played one after the other by the same player. This ID is initialized randomly, is incremented every time a new song is created by the player and is reset when the limit of 255 is reached.
+	* **Playtime left** (2) Number of seconds left until the end of the song. This is used to correctly position the chunk data within the song in case some chunk were dropped due to lag or exceeded bandwidth. For live song, it's fixed to 10 seconds and the resuling song is extended for every chunk until it stops.
+	* **Player position** (18) No Z position since it's not supported by Blizzard's API.
+		* **X position in 3D world** (4) rounded-integer unit precision with 0x7fffffff offset
+		* **Y position in 3D world** (4) rounded-integer unit precision with 0x7fffffff offset
+		* **Instance ID** (4)
+		* **Player GUID** (6) 16-bit Realm ID and 32-bit player ID.
+	* **Number of tracks** (1)
+* **Song data** The song data consists in track headers, followed by the track notes.
+	* **Track headers** (4)
+		* **Track ID** (1) Track index
+		* **Instrument** (1) MIDI instrument ID
+		* **Note count** (2) Number of track notes.
+	* **Notes**
+		* **Time interval from the previous note** (1) in 1/240<sup>th</sup> of a second. Using time intervals instead of absolute times results in a much better compression since intervals are often repeated in music. If the interval exceeds the 8-bit limit, a `0xFF` byte is inserted before the note and the resulting time is subtracted from the current note interval. Several `0xFF` bytes can be added if needed.
+		* **Note key and type** (1)
+			* **Note key** (first 7 bits, mask 0x7F) from 0 (C0) to 96 (C8)
+			* **Note type** (last bit, mask 0x80) on `1` or off `0`. Only used in "Live mode".
+		* **Duration** (1) in 1/255<sup>th</sup> of 6-second which is the maximum duration of an instrument sample. Only used in "Duration mode".
+
 
 ## Live play
 
-Explain live play and band live play protocol
-
 ## Visual feedback
-
 ### Events for visual feedback
 ### Nameplates module
