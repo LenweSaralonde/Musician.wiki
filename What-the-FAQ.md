@@ -42,6 +42,8 @@ Follow this [video tutorial](https://youtu.be/9LaQg39bcaY) to learn more.
 2. Delete `Musician` in your `World of Warcraft\_retail_\Interface\AddOns` directory. Replace it with the contents in the zip folder so it looks just as it did before. (Sometimes you can just drag and drop to replace the files, but I find it safer to delete everything and replace so nothing leftover stays around.)
 3. Repeat the process for all the [[Optional modules]] you may have installed.
 
+The process is the same for WoW Classic and the Classic expansions. Musician and its plugins work on all WoW versions.
+
 Alternatively, you can use an add-on manager such as the official [Curseforge Client](https://curseforge.overwolf.com/) that will keep all your add-ons up to date.
 
 ## Why don't we see any animation on my character while playing ?
