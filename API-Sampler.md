@@ -8,10 +8,11 @@ Sampler engine
   * [Musician.Sampler.GetLocalizedMIDIInstrumentName](#musiciansamplergetlocalizedmidiinstrumentname)
   * [Musician.Sampler.GetInstrumentData](#musiciansamplergetinstrumentdata)
   * [Musician.Sampler.GetSoundFile](#musiciansamplergetsoundfile)
+  * [Musician.Sampler.IsInstrumentPlucked](#musiciansamplerisinstrumentplucked)
   * [Musician.Sampler.PlayNote](#musiciansamplerplaynote)
   * [Musician.Sampler.StopNote](#musiciansamplerstopnote)
+  * [Musician.Sampler.OnUpdate](#musiciansampleronupdate)
   * [Musician.Sampler.StopOldestNote](#musiciansamplerstopoldestnote)
-  * [Musician.Sampler.GetNoteData](#musiciansamplergetnotedata)
   * [Musician.Sampler.GetSampleId](#musiciansamplergetsampleid)
   * [Musician.Sampler.PlaySoundFile](#musiciansamplerplaysoundfile)
   * [Musician.Sampler.SetMuted](#musiciansamplersetmuted)
@@ -99,19 +100,32 @@ filePath, instrumentData, soundFiles = Musician.Sampler.GetSoundFile(instrument,
 * **instrumentData** _(table)_ from Musician.INSTRUMENTS
 * **soundFiles** _(table)_ all suitable file paths for this instrument and note
 
+## Musician.Sampler.IsInstrumentPlucked
+Returns true if the provided instrument is "plucked".
+```lua
+isPlucked = Musician.Sampler.IsInstrumentPlucked(instrument)
+```
+**Arguments**
+* **instrument** _(int)_ MIDI instrument ID
+
+**Returns**
+* **isPlucked** _(boolean)_
+
 ## Musician.Sampler.PlayNote
 Start playing a note
 ```lua
-noteHandle = Musician.Sampler.PlayNote(instrument, key, onPlay, onStop)
+handle, willPlay = Musician.Sampler.PlayNote(instrument, key, loopNote, track, player)
 ```
 **Arguments**
 * **instrument** _(int|string|table)_ MIDI instrument index, instrument name or instrument data
 * **key** _(int)_ Note MIDI key
-* **onPlay** _(function)_ Called when the note audio starts playing. Args: noteHandle (int) _(optional)_
-* **onStop** _(function)_ Called when the note audio is stopped. Args: noteHandle (int), decay (number) _(optional)_
+* **loopNote** _(boolean)_ The note sample should be looped (long note or live note)
+* **track** _(table)_ The track the note comes from _(optional)_
+* **player** _(string)_ The normalized name of the player who plays the note _(optional)_
 
 **Returns**
-* **noteHandle** _(int)_
+* **handle** _(int)_
+* **willPlay** _(boolean)_
 
 ## Musician.Sampler.StopNote
 Stop playing note
@@ -122,22 +136,19 @@ Musician.Sampler.StopNote(handle, decay)
 * **handle** _(int)_ The note handle returned by PlayNote()
 * **decay** _(number)_ Override instrument decay _(optional)_
 
+## Musician.Sampler.OnUpdate
+Main on frame update function
+```lua
+Musician.Sampler.OnUpdate(elapsed)
+```
+**Arguments**
+* **elapsed** _(number)_
+
 ## Musician.Sampler.StopOldestNote
 Stop playing the oldest note to release a polyphony slot
 ```lua
 Musician.Sampler.StopOldestNote()
 ```
-
-## Musician.Sampler.GetNoteData
-Return note data
-```lua
-noteOnData = Musician.Sampler.GetNoteData(handle)
-```
-**Arguments**
-* **handle** _(int)_ The note handle returned by PlayNote()
-
-**Returns**
-* **noteOnData** _(table)_ Empty table if not valid
 
 ## Musician.Sampler.GetSampleId
 Return sample ID for note and instrument data

@@ -146,7 +146,7 @@ Used for visual feedback
 * **track** _(table)_ Track object of the song
 * **key** _(number)_ MIDI key of the note
 # Musician.Events.LiveNoteOn
-Fired when a note on event is being sent in live mode
+Fired when a live note on event is being sent in live mode
 
 **Arguments**
 * **key** _(number)_ MIDI key of the note
@@ -155,7 +155,7 @@ Fired when a note on event is being sent in live mode
 * **isChordNote** _(boolean)_ true when note is a power chord
 * **source** _(table)_ UI component triggering the note
 # Musician.Events.LiveNoteOff
-Fired when a note off event is being sent in live mode
+Fired when a live note off event is being sent in live mode
 
 **Arguments**
 * **key** _(number)_ MIDI key of the note

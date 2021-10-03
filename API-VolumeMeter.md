@@ -38,10 +38,11 @@ Musician.VolumeMeter:Reset()
 ## Musician.VolumeMeter:NoteOn
 Note on
 ```lua
-Musician.VolumeMeter:NoteOn(instrument)
+Musician.VolumeMeter:NoteOn(instrument, key)
 ```
 **Arguments**
 * **instrument** _(table)_ instrument data from Musician.INSTRUMENTS
+* **key** _(int)_ MIDI key number _(optional)_
 
 ## Musician.VolumeMeter:NoteOff
 Note off

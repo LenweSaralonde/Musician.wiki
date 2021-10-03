@@ -15,6 +15,7 @@ Song class
   * [exporting](#exporting)
   * [chunkDuration](#chunkduration)
   * [mode](#mode)
+  * [header](#header)
   * [isLiveStreamingSong](#islivestreamingsong)
   * [cropFrom](#cropfrom)
   * [cropTo](#cropto)
@@ -28,12 +29,12 @@ Song class
   * [Musician.Song:IsPlaying](#musiciansongisplaying)
   * [Musician.Song:GetProgression](#musiciansonggetprogression)
   * [Musician.Song:SetTrackMuted](#musiciansongsettrackmuted)
-  * [Musician.Song:TrackIsMuted](#musiciansongtrackismuted)
   * [Musician.Song:SetTrackSolo](#musiciansongsettracksolo)
   * [Musician.Song:Play](#musiciansongplay)
   * [Musician.Song:Reset](#musiciansongreset)
   * [Musician.Song:Seek](#musiciansongseek)
   * [Musician.Song:Resume](#musiciansongresume)
+  * [Musician.Song:ResumeNotes](#musiciansongresumenotes)
   * [Musician.Song:Stop](#musiciansongstop)
   * [Musician.Song.OnUpdate](#musiciansongonupdate)
   * [Musician.Song:PlayOnFrame](#musiciansongplayonframe)
@@ -78,6 +79,7 @@ Song class
 * **exporting** _(boolean)_  True when the song is being exported
 * **chunkDuration** _(number)_  Duration of a streaming chunk, in seconds
 * **mode** _(int)_  Song mode
+* **header** _(string)_  Song file header that determines the file format
 * **isLiveStreamingSong** _(boolean)_  Song is used for, or results from live streaming from the current player
 * **cropFrom** _(number)_  Play song from this position
 * **cropTo** _(number)_  Play song until this position
@@ -128,17 +130,6 @@ Musician.Song:SetTrackMuted(track, isMuted)
 * **track** _(table)_
 * **isMuted** _(boolean)_
 
-## Musician.Song:TrackIsMuted
-Return true if the track is muted
-```lua
-isMuted = Musician.Song:TrackIsMuted(track)
-```
-**Arguments**
-* **track** _(table)_
-
-**Returns**
-* **isMuted** _(boolean)_
-
 ## Musician.Song:SetTrackSolo
 Set/unset track solo
 ```lua
@@ -178,6 +169,12 @@ Musician.Song:Resume(eventSent)
 **Arguments**
 * **eventSent** _(boolean)_
 
+## Musician.Song:ResumeNotes
+Resume notes after the song was paused
+```lua
+Musician.Song:ResumeNotes()
+```
+
 ## Musician.Song:Stop
 Stop song
 ```lua
@@ -212,32 +209,29 @@ isAudible = Musician.Song:IsAudible()
 ## Musician.Song:NoteOn
 Play a note
 ```lua
-Musician.Song:NoteOn(track, noteIndex, retries)
+Musician.Song:NoteOn(track, noteIndex)
 ```
 **Arguments**
 * **track** _(table)_ Reference to the track
 * **noteIndex** _(int)_ Note index
-* **retries** _(int)_ Number of attempts to recover dropped notes
 
 ## Musician.Song:NoteOff
 Stop a note of a track
 ```lua
-Musician.Song:NoteOff(track, key, audioOnly, decay)
+Musician.Song:NoteOff(track, key, stackIndex)
 ```
 **Arguments**
 * **track** _(table)_ Reference to the track
 * **key** _(int)_ Note key
-* **audioOnly** _(boolean)_ Stop note audio only
-* **decay** _(number)_ Override instrument decay _(optional)_
+* **stackIndex** _(int)_ Note on stack index _(optional)_
 
 ## Musician.Song:TrackNotesOff
 Stop all notes of a track
 ```lua
-Musician.Song:TrackNotesOff(track, audioOnly)
+Musician.Song:TrackNotesOff(track)
 ```
 **Arguments**
 * **track** _(table)_ Reference to the track
-* **audioOnly** _(boolean)_
 
 ## Musician.Song:SongNotesOff
 Stop all notes of the song
