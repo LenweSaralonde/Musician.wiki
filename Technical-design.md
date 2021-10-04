@@ -183,6 +183,28 @@ A song chunk consists in a header and song data.
 
 
 ## Live play
+The live play mode is very straightforward. It consists in adding *note on* and *note off* events in a *Musician.Song* object while it's streaming. 
+
+Live play songs use mode `0x20`. 
+
+Each note event has a "layer" which is similar to a MIDI channel and an instrument. There is one track per used layer/instrument combo. 
+
+Playing a *note on* event while there is already a *note on* ongoing for the same key, instrument and layer will first initiate a *note off*. There is no *note on* stacking.
+
+### Live keyboard
+Music can be played live using the computer keyboard. Since the physical keyboard layout can't be determined automatically, the player has to configure it manually by pressing all the keyboard keys one by one. 
+
+The sustain pedal is supported using the spacebar. The **Musician.Live** module automatically converts sustained notes into proper *note on*/*note off* events.
+
+Some latency may occur between the key is pressed and the sound starts playing because WoW doesn't use low latency sound drivers such as ASIO.
+
+### Band live play mode
+While using the live keyboard, the player hears instant feedback but the other players will hear the music after a delay corresponding to the streaming buffer length (1 second) + a delay to deal with lag (0.5s).
+
+The band live play mode allows players within the same party or raid to - almost - play live together. All *note on*/*note off* events are first sent individually to the party or raid group then the notes are played based on the events received from the group chat. The latency is high but it's still usable to play songs that do not require fast paced notes. Players outside the group will hear the music with the usual 1.5s delay.
+
+### MIDI keyboard
+There is no way to use a MIDI device in WoW. Instead, we use a MIDI translator such as [Bome MIDI translator](https://www.bome.com/products/miditranslator) to convert MIDI note events into PC keyboard keystrokes that can be decoded in WoW. This feature is implemented in the [MusicianMIDI](https://github.com/LenweSaralonde/MusicianMIDI) plugin.
 
 ## Visual feedback
 ### Events for visual feedback
