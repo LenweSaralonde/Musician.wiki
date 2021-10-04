@@ -207,5 +207,14 @@ The band live play mode allows players within the same party or raid to - almost
 There is no way to use a MIDI device in WoW. Instead, we use a MIDI translator such as [Bome MIDI translator](https://www.bome.com/products/miditranslator) to convert MIDI note events into PC keyboard keystrokes that can be decoded in WoW. This feature is implemented in the [MusicianMIDI](https://github.com/LenweSaralonde/MusicianMIDI) plugin.
 
 ## Visual feedback
+
 ### Events for visual feedback
+The visual feedback consists in event handlers on the *note on*/*note off* activity. Check the API of the events below for more information:
+* Notes that actually play (track is not muted): [Musician.Events.NoteOn](API-Events#musicianeventsnoteon) / [Musician.Events.NoteOff](API-Events#musicianeventsnoteoff)
+* All notes, even the muted ones (used for visualization): [Musician.Events.VisualNoteOn](API-Events#musicianeventsvisualnoteon) / [Musician.Events.VisualNoteOff](API-Events#musicianeventsvisualnoteoff)
+
+### VolumeMeter module
+The **Musician.VolumeMeter** mimics a volume meter activity based on the instrument specs. It's used in the song editor and for the glowing effect in the live keyboard.
+
 ### Nameplates module
+When nameplates are enabled, animated notes sprites show up above the character model while playing music. This animation is handled by the nameplates module. In addition, the module adds a note icon next to the player name who also have Musician.
