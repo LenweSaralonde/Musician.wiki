@@ -90,9 +90,9 @@ There is as many track information blocks than **Number of tracks**.
 All track notes are arranged end-to-end.
 * **MIDI key** (1)
   * **MIDI note key** (first 7 bits, mask 0x7F) from 12 (C0) to 108 (C8)
-  * **Note type** (last bit, mask 0x80) on `1` or off `0`. Only used in "Live mode".
+  * **Note type** (last bit, mask 0x80). In "Live mode", `1` is a *note on* and `0` is *note off*. In "Duration mode", `1` indicates the **Duration** is encoded in 16-bit instead of 8 which allows long notes lasting up to 1536 seconds.
 * **Time interval from the previous note** (2) in 1/240<sup>th</sup> of a second. If the interval exceeds the 16-bit limit, a `0xFF` byte is inserted before the note and the resulting time is subtracted from the current note interval. Several `0xFF` bytes can be added if needed.
-* **Duration** (1) in 1/255<sup>th</sup> of 6-second which is the maximum duration of an instrument sample. Only used in "Duration mode".
+* **Duration** (1 or 2) in 1/255<sup>th</sup> of 6-second which is the maximum duration of an instrument sample. Only used in "Duration mode". Can be encoded on 2 bytes if the **Note type** is set to `1`.
 
 #### Track names
 There is as many track name blocks than **Number of tracks**.
@@ -178,8 +178,8 @@ A song chunk consists in a header and song data.
 		* **Time interval from the previous note** (1) in 1/240<sup>th</sup> of a second. Using time intervals instead of absolute times results in a much better compression since intervals are often repeated in music. If the interval exceeds the 8-bit limit, a `0xFF` byte is inserted before the note and the resulting time is subtracted from the current note interval. Several `0xFF` bytes can be added if needed.
 		* **Note key and type** (1)
 			* **Note key** (first 7 bits, mask 0x7F) from 0 (C0) to 96 (C8)
-			* **Note type** (last bit, mask 0x80) on `1` or off `0`. Only used in "Live mode".
-		* **Duration** (1) in 1/255<sup>th</sup> of 6-second which is the maximum duration of an instrument sample. Only used in "Duration mode".
+			* **Note type** (last bit, mask 0x80). In "Live mode", `1` is a *note on* and `0` is *note off*. In "Duration mode", `1` indicates the **Duration** is encoded in 16-bit instead of 8 which allows long notes lasting up to 1536 seconds.
+		* **Duration** (1 or 2) in 1/255<sup>th</sup> of 6-second which is the maximum duration of an instrument sample. Only used in "Duration mode". Can be encoded on 2 bytes if the **Note type** is set to `1`.
 
 
 ## Live play
