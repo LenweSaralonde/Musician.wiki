@@ -1,3 +1,27 @@
+- [Play music with the WoW API](#play-music-with-the-wow-api)
+- [Creating a sample library](#creating-a-sample-library)
+- [File caching](#file-caching)
+- [MIDI converter](#midi-converter)
+- [Song import](#song-import)
+  * [MUS file structure](#mus-file-structure)
+    + [Header](#header)
+    + [Track information](#track-information)
+    + [Note information](#note-information)
+    + [Track names](#track-names)
+    + [Song settings](#song-settings)
+    + [Track options](#track-options)
+- [Registry](#registry)
+- [Communication](#communication)
+  * [Song chunks structure](#song-chunks-structure)
+- [Live play](#live-play)
+  * [Live keyboard](#live-keyboard)
+  * [Band live play mode](#band-live-play-mode)
+  * [MIDI keyboard](#midi-keyboard)
+- [Visual feedback](#visual-feedback)
+  * [Events for visual feedback](#events-for-visual-feedback)
+  * [VolumeMeter module](#volumemeter-module)
+  * [Nameplates module](#nameplates-module)
+
 ## Play music with the WoW API
 The basic principle of Musician consists in playing audio recordings of instrument notes in time with a musical score or manually by the player using the computer keyboard.
 
