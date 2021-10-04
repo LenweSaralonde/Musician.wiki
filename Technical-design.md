@@ -1,16 +1,16 @@
 ## Play music with the WoW API
 The basic principle of Musician consists in playing audio recordings of instrument notes in time with a musical score or manually by the player using the computer keyboard.
 
-The inspiration was taken from the [Mellotron](https://en.wikipedia.org/wiki/Mellotron), an electro-mechanical keyboard instrument from the 1960’s on which each key plays a magnetic tape of the recorded note. This instrument and it’s very distinctive sound was made popular by artists such as The Beatles and David Bowie.
+The inspiration was taken from the [Mellotron](https://en.wikipedia.org/wiki/Mellotron), an electro-mechanical keyboard instrument from the 1960’s on which each key plays a magnetic tape of the recorded note. This instrument and its very distinctive sound was made popular by artists such as The Beatles and David Bowie.
 
 Musician relies on 2 core functions of the WoW API: [PlaySoundFile](https://wow.gamepedia.com/API_PlaySoundFile) and [StopSound](https://wow.gamepedia.com/API_StopSound).
 
 ```lua
 willPlay, soundHandle = PlaySoundFile(soundFile, channel)
 ```
-[PlaySoundFile](https://wow.gamepedia.com/API_PlaySoundFile) accepts a path to an OGG file and a game audio channel. In our case, sounds are always played through the `SFX` channel so they are affected by the environmental audio effects (i.e. reverb when inside the Stormwind Cathedral etc.) which provides a more immersive experience.
+[PlaySoundFile](https://wow.gamepedia.com/API_PlaySoundFile) accepts a path to an OGG file and a game audio channel. The cool feature of the PlaySoundFile() function is the sounds played are affected by the environmental audio effects (i.e. reverb when inside the Stormwind Cathedral etc.) which provides a more immersive experience.
 
-The note keeps playing until [StopSound](https://wow.gamepedia.com/API_StopSound) is called or when the note exceeds the actual sound file duration.
+The note keeps playing until [StopSound](https://wow.gamepedia.com/API_StopSound) is called or when the note exceeds the actual sound file duration. There is no way to add loop points in the sound file so if the note duration exceeds the sound file duration, it can only be restarted from the beginning.
 
 ```lua
 StopSound(soundHandle, fadeoutTime)
@@ -162,7 +162,7 @@ A song chunk consists in a header and song data.
   		* **Mode** (last 4 bits, mask 0xf0) Song mode, with note durations (`0x10`) or "live" with note on/note off events (`0x20`)
 	* **Chunk duration** (1) in 1/10<sup>th</sup> of a second
 	* **Song ID** (1) It's not a real identifier but only a way to distinct 2 different songs that could be played one after the other by the same player. This ID is initialized randomly, is incremented every time a new song is created by the player and is reset when the limit of 255 is reached.
-	* **Playtime left** (2) Number of seconds left until the end of the song. This is used to correctly position the chunk data within the song in case some chunk were dropped due to lag or exceeded bandwidth. For live song, it's fixed to 10 seconds and the resuling song is extended for every chunk until it stops.
+	* **Playtime left** (2) Number of seconds left until the end of the song. This is used to correctly position the chunk data within the song in case some chunk were dropped due to lag or exceeded bandwidth. For live song, it's fixed to 10 seconds and the resulting song is extended for every chunk until it stops.
 	* **Player position** (18) No Z position since it's not supported by Blizzard's API.
 		* **X position in 3D world** (4) rounded-integer unit precision with 0x7fffffff offset
 		* **Y position in 3D world** (4) rounded-integer unit precision with 0x7fffffff offset
