@@ -168,7 +168,7 @@ Depending on the song type, the periodicity and the length of song chunk differ:
 * 2-second chunks (representing 2 seconds of the song), sent every 2 seconds for imported MIDI files with notes and durations.
 * 1-second chunks for song played live with note on/note off events.
 
-The bandwidth is limited to 256 bytes/second so the the chunks are compressed using the Deflate algorithm.
+The chat system allows only 1 message per second in a CHANNEL, which represents a bandwidth of 256 bytes/second. To avoid the song data to be throttled, the chunks are compressed using the Deflate algorithm.
 
 Due to limitations and poor implementation from Blizzard in an attempt to break group finding add-ons in WoW Classic and BC Classic, the song data can't be sent over the communication channel in the Classic versions of WoW. Instead, it's sent locally over the YELL method that requires the data to be encoded in base 64, resulting in lower bandwidth and increased the risk of chunk drop.
 
