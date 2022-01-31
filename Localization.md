@@ -10,7 +10,7 @@ The translations that need to be reworked are:
 * 🇪🇸 Spanish
 * 🇮🇹 Italian
 * 🇰🇷 Korean
-* 🇵🇹 Portugese
+* 🇵🇹 Portuguese
 * 🇷🇺 Russian
 * 🇹🇼 Traditional Chinese
 
