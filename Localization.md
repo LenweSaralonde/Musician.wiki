@@ -2,11 +2,11 @@
 * 🇺🇸 English
 * 🇫🇷 French
 * 🇨🇳 Simplified Chinese (by Grayson Blackclaw)
+* 🇩🇪 German (by Lyntharia)
 
 The add-ons also have been translated in other languages supported by WoW but using [Google Translate](https://translate.google.com/). The resulting translations may be erratic so they need to be verified and corrected by real humans.
 
 The translations that need to be reworked are:
-* 🇩🇪 German
 * 🇪🇸 Spanish
 * 🇮🇹 Italian
 * 🇰🇷 Korean
