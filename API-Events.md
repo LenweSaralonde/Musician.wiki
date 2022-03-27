@@ -273,22 +273,26 @@ Fired when the song reception process is starting
 
 **Arguments**
 * **sender** _(string)_
+* **context** _(table)_ Reference to the module that initiated the song request. _(optional)_
 # Musician.Events.SongReceiveProgress
 Fired when the song reception process is making progress
 
 **Arguments**
 * **sender** _(string)_
 * **progress** _(number)_ Progression between 0 and 1
+* **context** _(table)_ Reference to the module that initiated the song request. _(optional)_
 # Musician.Events.SongReceiveComplete
 Fired when the song reception process is complete, regardless if it failed or not
 
 **Arguments**
 * **sender** _(string)_
+* **context** _(table)_ Reference to the module that initiated the song request. _(optional)_
 # Musician.Events.SongReceiveCanceled
 Fired when the song reception process has been canceled
 
 **Arguments**
 * **sender** _(string)_
+* **context** _(table)_ Reference to the module that initiated the song request. _(optional)_
 # Musician.Events.SongReceiveSucessful
 Fired when the song reception process is complete successfully
 
@@ -296,6 +300,7 @@ Fired when the song reception process is complete successfully
 * **sender** _(string)_
 * **songData** _(string)_
 * **song** _(Musician.Song)_ _(optional)_
+* **context** _(table)_ Reference to the module that initiated the song request. _(optional)_
 # Musician.Events.SongReceiveFailed
 Fired when the song reception process failed
 
@@ -303,6 +308,7 @@ Fired when the song reception process failed
 * **sender** _(string)_
 * **reason** _(string)_
 * **title** _(string)_
+* **context** _(table)_ Reference to the module that initiated the song request. _(optional)_
 # Musician.Events.SongLink
 Fired when the user clicks on a song link
 

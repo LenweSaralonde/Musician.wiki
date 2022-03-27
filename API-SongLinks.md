@@ -140,12 +140,13 @@ requestedSong = Musician.SongLinks.GetRequestingSong(playerName)
 ## Musician.SongLinks.RequestSong
 Request a song for download to a player
 ```lua
-Musician.SongLinks.RequestSong(title, playerName, dataOnly)
+Musician.SongLinks.RequestSong(title, playerName, dataOnly, context)
 ```
 **Arguments**
 * **title** _(string)_
 * **playerName** _(string)_
 * **dataOnly** _(boolean)_ _(default=false)
+* **context** _(table)_ Reference to the module that initiated the song request. _(optional)_
 
 ## Musician.SongLinks.RemoveRequest
 Remove a song download request
