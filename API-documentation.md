@@ -4,7 +4,7 @@
 - [Communication](API-Communication)
 - [Registry](API-Registry)
 - [Live](API-Live)
-- [Musician.SongLinks](API-SongLinks)
+- [SongLinks](API-SongLinks)
 - [Worker manager](API-Worker)
 - [Utility functions](API-Utility-functions)
 
