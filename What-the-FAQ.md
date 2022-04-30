@@ -6,6 +6,7 @@ Frequently asked questions
 - [How to update my add-on?](#how-to-update-my-add-on)
 - [Why don't we see any animation on my character while playing?](#why-dont-we-see-any-animation-on-my-character-while-playing)
 - [Why are my Sound and Dialog volume settings constantly being adjusted to the maximum?](#why-are-my-sound-and-dialog-volume-settings-constantly-being-adjusted-to-the-maximum)
+- [How can I speed up the preloading process during startup?](#how-can-i-speed-up-the-preloading-process-during-startup)
 - [Where can I find a free MIDI editor?](#where-can-i-find-a-free-midi-editor)
 - [I get the error "*Invalid music code*" for every MIDI file I try to import. What's going on?](#i-get-the-error-invalid-music-code-for-every-midi-file-i-try-to-import-whats-going-on)
 - [Can I play copyrighted songs with Musician?](#can-i-play-copyrighted-songs-with-musician-)
@@ -83,6 +84,22 @@ In addition, if the resulting **Total max polyphony** is higher than the selecte
  It's strongly recommended that you leave this setting to **Custom / 128** or at least **High (64)** since it won't noticeably affect your computer's performance, even if its specs are low.
 
  Other add-ons relying on sound alerts such as *BigWigs* and *DBM* may also automatically adjust this setting.
+
+## How can I speed up the preloading process during startup ?
+
+When you log into the game, you may see a hourglass showing over the Musician minimap icon telling that the audio samples are "preloading". You may also experience a slight loss of in-game performance during the process (FPS drop).
+
+In order to work properly, Musician needs to preload every single instrument sample file so the operating system can keep a copy in its cache, inside the unused RAM, and allow smooth music playing.
+
+Musician attempts to preload all the samples during logon, right before the game loading bar disappears, which can take up to 15 seconds. If Musician was unable to preload all the samples during that time, for example if you run WoW from an HDD, the preloading process continues in background.
+
+In order to speed up the process, the best thing to do is to **have WoW installed on an SSD** instead of an HDD, as recommended by Blizzard. From an SSD, all the preloading should occur during the logon process so the game performance is not affected.
+
+If you don't have an SSD, **you can try to speed up the process by reloading the UI by typing `/reload` while the preloading is still ongoing**. You may need to do this several times until 100% of the samples are preloaded.
+
+After all the samples have been preloaded, the process should not occur again, even if you restart the WoW client, since it's handled at the operating system level and not the WoW client.
+
+Finally, keep in mind that you should always have at least 1GB of free RAM for Musician to work properly. If it's not the case, consider to close some unused apps (CurseForge client, Google Chrome...) or just add more RAM to your computer. Musician should work fine on computers having at least 8 GB or RAM which is the minimum amount of RAM recommended by Blizzard.
 
 ## Where can I find a free MIDI editor ?
 
