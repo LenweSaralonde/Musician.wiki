@@ -23,6 +23,8 @@ Yes, you can!
 
 Just install the optional add-on [MusicianList](https://wow.curseforge.com/projects/musicianlist) and you'll be able to save the songs you import in game and load them again.
 
+Anyway, **always keep a copy of the original MIDI files** because Musician is constantly getting improved and you may need to re-import the original MIDI files to get the benefits of the latest improvements.
+
 ## Can I convert a MP3 or a YouTube video into MIDI?
 
 No. Unlike MP3 tracks and YouTube videos which are a recordings of sound, MIDI files are sequences of notes, sort of like sheet music for computers.
