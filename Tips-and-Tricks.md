@@ -65,7 +65,7 @@ Since version 1.7.0.0, Musician includes a build-in feature to generate sheet mu
 
 ## Deal with long notes
 
-Due to technical limitations of the Blizzard UI sound API, the notes in Musician can't be held longer than 6 seconds. This may sound odd for some songs, for example with bagpipe drones.
+Due to technical limitations of the Blizzard UI sound API, the samples can't be looped. When the sample playback is about to reach the end (at approx 5.5s), it will be automatically stopped and restarted, which may sound odd for some songs, for example those with bagpipe drones.
 
 The trick is to open the song in a MIDI editor to manually split long notes at some point it won't be noticeable, for example at the begining of a bar.
 
