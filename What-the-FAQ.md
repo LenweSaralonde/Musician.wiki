@@ -11,25 +11,25 @@ Frequently asked questions
 - [I get the error "*Invalid music code*" for every MIDI file I try to import. What's going on?](#i-get-the-error-invalid-music-code-for-every-midi-file-i-try-to-import-whats-going-on)
 - [Can I play copyrighted songs with Musician?](#can-i-play-copyrighted-songs-with-musician-)
 
-## Where can I find music to play with Musician ?
+## Where can I find music to play with Musician?
 
 Musician works with MIDI files, which are basically electronic sheet music. You can search for songs in MIDI format on the web by adding the keyword `midi` in your query.
 
 Finally, the [#cool-midi](https://discord.gg/HjFyCWY) channel on [Discord](https://discord.gg/HjFyCWY) is a good place to find some music to start with!
 
-## Importing a MIDI file every time I want to play a song is a hassle. Can't I keep my songs in game ?
+## Importing a MIDI file every time I want to play a song is a hassle. Can't I keep my songs in game?
 
 Yes, you can!
 
 Just install the optional add-on [MusicianList](https://wow.curseforge.com/projects/musicianlist) and you'll be able to save the songs you import in game and load them again.
 
-## Can I convert a MP3 or a YouTube video into MIDI ?
+## Can I convert a MP3 or a YouTube video into MIDI?
 
 No. Unlike MP3 tracks and YouTube videos which are a recordings of sound, MIDI files are sequences of notes, sort of like sheet music for computers.
 
 Transcribing an audio recording into sheet music is a very difficult task, even for professional composers. Some online tools propose to convert MP3 into MIDI but the result is terrible and still needs to be reworked by hand in a music software.
 
-## I'm trying to configure my keyboard to play live but some keys are missing. What should I do ?
+## I'm trying to configure my keyboard to play live but some keys are missing. What should I do?
 
 Musician is designed to work with all the keyboard layouts in the world, it's why you have to configure your own keyboard before playing.
 
@@ -37,7 +37,7 @@ Some keyboards have more keys than the others and the shape of the keys can also
 
 Follow this [video tutorial](https://youtu.be/9LaQg39bcaY) to learn more.
 
-## How to update my add-on ?
+## How to update my add-on?
 
 1. Shut the game off so you don't make things break. Download Musician's latest update from [musician.lenwe.io](https://musician.lenwe.io) and open the zip folder.
 2. Delete `Musician` in your `World of Warcraft\_retail_\Interface\AddOns` directory. Replace it with the contents in the zip folder so it looks just as it did before. (Sometimes you can just drag and drop to replace the files, but I find it safer to delete everything and replace so nothing leftover stays around.)
@@ -47,7 +47,7 @@ The process is the same for WoW Classic and the Classic expansions. Musician and
 
 Alternatively, you can use an add-on manager such as the official [Curseforge Client](https://curseforge.overwolf.com/) that will keep all your add-ons up to date.
 
-## Why don't we see any animation on my character while playing ?
+## Why don't we see any animation on my character while playing?
 
 It's technically not feasible for an add-on such as Musician to interact with your character model and make it hold a musical instrument.
 
@@ -85,7 +85,7 @@ In addition, if the resulting **Total max polyphony** is higher than the selecte
 
  Other add-ons relying on sound alerts such as *BigWigs* and *DBM* may also automatically adjust this setting.
 
-## How can I speed up the preloading process during startup ?
+## How can I speed up the preloading process during startup?
 
 When you log into the game, you may see a hourglass showing over the Musician minimap icon telling that the audio samples are "preloading". You may also experience a slight loss of in-game performance during the process (FPS drop).
 
@@ -101,7 +101,7 @@ After all the samples have been preloaded, the process should not occur again, e
 
 Finally, keep in mind that you should always have at least 1GB of free RAM for Musician to work properly. If it's not the case, consider to close some unused apps (CurseForge client, Google Chrome...) or just add more RAM to your computer. Musician should work fine on computers having at least 8 GB or RAM which is the minimum amount of RAM recommended by Blizzard.
 
-## Where can I find a free MIDI editor ?
+## Where can I find a free MIDI editor?
 
 On MacOS, you can get [Garage Band](https://www.apple.com/mac/garageband/) from the App Store.
 
@@ -128,7 +128,7 @@ Be sure you run the latest version of the add-on. Check that the version number 
 If you use an app to manage your add-ons, make sure it has installed the update properly.
 Head to [musician.lenwe.io](https://musician.lenwe.io/) to download the latest version and install it manually see [How to update my add-on ?](#how-to-update-my-add-on) above.
 
-## Can I play copyrighted songs with Musician ?
+## Can I play copyrighted songs with Musician?
 
 tl;dr **Yes**
 
