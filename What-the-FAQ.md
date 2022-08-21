@@ -3,6 +3,7 @@ Frequently asked questions
 - [Importing a MIDI file every time I want to play a song is a hassle. Can't I keep my songs in game?](#importing-a-midi-file-every-time-i-want-to-play-a-song-is-a-hassle-cant-i-keep-my-songs-in-game)
 - [Can I convert a MP3 or a YouTube video into MIDI?](#can-i-convert-a-mp3-or-a-youtube-video-into-midi)
 - [I'm trying to configure my keyboard to play live but some keys are missing. What should I do?](#im-trying-to-configure-my-keyboard-to-play-live-but-some-keys-are-missing-what-should-i-do)
+- [Why some keys don't register when I play simultaneous notes on the live keyboard?](#why-some-keys-dont-register-when-i-play-simultaneous-notes-on-the-live-keyboard)
 - [How to update my add-on?](#how-to-update-my-add-on)
 - [Why don't we see any animation on my character while playing?](#why-dont-we-see-any-animation-on-my-character-while-playing)
 - [Why are my Sound and Dialog volume settings constantly being adjusted to the maximum?](#why-are-my-sound-and-dialog-volume-settings-constantly-being-adjusted-to-the-maximum)
@@ -38,6 +39,14 @@ Musician is designed to work with all the keyboard layouts in the world, it's wh
 Some keyboards have more keys than the others and the shape of the keys can also be different, for example the Backspace, Enter and Shift keys. If a key is "missing", it's likely to be merged with one of these.
 
 Follow this [video tutorial](https://youtu.be/9LaQg39bcaY) to learn more.
+
+## Why some keys don't register when I play simultaneous notes on the live keyboard?
+
+This is due to keyboard ghosting. Basic keyboards can't register more than a few simultaneous keys which result in additional keys being "ghosted", in other words, ignored.
+
+The only way to get around this problem is to use a keyboard with anti-ghosting feature, sometimes labeled as "n-key rollover" or "NKRO". Most gaming keyboards have NKRO. 
+
+Alternately, if you own a MIDI piano keyboard, you can use it with [Musician MIDI](https://musician.lenwe.io/midi) and you won't encounter any ghosting issue, regardless the PC keyboard you use.
 
 ## How to update my add-on?
 
