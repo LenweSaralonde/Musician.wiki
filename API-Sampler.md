@@ -139,10 +139,8 @@ Musician.Sampler.StopNote(handle, decay)
 ## Musician.Sampler.OnUpdate
 Main on frame update function
 ```lua
-Musician.Sampler.OnUpdate(elapsed)
+Musician.Sampler.OnUpdate()
 ```
-**Arguments**
-* **elapsed** _(number)_
 
 ## Musician.Sampler.StopOldestNote
 Stop playing the oldest note to release a polyphony slot

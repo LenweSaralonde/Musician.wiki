@@ -27,8 +27,6 @@ Utility functions
   * [Musician.Utils.ReadBytes](#musicianutilsreadbytes)
   * [Musician.Utils.PackNumber](#musicianutilspacknumber)
   * [Musician.Utils.UnpackNumber](#musicianutilsunpacknumber)
-  * [Musician.Utils.Base64Decode](#musicianutilsbase64decode)
-  * [Musician.Utils.Base64Encode](#musicianutilsbase64encode)
   * [Musician.Utils.PackTime](#musicianutilspacktime)
   * [Musician.Utils.UnpackTime](#musicianutilsunpacktime)
   * [Musician.Utils.PackPlayerGuid](#musicianutilspackplayerguid)
@@ -361,39 +359,6 @@ num = Musician.Utils.UnpackNumber(data)
 
 **Returns**
 * **num** _(int)_
-
-## Musician.Utils.Base64Decode
-Decode base 64 string
-
-Lua 5.1+ base64 v3.0 (c) 2009 by Alex Kloss <alexthkloss@web.de>
-
-licensed under the terms of the LGPL2
-
-http://lua-users.org/wiki/BaseSixtyFour
-```lua
-str = Musician.Utils.Base64Decode(data)
-```
-**Arguments**
-* **data** _(string)_
-
-**Returns**
-* **str** _(string)_
-
-## Musician.Utils.Base64Encode
-Encode base 64 string
-
-Lua 5.1+ base64 v3.0 (c) 2009 by Alex Kloss <alexthkloss@web.de>
-
-licensed under the terms of the LGPL2
-
-http://lua-users.org/wiki/BaseSixtyFour
-
-@return string
-```lua
-Musician.Utils.Base64Encode(data)
-```
-**Arguments**
-* **data** _(string)_
 
 ## Musician.Utils.PackTime
 Pack a time or duration in seconds into a string

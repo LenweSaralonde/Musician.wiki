@@ -199,7 +199,6 @@ Fired when the song importing process is complete successfully
 
 **Arguments**
 * **song** _(Musician.Song)_
-* **data** _(string)_ Raw binary song data
 # Musician.Events.SongImportFailed
 Fired when the song importing process failed
 
@@ -226,7 +225,6 @@ Fired when the source song Musician.sourceSong has been successfully loaded
 
 **Arguments**
 * **song** _(Musician.Song)_
-* **data** _(string)_ Raw binary song data
 # Musician.Events.PromoEmote
 Fired when a "promo" emote has been received and filtered in the chat
 

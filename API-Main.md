@@ -109,12 +109,11 @@ Musician.ImportSource(str)
 ## Musician.OnSourceImportSuccessful
 Handle successful source import
 ```lua
-Musician.OnSourceImportSuccessful(event, song, data)
+Musician.OnSourceImportSuccessful(event, song)
 ```
 **Arguments**
 * **event** _(string)_
 * **song** _(Musician.Song)_
-* **data** _(string)_
 
 ## Musician.OnSourceImportFailed
 Handle failed source import
