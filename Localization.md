@@ -11,20 +11,18 @@ The translations that need to be reworked are:
 * 🇮🇹 Italian
 * 🇰🇷 Korean
 * 🇵🇹 Portuguese
-* 🇷🇺 Russian
+* 🇷🇺 Russian (already partially reworked by ToxaAveNCR and Hubbotu)
 * 🇹🇼 Traditional Chinese
 
-If you want to contribute to the project and translate Musician and its [[Optional modules]] in your language, you can do so by forking the project on GitHub or using the localization tab on CurseForge.
+If you want to contribute to the project and translate Musician and its [[Optional modules]] in your language, you can do so by forking the project on GitHub then open a pull request with your changes. [Learn more...](https://docs.github.com/en/get-started/quickstart/contributing-to-projects)
 
-The GitHub method is preferred because you can test the result by yourself in-game and is much more faster than Curseforge which is very limited and may be a hassle to deal with a large amount of strings. In addition, changes made to the GitHub repo have priority over CurseForge so if several translators make modifications in the GitHub repo while others do so on CurseForge for the same language, the work done on CurseForge can be lost.
+Alternately, if you're not comfortable with using git and GitHub, you can just modify the .lua files corresponding to your language in the latest release of Musician, then send the modified files to the dev team.
 
 Get in touch with the dev team on [Discord](https://discord.gg/ypfpGxK) so we can find out what is the best solution for you.
 
-## Contribute using GitHub (recommended)
+## How to edit the locale files
 
-The GitHub localization workflow is the same as for any git project: clone the project in your own GitHub account, make your changes then create a pull request.
-
-The translation files are located under the add-on `locale` folder. These are `.lua` files named after the add-on and locale code. For example, Musician's spanish locale file is `Musician.es.lua`.
+The translation files are located under the add-on `locale` folder. These are `.lua` files named after the add-on and locale code. For example, Musician's Spanish locale file is `Musician.es.lua`.
 
 Translation strings always begin with `msg.` as follows:
 ```lua
@@ -42,15 +40,4 @@ msg.SOME_LIST_NAME["some-list-key"] = "Some value"
 * You can add a comment after your string using a double dash `--`
 * Comments on a single line that start with `--` or `---` are sections. Don't edit them.
 
-Always test your changes in-game before commiting. Make sure all the texts fit properly in the the UI, frames, buttons etc.
-
-## Contribute using CurseForge
-You need a CurseForge account to be able to edit the add-ons' localization. Just head to the add-on's Localization tab and make the modifications you like:
-* [Musician](https://www.curseforge.com/wow/addons/musician/localization)
-* [MusicianList](https://www.curseforge.com/wow/addons/musicianlist/localization)
-* [MusicianMIDI](https://www.curseforge.com/wow/addons/musicianmidi/localization)
-
-Don't translate the text between curly braces `{` and `}`. These are placeholders and **should not** be translated.
-
-**Please always notify the dev team on [Discord](https://discord.gg/ypfpGxK)** after you made changes on CurseForge so they can be included in the add-on and you can be credited for your work. This also prevents your work from being lost accidentally.
-
+Always test your changes in-game before committing. Make sure all the texts fit properly in the the UI, frames, buttons etc.
