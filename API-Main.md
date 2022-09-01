@@ -16,6 +16,10 @@ Main module
   * [Musician.OnUpdate](#musicianonupdate)
   * [Musician.MutePlayer](#musicianmuteplayer)
   * [Musician.PlayerIsMuted](#musicianplayerismuted)
+  * [Musician.OnHyperlinkEnter](#musicianonhyperlinkenter)
+  * [Musician.OnHyperlinkLeave](#musicianonhyperlinkleave)
+  * [Musician.OnHyperlinkClick](#musicianonhyperlinkclick)
+  * [Musician.EnableHyperlinks](#musicianenablehyperlinks)
   * [Musician.SetupHooks](#musiciansetuphooks)
   * [Musician.SaveFramePosition](#musiciansaveframeposition)
   * [Musician.RestoreFramePosition](#musicianrestoreframeposition)
@@ -149,6 +153,37 @@ isMuted = Musician.PlayerIsMuted(playerName)
 
 **Returns**
 * **isMuted** _(boolean)_
+
+## Musician.OnHyperlinkEnter
+Hyperlink mouse enter handler
+```lua
+Musician.OnHyperlinkEnter()
+```
+
+## Musician.OnHyperlinkLeave
+Hyperlink mouse leave handler
+```lua
+Musician.OnHyperlinkLeave()
+```
+
+## Musician.OnHyperlinkClick
+Hyperlink click handler
+```lua
+Musician.OnHyperlinkClick(self, link, text, button)
+```
+**Arguments**
+* **self** _(Frame)_
+* **link** _(string)_
+* **text** _(string)_
+* **button** _(string)_
+
+## Musician.EnableHyperlinks
+Enable hyperlinks support on frame
+```lua
+Musician.EnableHyperlinks(self)
+```
+**Arguments**
+* **self** _(Frame)_
 
 ## Musician.SetupHooks
 Setup hooks

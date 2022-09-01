@@ -11,7 +11,9 @@ Utility functions
   * [Musician.Utils.GetColorCode](#musicianutilsgetcolorcode)
   * [Musician.Utils.FormatText](#musicianutilsformattext)
   * [Musician.Utils.GetLink](#musicianutilsgetlink)
+  * [Musician.Utils.RemoveLinks](#musicianutilsremovelinks)
   * [Musician.Utils.GetPlayerLink](#musicianutilsgetplayerlink)
+  * [Musician.Utils.GetUrlLink](#musicianutilsgeturllink)
   * [Musician.Utils.GetFullPlayerName](#musicianutilsgetfullplayername)
   * [Musician.Utils.FormatPlayerName](#musicianutilsformatplayername)
   * [Musician.Utils.IsBattleNetID](#musicianutilsisbattlenetid)
@@ -181,6 +183,17 @@ link = Musician.Utils.GetLink(command, text, ...)
 **Returns**
 * **link** _(string)_
 
+## Musician.Utils.RemoveLinks
+Remove hyperlinks from text
+```lua
+text = Musician.Utils.RemoveLinks(textWithLinks)
+```
+**Arguments**
+* **textWithLinks** _(string)_
+
+**Returns**
+* **text** _(string)_
+
 ## Musician.Utils.GetPlayerLink
 Get player hyperlink
 ```lua
@@ -191,6 +204,17 @@ playerLink = Musician.Utils.GetPlayerLink(player)
 
 **Returns**
 * **playerLink** _(string)_
+
+## Musician.Utils.GetUrlLink
+Get URL hyperlink
+```lua
+urlLink = Musician.Utils.GetUrlLink(url)
+```
+**Arguments**
+* **url** _(string)_
+
+**Returns**
+* **urlLink** _(string)_
 
 ## Musician.Utils.GetFullPlayerName
 Get player full name with realm slug or Battle.net account name if a Battle.net game account ID is provided.
