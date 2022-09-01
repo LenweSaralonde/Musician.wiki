@@ -16,9 +16,9 @@ The translations that need to be reworked are:
 
 If you want to contribute to the project and translate Musician and its [[Optional modules]] in your language, you can do so by forking the project on GitHub then open a pull request with your changes. [Learn more...](https://docs.github.com/en/get-started/quickstart/contributing-to-projects)
 
-Alternately, if you're not comfortable with using git and GitHub, you can just modify the .lua files corresponding to your language in the latest release of Musician, then post the modified files on the [#development-and-localization Discord channel](https://discord.gg/276FjbJ).
+Alternately, if you're not comfortable with using git and GitHub, you can just modify the .lua files corresponding to your language in the latest release of Musician, then post the modified files on the [#localization Discord channel](https://discord.gg/D3WyzX4vR8).
 
-Get in touch with the `@Translator` team on [Discord](https://discord.gg/276FjbJ) to notify that you want to start working on localization (to avoid others to do the same job twice) or if you just need help.
+Get in touch with the `@Translator` team on [Discord](https://discord.gg/D3WyzX4vR8) to notify that you want to start working on localization (to avoid others to do the same job twice) or if you just need help.
 
 ## How to edit the locale files
 
