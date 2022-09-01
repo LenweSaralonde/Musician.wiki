@@ -18,7 +18,7 @@ If you want to contribute to the project and translate Musician and its [[Option
 
 Alternately, if you're not comfortable with using git and GitHub, you can just modify the .lua files corresponding to your language in the latest release of Musician, then post the modified files on the [#development-and-localization Discord channel](https://discord.gg/276FjbJ).
 
-Get in touch with the team on [Discord](https://discord.gg/276FjbJ) to notify that you want to start working on localization (to avoid others to do the same job twice) or if you just need help.
+Get in touch with the `@Translator` team on [Discord](https://discord.gg/276FjbJ) to notify that you want to start working on localization (to avoid others to do the same job twice) or if you just need help.
 
 ## How to edit the locale files
 
