@@ -5,6 +5,7 @@ Main module
   * [Musician:OnEnable](#musicianonenable)
   * [Musician.AddModule](#musicianaddmodule)
   * [Musician.InitLocale](#musicianinitlocale)
+  * [Musician.ShowTrackEditor](#musicianshowtrackeditor)
   * [Musician.GetCommands](#musiciangetcommands)
   * [Musician.Help](#musicianhelp)
   * [Musician.RunCommandLine](#musicianruncommandline)
@@ -60,6 +61,12 @@ msg = Musician.InitLocale(languageCode, languageName, localeCode, ...)
 
 **Returns**
 * **msg** _(table)_ Initialized message table
+
+## Musician.ShowTrackEditor
+Show the song editor
+```lua
+Musician.ShowTrackEditor()
+```
 
 ## Musician.GetCommands
 Get command definitions
