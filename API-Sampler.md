@@ -14,7 +14,6 @@ Sampler engine
   * [Musician.Sampler.OnUpdate](#musiciansampleronupdate)
   * [Musician.Sampler.StopOldestNote](#musiciansamplerstopoldestnote)
   * [Musician.Sampler.GetSampleId](#musiciansamplergetsampleid)
-  * [Musician.Sampler.PlaySoundFile](#musiciansamplerplaysoundfile)
   * [Musician.Sampler.SetMuted](#musiciansamplersetmuted)
   * [Musician.Sampler.GetMuted](#musiciansamplergetmuted)
 
@@ -89,16 +88,16 @@ Also returns the instrument data from Musician.INSTRUMENTS
 
 and all other suitable sound file paths for randomization.
 ```lua
-filePath, instrumentData, soundFiles = Musician.Sampler.GetSoundFile(instrument, key)
+soundFile, instrumentData, soundFiles = Musician.Sampler.GetSoundFile(instrument, key)
 ```
 **Arguments**
 * **instrument** _(int|string|table)_ MIDI instrument index, instrument name or instrument data
 * **key** _(int)_ MIDI key
 
 **Returns**
-* **filePath** _(string)_ file path to be played
-* **instrumentData** _(table)_ from Musician.INSTRUMENTS
-* **soundFiles** _(table)_ all suitable file paths for this instrument and note
+* **soundFile** _(string|nil)_ file path to be played
+* **instrumentData** _(table|nil)_ from Musician.INSTRUMENTS
+* **soundFiles** _(table|nil)_ all possible file paths for this instrument and note, when applicable
 
 ## Musician.Sampler.IsInstrumentPlucked
 Returns true if the provided instrument is "plucked".
@@ -159,19 +158,6 @@ sampleId = Musician.Sampler.GetSampleId(instrumentData, key)
 
 **Returns**
 * **sampleId** _(string)_
-
-## Musician.Sampler.PlaySoundFile
-Safely play a sound file, even if the sound file does not exist.
-```lua
-willPlay, soundHandle = Musician.Sampler.PlaySoundFile(soundFile, channel)
-```
-**Arguments**
-* **soundFile** _(string)_
-* **channel** _(string)_
-
-**Returns**
-* **willPlay** _(boolean)_
-* **soundHandle** _(int)_
 
 ## Musician.Sampler.SetMuted
 Set global mute state

@@ -54,7 +54,6 @@ Utility functions
   * [Musician.Utils.PlayerIsInGroup](#musicianutilsplayerisingroup)
   * [Musician.Utils.PlayerIsMyself](#musicianutilsplayerismyself)
   * [Musician.Utils.PlayerIsOnSameRealm](#musicianutilsplayerisonsamerealm)
-  * [Musician.Utils.PlayerGuidIsVisible](#musicianutilsplayerguidisvisible)
   * [Musician.Utils.Ellipsis](#musicianutilsellipsis)
   * [Musician.Utils.GetMsg](#musicianutilsgetmsg)
   * [Musician.Utils.GetPromoEmote](#musicianutilsgetpromoemote)
@@ -642,17 +641,6 @@ isOnSameRealm = Musician.Utils.PlayerIsOnSameRealm(playerName)
 
 **Returns**
 * **isOnSameRealm** _(boolean)_
-
-## Musician.Utils.PlayerGuidIsVisible
-Return true if the player whose GUID is provided is visible (loaded) by the game client
-```lua
-isVisible = Musician.Utils.PlayerGuidIsVisible(guid)
-```
-**Arguments**
-* **guid** _(string)_
-
-**Returns**
-* **isVisible** _(boolean)_
 
 ## Musician.Utils.Ellipsis
 Shortens the UTF-8 text with ellipsis if its size in bytes is longer than specified
