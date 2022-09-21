@@ -15,7 +15,7 @@ Frequently asked questions
 ## Where can I find music to play with Musician?
 Musician works with MIDI files, which are basically electronic sheet music.
 
-The easiest way to find the music you want in MIDI format, is to search by the song name, artist, genre etc. with the `midi` keyword in your favorite search engine ([Google](https://google.com), [DuckDuckGo](https://duckduckgo.com), [Bing](https://bing.com) etc.).
+The easiest way to find the music you want as MIDI files is to search by the song name, artist, genre etc. with the `midi` keyword in your favorite search engine ([Google](https://google.com), [DuckDuckGo](https://duckduckgo.com), [Bing](https://bing.com) etc.).
 For example:
 * baroque guitar midi
 * beethoven midi
