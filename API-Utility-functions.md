@@ -26,7 +26,6 @@ Utility functions
   * [Musician.Utils.GetPlayerPosition](#musicianutilsgetplayerposition)
   * [Musician.Utils.DisplayEmote](#musicianutilsdisplayemote)
   * [Musician.Utils.RemoveChatMessage](#musicianutilsremovechatmessage)
-  * [Musician.Utils.ReadBytes](#musicianutilsreadbytes)
   * [Musician.Utils.PackNumber](#musicianutilspacknumber)
   * [Musician.Utils.UnpackNumber](#musicianutilsunpacknumber)
   * [Musician.Utils.PackTime](#musicianutilspacktime)
@@ -346,19 +345,6 @@ Musician.Utils.RemoveChatMessage(lineID)
 ```
 **Arguments**
 * **lineID** _(int)_
-
-## Musician.Utils.ReadBytes
-Read some bytes from a string and remove them
-```lua
-data, str = Musician.Utils.ReadBytes(str, bytes)
-```
-**Arguments**
-* **str** _(string)_
-* **bytes** _(int)_
-
-**Returns**
-* **data** _(string)_ read bytes
-* **str** _(string)_ new string
 
 ## Musician.Utils.PackNumber
 Pack an integer number into a string
