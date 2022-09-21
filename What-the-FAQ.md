@@ -23,7 +23,7 @@ For example:
 
 There are also some websites that are specialized in some specific kind of music, such as [vgmusic.com](https://www.vgmusic.com/) for video game music.
 
-[MuseScore](https://musescore.com/) is a good place to find sheet music because it includes a lot of recent music but requires a paid "Pro" subscription to download the MIDI files. The Pro subscription price is $50 per year but there are discount offers to pay less almost all the time.
+[MuseScore.com](https://musescore.com/) is a good place to find sheet music because it includes a lot of recent music but requires a paid "Pro" subscription to download the MIDI files. The Pro subscription price is $50 per year but there are discount offers to pay less almost all the time.
 
 Finally, the [#cool-midi](https://discord.gg/HjFyCWY) channel on [Discord](https://discord.gg/HjFyCWY) is a good place to find some music to start with!
 
