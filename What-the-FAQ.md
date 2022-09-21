@@ -13,8 +13,17 @@ Frequently asked questions
 - [Can I play copyrighted songs with Musician?](#can-i-play-copyrighted-songs-with-musician)
 
 ## Where can I find music to play with Musician?
+Musician works with MIDI files, which are basically electronic sheet music.
 
-Musician works with MIDI files, which are basically electronic sheet music. You can search for songs in MIDI format on the web by adding the keyword `midi` in your query.
+The easiest way to find the music you want in MIDI format, is to search by the song name, artist, genre etc. with the `midi` keyword in your favorite search engine ([Google](https://google.com), [DuckDuckGo](https://duckduckgo.com), [Bing](https://bing.com) etc.).
+For example:
+* baroque guitar midi
+* beethoven midi
+* never gonna give you up midi
+
+There are also some websites that are specialized in some specific kind of music, such as [vgmusic.com](https://www.vgmusic.com/) for video game music.
+
+[MuseScore](https://musescore.com/) is a good place to find sheet music because it includes a lot of recent music but requires a $25 yearly subscription to download the MIDI files.
 
 Finally, the [#cool-midi](https://discord.gg/HjFyCWY) channel on [Discord](https://discord.gg/HjFyCWY) is a good place to find some music to start with!
 
