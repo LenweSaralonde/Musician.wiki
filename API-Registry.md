@@ -97,12 +97,15 @@ infoText = Musician.Registry.GetPlayerTooltipText(player)
 ## Musician.Registry.UpdateTooltipInfo
 Update missing Musician client version in tooltip, if applicable.
 ```lua
-Musician.Registry.UpdateTooltipInfo(tooltip, player, fontSize)
+Musician.Registry.UpdateTooltipInfo(tooltip, player, fontSize, r, g, b)
 ```
 **Arguments**
 * **tooltip** _(table)_
 * **player** _(string)_
 * **fontSize** _(int)_ _(default=nil)
+* **r** _(number)_ _(default=1)
+* **g** _(number)_ _(default=1)
+* **b** _(number)_ _(default=1)
 
 ## Musician.Registry.UpdatePlayerTooltip
 Update player tooltip to add missing Musician client version, if applicable.

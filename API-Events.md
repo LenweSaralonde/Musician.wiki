@@ -20,6 +20,7 @@
 - [Musician.Events.NoteDropped](#musicianeventsnotedropped)
 - [Musician.Events.PreloadingProgress](#musicianeventspreloadingprogress)
 - [Musician.Events.PreloadingComplete](#musicianeventspreloadingcomplete)
+- [Musician.Events.QuickPreloadingComplete](#musicianeventsquickpreloadingcomplete)
 - [Musician.Events.SongImportStart](#musicianeventssongimportstart)
 - [Musician.Events.SongImportProgress](#musicianeventssongimportprogress)
 - [Musician.Events.SongImportComplete](#musicianeventssongimportcomplete)
@@ -178,6 +179,8 @@ Fired when the preloading process is making progress
 * **progress** _(number)_ Progression between 0 and 1
 # Musician.Events.PreloadingComplete
 Fired when the preloading process is complete and all samples are now in disk cache
+# Musician.Events.QuickPreloadingComplete
+Fired when the quick preloading process is complete and the loading screen has been dismissed
 # Musician.Events.SongImportStart
 Fired when the song importing process is starting
 
