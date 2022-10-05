@@ -267,7 +267,7 @@ Musician.Song:Import(data, crop, previousProgression, onComplete)
 **Arguments**
 * **data** _(string)_
 * **crop** _(boolean)_ Automatically crop song to first and last note
-* **previousProgression** _(number)_ Add previous progression (0-1) _(default=0)
+* **previousProgression** _(number)_ Add previous progression (0-1) _(default=0)_
 * **onComplete** _(function)_ Called when the whole import process is complete. Argument is true when successful _(optional)_
 
 ## Musician.Song:Export
@@ -277,7 +277,7 @@ Musician.Song:Export(onComplete, progressionFactor)
 ```
 **Arguments**
 * **onComplete** _(function)_ Called when the whole export process is complete. Data is provided when successful
-* **progressionFactor** _(number)_ (0-1) _(default=1)
+* **progressionFactor** _(number)_ (0-1) _(default=1)_
 
 ## Musician.Song:ExportCompressed
 Export song to compressed string

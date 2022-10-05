@@ -309,9 +309,9 @@ chatIcon = Musician.Utils.GetChatIcon(path, r, g, b)
 ```
 **Arguments**
 * **path** _(string)_
-* **r** _(number)_ 0-1 _(default=0)
-* **g** _(number)_ 0-1 _(default=0)
-* **b** _(number)_ 0-1 _(default=0)
+* **r** _(number)_ 0-1 _(default=0)_
+* **g** _(number)_ 0-1 _(default=0)_
+* **b** _(number)_ 0-1 _(default=0)_
 
 **Returns**
 * **chatIcon** _(string)_

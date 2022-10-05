@@ -114,7 +114,7 @@ Musician.Live.NoteOn(key, layer, instrument, isChordNote, source)
 * **key** _(int)_ MIDI key index
 * **layer** _(int)_
 * **instrument** _(int)_
-* **isChordNote** _(boolean)_ _(default=false)
+* **isChordNote** _(boolean)_ _(default=false)_
 * **source** _(table)_ UI component triggering the note _(optional)_
 
 ## Musician.Live.NoteOff
@@ -126,8 +126,8 @@ Musician.Live.NoteOff(key, layer, instrument, isChordNote, sustainedNote)
 * **key** _(int)_ MIDI key index
 * **layer** _(int)_
 * **instrument** _(int)_
-* **isChordNote** _(boolean)_ _(default=false)
-* **sustainedNote** _(table)_ Stop this previously sustained note instead of the note on _(default=false)
+* **isChordNote** _(boolean)_ _(default=false)_
+* **sustainedNote** _(table)_ Stop this previously sustained note instead of the note on _(default=false)_
 
 ## Musician.Live.BandNote
 Send note event in band mode

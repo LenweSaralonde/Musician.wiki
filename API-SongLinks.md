@@ -145,7 +145,7 @@ Musician.SongLinks.RequestSong(title, playerName, dataOnly, context)
 **Arguments**
 * **title** _(string)_
 * **playerName** _(string)_
-* **dataOnly** _(boolean)_ _(default=false)
+* **dataOnly** _(boolean)_ _(default=false)_
 * **context** _(table)_ Reference to the module that initiated the song request. _(optional)_
 
 ## Musician.SongLinks.RemoveRequest

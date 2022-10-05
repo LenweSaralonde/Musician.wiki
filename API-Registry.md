@@ -102,10 +102,10 @@ Musician.Registry.UpdateTooltipInfo(tooltip, player, fontSize, r, g, b)
 **Arguments**
 * **tooltip** _(table)_
 * **player** _(string)_
-* **fontSize** _(int)_ _(default=nil)
-* **r** _(number)_ _(default=1)
-* **g** _(number)_ _(default=1)
-* **b** _(number)_ _(default=1)
+* **fontSize** _(int)_ _(default=nil)_
+* **r** _(number)_ _(default=1)_
+* **g** _(number)_ _(default=1)_
+* **b** _(number)_ _(default=1)_
 
 ## Musician.Registry.UpdatePlayerTooltip
 Update player tooltip to add missing Musician client version, if applicable.
