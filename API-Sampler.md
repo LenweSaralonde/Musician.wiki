@@ -8,7 +8,9 @@ Sampler engine
   * [Musician.Sampler.GetLocalizedMIDIInstrumentName](#musiciansamplergetlocalizedmidiinstrumentname)
   * [Musician.Sampler.GetInstrumentData](#musiciansamplergetinstrumentdata)
   * [Musician.Sampler.GetSoundFile](#musiciansamplergetsoundfile)
+  * [Musician.Sampler.GetReleaseSoundFile](#musiciansamplergetreleasesoundfile)
   * [Musician.Sampler.IsInstrumentPlucked](#musiciansamplerisinstrumentplucked)
+  * [Musician.Sampler.PlaySoundFile](#musiciansamplerplaysoundfile)
   * [Musician.Sampler.PlayNote](#musiciansamplerplaynote)
   * [Musician.Sampler.StopNote](#musiciansamplerstopnote)
   * [Musician.Sampler.OnUpdate](#musiciansampleronupdate)
@@ -99,6 +101,18 @@ soundFile, instrumentData, soundFiles = Musician.Sampler.GetSoundFile(instrument
 * **instrumentData** _(table|nil)_ from Musician.INSTRUMENTS
 * **soundFiles** _(table|nil)_ all possible file paths for this instrument and note, when applicable
 
+## Musician.Sampler.GetReleaseSoundFile
+Get the release sound file, if applicable
+```lua
+releaseSoundFile = Musician.Sampler.GetReleaseSoundFile(instrumentData, key)
+```
+**Arguments**
+* **instrumentData** _(table)_
+* **key** _(int)_ MIDI key
+
+**Returns**
+* **releaseSoundFile** _(string|nil)_
+
 ## Musician.Sampler.IsInstrumentPlucked
 Returns true if the provided instrument is "plucked".
 ```lua
@@ -109,6 +123,19 @@ isPlucked = Musician.Sampler.IsInstrumentPlucked(instrument)
 
 **Returns**
 * **isPlucked** _(boolean)_
+
+## Musician.Sampler.PlaySoundFile
+Play a sound file using the first available sound channel.
+```lua
+willPlay, soundHandle, channel = Musician.Sampler.PlaySoundFile(soundFile)
+```
+**Arguments**
+* **soundFile** _(string)_ Path to the sound file
+
+**Returns**
+* **willPlay** _(boolean|nil)_
+* **soundHandle** _(int|nil)_
+* **channel** _(string|nil)_
 
 ## Musician.Sampler.PlayNote
 Start playing a note
