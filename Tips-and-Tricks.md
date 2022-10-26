@@ -35,7 +35,9 @@ Playing live with a MIDI keyboard can be achieved very easily using a combinatio
 ![Live play with a MIDI keyboard](video/midi-keyboard-test.jpeg)
 
 ## Synchronize and backup the songs in MusicianList using a cloud service
-This is useful if you play on multiple computers (ie a desktop and a laptop) and want your song list to be automatically synchronized on both machines. In addition, some cloud services such as Dropbox allow to revert your files to a previous state in case something went wrong.
+This is useful if you play on multiple computers (ie a desktop and a laptop) and want your song list to be automatically synchronized on both machines. 
+
+In addition, some cloud services such as Dropbox allow to revert your files to a previous state in case something went wrong.
 
 [This tutorial](https://github.com/Total-RP/Total-RP-3/wiki/How-to-backup-and-synchronize-your-add-ons-settings-using-a-cloud-service) is for Total RP 3 but the steps are exactly the same for MusicianList and all your other add-ons.
 
