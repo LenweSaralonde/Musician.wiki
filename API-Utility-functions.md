@@ -40,6 +40,7 @@ Utility functions
   * [Musician.Utils.MuteGameMusic](#musicianutilsmutegamemusic)
   * [Musician.Utils.SetInstrumentToysMuted](#musicianutilssetinstrumenttoysmuted)
   * [Musician.Utils.GetMaxPolyphony](#musicianutilsgetmaxpolyphony)
+  * [Musician.Utils.GetSoundCacheSize](#musicianutilsgetsoundcachesize)
   * [Musician.Utils.GetCurrentAudioSettings](#musicianutilsgetcurrentaudiosettings)
   * [Musician.Utils.GetNewAudioSettings](#musicianutilsgetnewaudiosettings)
   * [Musician.Utils.UpdateAudioSettings](#musicianutilsupdateaudiosettings)
@@ -493,6 +494,15 @@ polyphony = Musician.Utils.GetMaxPolyphony()
 
 **Returns**
 * **polyphony** _(number)_
+
+## Musician.Utils.GetSoundCacheSize
+Get the recommended total sound cache size.
+```lua
+cacheSize = Musician.Utils.GetSoundCacheSize()
+```
+
+**Returns**
+* **cacheSize** _(number)_ in MB
 
 ## Musician.Utils.GetCurrentAudioSettings
 Get the current audio settings.
