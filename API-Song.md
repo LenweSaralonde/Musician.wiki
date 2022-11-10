@@ -30,6 +30,7 @@ Song class
   * [Musician.Song:GetProgression](#musiciansonggetprogression)
   * [Musician.Song:SetTrackMuted](#musiciansongsettrackmuted)
   * [Musician.Song:SetTrackSolo](#musiciansongsettracksolo)
+  * [Musician.Song:SetTrackAccent](#musiciansongsettrackaccent)
   * [Musician.Song:Play](#musiciansongplay)
   * [Musician.Song:Reset](#musiciansongreset)
   * [Musician.Song:Seek](#musiciansongseek)
@@ -138,6 +139,15 @@ Musician.Song:SetTrackSolo(track, isSolo)
 **Arguments**
 * **track** _(table)_
 * **isSolo** _(boolean)_
+
+## Musician.Song:SetTrackAccent
+Set/unset track accent
+```lua
+Musician.Song:SetTrackAccent(track, isAccent)
+```
+**Arguments**
+* **track** _(table)_
+* **isAccent** _(boolean)_
 
 ## Musician.Song:Play
 Play song
