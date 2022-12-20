@@ -28,9 +28,14 @@ Song class
   * [Musician.Song:GetId](#musiciansonggetid)
   * [Musician.Song:IsPlaying](#musiciansongisplaying)
   * [Musician.Song:GetProgression](#musiciansonggetprogression)
+  * [Musician.Song:GetTrack](#musiciansonggettrack)
   * [Musician.Song:SetTrackMuted](#musiciansongsettrackmuted)
   * [Musician.Song:SetTrackSolo](#musiciansongsettracksolo)
   * [Musician.Song:SetTrackAccent](#musiciansongsettrackaccent)
+  * [Musician.Song:SetTrackTranspose](#musiciansongsettracktranspose)
+  * [Musician.Song:SetTrackInstrument](#musiciansongsettrackinstrument)
+  * [Musician.Song:SetCropFrom](#musiciansongsetcropfrom)
+  * [Musician.Song:SetCropTo](#musiciansongsetcropto)
   * [Musician.Song:Play](#musiciansongplay)
   * [Musician.Song:Reset](#musiciansongreset)
   * [Musician.Song:Seek](#musiciansongseek)
@@ -122,13 +127,24 @@ progression = Musician.Song:GetProgression()
 **Returns**
 * **progression** _(number)_
 
+## Musician.Song:GetTrack
+Get track by index
+```lua
+track = Musician.Song:GetTrack(trackIndex)
+```
+**Arguments**
+* **trackIndex** _(int)_
+
+**Returns**
+* **track** _(table)_
+
 ## Musician.Song:SetTrackMuted
 Mute or unmute track
 ```lua
 Musician.Song:SetTrackMuted(track, isMuted)
 ```
 **Arguments**
-* **track** _(table)_
+* **track** _(int|table)_
 * **isMuted** _(boolean)_
 
 ## Musician.Song:SetTrackSolo
@@ -137,7 +153,7 @@ Set/unset track solo
 Musician.Song:SetTrackSolo(track, isSolo)
 ```
 **Arguments**
-* **track** _(table)_
+* **track** _(int|table)_
 * **isSolo** _(boolean)_
 
 ## Musician.Song:SetTrackAccent
@@ -146,8 +162,42 @@ Set/unset track accent
 Musician.Song:SetTrackAccent(track, isAccent)
 ```
 **Arguments**
-* **track** _(table)_
+* **track** _(int|table)_
 * **isAccent** _(boolean)_
+
+## Musician.Song:SetTrackTranspose
+Set track transposition in semitones
+```lua
+Musician.Song:SetTrackTranspose(track, semitones)
+```
+**Arguments**
+* **track** _(int|table)_
+* **semitones** _(int)_
+
+## Musician.Song:SetTrackInstrument
+Set track instrument MIDI ID
+```lua
+Musician.Song:SetTrackInstrument(track, midiId)
+```
+**Arguments**
+* **track** _(int|table)_
+* **midiId** _(int)_
+
+## Musician.Song:SetCropFrom
+Set crop from point
+```lua
+Musician.Song:SetCropFrom(cropFrom)
+```
+**Arguments**
+* **cropFrom** _(number)_
+
+## Musician.Song:SetCropTo
+Set crop to point
+```lua
+Musician.Song:SetCropTo(cropTo)
+```
+**Arguments**
+* **cropTo** _(number)_
 
 ## Musician.Song:Play
 Play song

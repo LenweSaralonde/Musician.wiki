@@ -10,6 +10,13 @@
 - [Musician.Events.StreamStop](#musicianeventsstreamstop)
 - [Musician.Events.SongCursor](#musicianeventssongcursor)
 - [Musician.Events.SongInstrumentChange](#musicianeventssonginstrumentchange)
+- [Musician.Events.SongTransposeChange](#musicianeventssongtransposechange)
+- [Musician.Events.SongMutedChange](#musicianeventssongmutedchange)
+- [Musician.Events.SongSoloChange](#musicianeventssongsolochange)
+- [Musician.Events.SongAudibleChange](#musicianeventssongaudiblechange)
+- [Musician.Events.SongAccentChange](#musicianeventssongaccentchange)
+- [Musician.Events.SongCropFromChange](#musicianeventssongcropfromchange)
+- [Musician.Events.SongCropToChange](#musicianeventssongcroptochange)
 - [Musician.Events.NoteOn](#musicianeventsnoteon)
 - [Musician.Events.NoteOff](#musicianeventsnoteoff)
 - [Musician.Events.VisualNoteOn](#musicianeventsvisualnoteon)
@@ -107,12 +114,59 @@ Fired when the song cursor position has changed
 **Arguments**
 * **song** _(Musician.Song)_
 # Musician.Events.SongInstrumentChange
-Fired when the instrument of a song track has changed in the song editor
+Fired when the instrument of a song track has changed
 
 **Arguments**
 * **song** _(Musician.Song)_
 * **track** _(table)_ Track object of the song
 * **midiId** _(number)_ MIDI id of the instrument
+# Musician.Events.SongTransposeChange
+Fired when the transposition of a song track has changed
+
+**Arguments**
+* **song** _(Musician.Song)_
+* **track** _(table)_ Track object of the song
+* **semitones** _(number)_ Transposition level, in semitones
+# Musician.Events.SongMutedChange
+Fired when the muted flag of a song track has changed
+
+**Arguments**
+* **song** _(Musician.Song)_
+* **track** _(table)_ Track object of the song
+* **isMuted** _(boolean)_ Muted flag
+# Musician.Events.SongSoloChange
+Fired when the solo flag of a song track has changed
+
+**Arguments**
+* **song** _(Musician.Song)_
+* **track** _(table)_ Track object of the song
+* **isSolo** _(boolean)_ Solo flag
+# Musician.Events.SongAudibleChange
+Fired when the audible flag of a song track has changed
+
+**Arguments**
+* **song** _(Musician.Song)_
+* **track** _(table)_ Track object of the song
+* **isAudible** _(boolean)_ Audible flag
+# Musician.Events.SongAccentChange
+Fired when the accent flag of a song track has changed
+
+**Arguments**
+* **song** _(Musician.Song)_
+* **track** _(table)_ Track object of the song
+* **isAccent** _(boolean)_ Accent flag
+# Musician.Events.SongCropFromChange
+Fired when the song crop from point has changed
+
+**Arguments**
+* **song** _(Musician.Song)_
+* **cropFrom** _(number)_ Crop from point
+# Musician.Events.SongCropToChange
+Fired when the song crop to point has changed
+
+**Arguments**
+* **song** _(Musician.Song)_
+* **cropTo** _(number)_ Crop to point
 # Musician.Events.NoteOn
 Fired when a song note starts playing and is audible
 
