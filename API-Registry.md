@@ -7,7 +7,9 @@ Player registry
   * [Musician.Registry.PlayerIsInLoadingRange](#musicianregistryplayerisinloadingrange)
   * [Musician.Registry.PlayerIsInRange](#musicianregistryplayerisinrange)
   * [Musician.Registry.GetPlayerGUID](#musicianregistrygetplayerguid)
+  * [Musician.Registry.GetDetailedPlayerTooltipText](#musicianregistrygetdetailedplayertooltiptext)
   * [Musician.Registry.GetPlayerTooltipText](#musicianregistrygetplayertooltiptext)
+  * [Musician.Registry.FormatPlayerTooltipVersion](#musicianregistryformatplayertooltipversion)
   * [Musician.Registry.UpdateTooltipInfo](#musicianregistryupdatetooltipinfo)
   * [Musician.Registry.UpdatePlayerTooltip](#musicianregistryupdateplayertooltip)
   * [Musician.Registry.SendHello](#musicianregistrysendhello)
@@ -83,13 +85,37 @@ guid = Musician.Registry.GetPlayerGUID(player)
 **Returns**
 * **guid** _(string)_
 
+## Musician.Registry.GetDetailedPlayerTooltipText
+Return detailed player tooltip text, including plugin information
+```lua
+infoText = Musician.Registry.GetDetailedPlayerTooltipText(player, noDetail)
+```
+**Arguments**
+* **player** _(string)_
+* **noDetail** _(boolean)_ Don't include plugin information when true
+
+**Returns**
+* **infoText** _(string)_
+
 ## Musician.Registry.GetPlayerTooltipText
-Return player tooltip text
+Return player tooltip text, without plugin information
 ```lua
 infoText = Musician.Registry.GetPlayerTooltipText(player)
 ```
 **Arguments**
 * **player** _(string)_
+
+**Returns**
+* **infoText** _(string)_
+
+## Musician.Registry.FormatPlayerTooltipVersion
+Format player tooltip version text
+```lua
+infoText = Musician.Registry.FormatPlayerTooltipVersion(playerVersion, playerPlugins)
+```
+**Arguments**
+* **playerVersion** _(string)_
+* **playerPlugins** _(string)_ Space-separated list of plugins and their version (PluginName=version)
 
 **Returns**
 * **infoText** _(string)_
@@ -205,19 +231,20 @@ versionAndProtocol = Musician.Registry.GetVersionString()
 ## Musician.Registry.ExtractVersionAndProtocol
 Extract version and protocol from received version string
 ```lua
-version, protocol = Musician.Registry.ExtractVersionAndProtocol(versionAndProtocol)
+version, protocol, plugins = Musician.Registry.ExtractVersionAndProtocol(versionString)
 ```
 **Arguments**
-* **versionAndProtocol** _(string)_
+* **versionString** _(string)_
 
 **Returns**
 * **version** _(string)_
 * **protocol** _(number)_
+* **plugins** _(string)_ Space-separated list of plugins and their version (PluginName=version)
 
 ## Musician.Registry.GetPlayerVersion
 Return version and protocol for player
 ```lua
-version, protocol = Musician.Registry.GetPlayerVersion(player)
+version, protocol, plugins = Musician.Registry.GetPlayerVersion(player)
 ```
 **Arguments**
 * **player** _(string)_
@@ -225,6 +252,7 @@ version, protocol = Musician.Registry.GetPlayerVersion(player)
 **Returns**
 * **version** _(string)_
 * **protocol** _(number)_
+* **plugins** _(string)_ Space-separated list of plugins and their version (PluginName=version)
 
 ## Musician.Registry.NotifyNewVersion
 Display a message if a new version of the addon is available

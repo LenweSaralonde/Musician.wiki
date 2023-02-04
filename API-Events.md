@@ -31,7 +31,7 @@
 - [Musician.Events.SongImportStart](#musicianeventssongimportstart)
 - [Musician.Events.SongImportProgress](#musicianeventssongimportprogress)
 - [Musician.Events.SongImportComplete](#musicianeventssongimportcomplete)
-- [Musician.Events.SongImportSucessful](#musicianeventssongimportsucessful)
+- [Musician.Events.SongImportSuccessful](#musicianeventssongimportsuccessful)
 - [Musician.Events.SongImportFailed](#musicianeventssongimportfailed)
 - [Musician.Events.SongExportStart](#musicianeventssongexportstart)
 - [Musician.Events.SongExportProgress](#musicianeventssongexportprogress)
@@ -48,7 +48,7 @@
 - [Musician.Events.SongReceiveProgress](#musicianeventssongreceiveprogress)
 - [Musician.Events.SongReceiveComplete](#musicianeventssongreceivecomplete)
 - [Musician.Events.SongReceiveCanceled](#musicianeventssongreceivecanceled)
-- [Musician.Events.SongReceiveSucessful](#musicianeventssongreceivesucessful)
+- [Musician.Events.SongReceiveSuccessful](#musicianeventssongreceivesuccessful)
 - [Musician.Events.SongReceiveFailed](#musicianeventssongreceivefailed)
 - [Musician.Events.SongLink](#musicianeventssonglink)
 
@@ -251,7 +251,7 @@ Fired when the song importing process is complete, regardless if it failed or no
 
 **Arguments**
 * **song** _(Musician.Song)_
-# Musician.Events.SongImportSucessful
+# Musician.Events.SongImportSuccessful
 Fired when the song importing process is complete successfully
 
 **Arguments**
@@ -348,7 +348,7 @@ Fired when the song reception process has been canceled
 **Arguments**
 * **sender** _(string)_
 * **context** _(table)_ Reference to the module that initiated the song request. _(optional)_
-# Musician.Events.SongReceiveSucessful
+# Musician.Events.SongReceiveSuccessful
 Fired when the song reception process is complete successfully
 
 **Arguments**

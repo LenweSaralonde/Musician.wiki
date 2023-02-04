@@ -681,7 +681,7 @@ hasPromoEmote, isFullPromoEmote = Musician.Utils.HasPromoEmote(message)
 
 **Returns**
 * **hasPromoEmote** _(boolean)_
-* **isFullPromoEmote** _(boolean)_ true if the emote contains the part invinting other players to install Musician
+* **isFullPromoEmote** _(boolean)_ true if the emote contains the part inviting other players to install Musician
 
 ## Musician.Utils.ResetFullPromoEmoteCooldown
 Mark the full promo emote as recently seen
@@ -720,7 +720,7 @@ difference = Musician.Utils.VersionCompare(versionA, versionB)
 * **versionB** _(string)_
 
 **Returns**
-* **difference** _(number)_ 0 if A = B, 1 if A > B, -1 if A < B
+* **difference** _(number)_ 0 if equal, positive value if A > B, negative value if A < B
 
 ## Musician.Utils.PaddingZeros
 Add padding zeros
