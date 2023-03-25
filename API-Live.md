@@ -24,6 +24,7 @@ Live play module
   * [Musician.Live.OnBandSyncQuery](#musicianliveonbandsyncquery)
   * [Musician.Live.OnGroupLeft](#musicianliveongroupleft)
   * [Musician.Live.OnRosterUpdate](#musicianliveonrosterupdate)
+  * [Musician.Live.OnSongStop](#musicianliveonsongstop)
   * [Musician.Live.OnLiveNote](#musicianliveonlivenote)
 
 # Functions
@@ -225,6 +226,15 @@ OnRosterUpdate
 ```lua
 Musician.Live.OnRosterUpdate()
 ```
+
+## Musician.Live.OnSongStop
+OnSongStop
+```lua
+Musician.Live.OnSongStop(event, song)
+```
+**Arguments**
+* **event** _(string)_
+* **song** _(Musician.song)_
 
 ## Musician.Live.OnLiveNote
 OnLiveNote
