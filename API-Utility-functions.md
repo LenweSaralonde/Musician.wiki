@@ -77,6 +77,7 @@ Utility functions
   * [Musician.Utils.GetByteReader](#musicianutilsgetbytereader)
   * [Musician.Utils.ForEach](#musicianutilsforeach)
   * [Musician.Utils.GetRandomArgument](#musicianutilsgetrandomargument)
+  * [Musician.Utils.CheckModuleDependencies](#musicianutilscheckmoduledependencies)
 
 # Functions
 ## Musician.Utils.Print
@@ -862,4 +863,15 @@ Randomly returns one of the provided arguments
 ```lua
 Musician.Utils.GetRandomArgument()
 ```
+
+## Musician.Utils.CheckModuleDependencies
+Check third party add-on dependencies for a module. Return false and display an error message if the provided check function is not resolved.
+
+@return isValid True if the dependencies are correct.
+```lua
+Musician.Utils.CheckModuleDependencies(moduleName, checkFunc)
+```
+**Arguments**
+* **moduleName** _(string)_ Name of the module/add-on
+* **checkFunc** _(function)_ Returns false or throws an error if the dependencides don't match
 
