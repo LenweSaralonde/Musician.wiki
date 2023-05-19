@@ -7,7 +7,7 @@ Frequently asked questions
 - [How to update my add-on?](#how-to-update-my-add-on)
 - [Why don't we see any animation on my character while playing?](#why-dont-we-see-any-animation-on-my-character-while-playing)
 - [Why are my Sound and Dialog volume settings constantly being adjusted to the maximum?](#why-are-my-sound-and-dialog-volume-settings-constantly-being-adjusted-to-the-maximum)
-- [How can I speed up the preloading process during startup?](#how-can-i-speed-up-the-preloading-process-during-startup)
+- [Why do I see a loading screen for Musician during startup?](#why-do-i-see-a-loading-screen-for-musician-during-startup)
 - [Where can I find a free MIDI editor?](#where-can-i-find-a-free-midi-editor)
 - [I get the error "*Invalid music code*" for every MIDI file I try to import. What's going on?](#i-get-the-error-invalid-music-code-for-every-midi-file-i-try-to-import-whats-going-on)
 - [Can I play copyrighted songs with Musician?](#can-i-play-copyrighted-songs-with-musician)
@@ -53,7 +53,7 @@ Follow this [video tutorial](https://youtu.be/9LaQg39bcaY) to learn more.
 
 This is due to keyboard ghosting. Basic keyboards can't register more than a few simultaneous keys which result in additional keys being "ghosted", in other words, ignored.
 
-The only way to get around this problem is to use a keyboard with anti-ghosting feature, sometimes labeled as "n-key rollover" or "NKRO". Most gaming keyboards have NKRO. 
+The only way to get around this problem is to use a keyboard with anti-ghosting feature, sometimes labeled as "n-key rollover" or "NKRO". Most gaming keyboards have NKRO.
 
 Alternately, if you own a MIDI piano keyboard, you can use it with [Musician MIDI](https://musician.lenwe.io/midi) and you won't encounter any ghosting issue, regardless the PC keyboard you use.
 
@@ -105,21 +105,19 @@ In addition, if the resulting **Total max polyphony** is higher than the selecte
 
  Other add-ons relying on sound alerts such as *BigWigs* and *DBM* may also automatically adjust this setting.
 
-## How can I speed up the preloading process during startup?
+## Why do I see a loading screen for Musician during startup?
 
-When you log into the game, you may see a hourglass showing over the Musician minimap icon telling that the audio samples are "preloading". You may also experience a slight loss of in-game performance during the process (FPS drop).
+In order to play music smoothly, Musician needs to preload every single instrument sample file into the sound cache, a portion of your computer memory that is dedicated for this purpose.
 
-In order to work properly, Musician needs to preload every single instrument sample file so the operating system can keep a copy in its cache, inside the unused RAM, and allow smooth music playing.
+This process only happens once per session, the first time you log a character into the game, in a dedicated loading screen.
 
-Musician attempts to preload all the samples during logon, right before the game loading bar disappears, which can take up to 15 seconds. If Musician was unable to preload all the samples during that time, for example if you run WoW from an HDD, the preloading process continues in background.
+If you run WoW from an SSD, the preloading process should take only a dozen of seconds but if you run WoW from an HDD, it can take up to one minute. If it takes too long, a close button will appear so you can close the loading screen and keep the samples loading in background (the Musician minimap icon then shows a hourglass indicating that the samples are still preloading). You may also experience a slight loss of in-game performance during the process (FPS drop). You can also fully disable the loading screen in the add-on options but this is not recommended since it will degrade the game performance, even if you have an SSD.
 
-In order to speed up the process, the best thing to do is to **have WoW installed on an SSD** instead of an HDD, as recommended by Blizzard. From an SSD, all the preloading should occur during the logon process so the game performance is not affected.
+In some cases, the game audio may take a few seconds to "warm up" at login, this is normal.
 
-If you don't have an SSD, **you can try to speed up the process by reloading the UI by typing `/reload` while the preloading is still ongoing**. You may need to do this several times until 100% of the samples are preloaded.
+Musician adds a custom "For Musician" setting for the sound cache size. It's recommended to keep this setting selected to avoid problems.
 
-After all the samples have been preloaded, the process should not occur again, even if you restart the WoW client, since it's handled at the operating system level and not the WoW client.
-
-Finally, keep in mind that you should always have at least 1GB of free RAM for Musician to work properly. If it's not the case, consider to close some unused apps (CurseForge client, Google Chrome...) or just add more RAM to your computer. Musician should work fine on computers having at least 8 GB or RAM which is the minimum amount of RAM recommended by Blizzard.
+Musician should work fine on any computer having at least 8 GB of RAM, which is the minimum amount recommended by Blizzard.
 
 ## Where can I find a free MIDI editor?
 
