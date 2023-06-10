@@ -2,6 +2,7 @@ Player registry
 
 - [Functions](#functions)
   * [Musician.Registry.Init](#musicianregistryinit)
+  * [Musician.Registry.DisplayPlayerCount](#musicianregistrydisplayplayercount)
   * [Musician.Registry.FetchPlayers](#musicianregistryfetchplayers)
   * [Musician.Registry.UpdatePlayerPositionAndGUID](#musicianregistryupdateplayerpositionandguid)
   * [Musician.Registry.PlayerIsInLoadingRange](#musicianregistryplayerisinloadingrange)
@@ -31,6 +32,12 @@ Player registry
 Initialize registry
 ```lua
 Musician.Registry.Init()
+```
+
+## Musician.Registry.DisplayPlayerCount
+Displays the number of other online players with Musician in the chat window.
+```lua
+Musician.Registry.DisplayPlayerCount()
 ```
 
 ## Musician.Registry.FetchPlayers
