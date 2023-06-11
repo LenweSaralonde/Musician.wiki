@@ -5,6 +5,7 @@
 - [Musician.Events.CommSendActionComplete](#musicianeventscommsendactioncomplete)
 - [Musician.Events.SongPlay](#musicianeventssongplay)
 - [Musician.Events.SongStop](#musicianeventssongstop)
+- [Musician.Events.GlobalMute](#musicianeventsglobalmute)
 - [Musician.Events.SongChunk](#musicianeventssongchunk)
 - [Musician.Events.StreamStart](#musicianeventsstreamstart)
 - [Musician.Events.StreamStop](#musicianeventsstreamstop)
@@ -84,6 +85,11 @@ Fired when a song stops playing
 
 **Arguments**
 * **song** _(Musician.Song)_
+# Musician.Events.GlobalMute
+Fired when the global mute state has changed
+
+**Arguments**
+* **isMuted** _(boolean)_
 # Musician.Events.SongChunk
 Fired when a song chunk has been received
 
