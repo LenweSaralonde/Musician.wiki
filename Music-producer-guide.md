@@ -62,6 +62,7 @@ In this document, MIDI programs are indexed from 0 to 127.
 * **Lute** _(24 Acoustic nylon guitar)_ - Renaissance lute. Plays nice for medieval songs but also for classical guitar pieces.
 * **Recorder** _(74 Recorder)_ - Set of 4 renaissance recorders: bass, tenor, alto and soprano.
 * **Celtic harp** _(46 Orchestral Harp)_
+* **Piano** _(0 Grand Piano)_
 * **Hammered dulcimer** _(15 Dulcimer)_ - Ancestor of the piano.
 * **Bagpipe** _(109 Bagpipe)_
 * **Accordion** _(21 Accordion)_
