@@ -13,7 +13,7 @@ You can compose your own music for Musician using any MIDI software / hardware a
 
 ## General MIDI support
 * All notes from C0 (12) to C8 (108) will play (others are just ignored).
-* General MIDI instruments that are not implemented in the add-on (see the list below) will be substituted by another one. For example, the hammered dulcimer substitutes to piano, lute to guitars etc. Check [Musician.MidiMapping.lua](https://github.com/LenweSaralonde/Musician/blob/master/constants/Musician.MidiMapping.lua) to learn more.
+* General MIDI instruments that are not implemented in the add-on (see the list below) will be substituted by another one. For example, the lute substitutes to guitars etc. Check [Musician.MidiMapping.lua](https://github.com/LenweSaralonde/Musician/blob/master/constants/Musician.MidiMapping.lua) to learn more.
 * Tracks with program (instrument) change events will be splitted into one separate track per instrument.
 * The sustain pedal control change is supported.
 
