@@ -19,7 +19,7 @@ You can compose your own music for Musician using any MIDI software / hardware a
 
 ## Limitations
 There are some limitations to take into account :
-* Max note duration is approx 5 seconds. Longer notes will just stop playing.
+* Max note duration is approx 5 seconds. Longer notes will repeat.
 * All notes play at the same volume level, regardless to the velocity, panning and channel volume information.
 * The polyphony is very limited, avoid playing more than 12 notes simultaneously.
 * No pitch bend. Pitch control changes will be converted into slided "autotuned" notes by the add-on.
