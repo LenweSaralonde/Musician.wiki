@@ -59,6 +59,7 @@ Song class
   * [Musician.Song:OnImportError](#musiciansongonimporterror)
   * [Musician.Song:OnExportError](#musiciansongonexporterror)
   * [Musician.Song:Clone](#musiciansongclone)
+  * [Musician.Song:Wipe](#musiciansongwipe)
   * [Musician.Song:Stream](#musiciansongstream)
   * [Musician.Song:StopStreaming](#musiciansongstopstreaming)
   * [Musician.Song:AppendChunk](#musiciansongappendchunk)
@@ -385,6 +386,12 @@ song = Musician.Song:Clone()
 
 **Returns**
 * **song** _(Musician.Song)_
+
+## Musician.Song:Wipe
+Completely wipes the song data from memory.
+```lua
+Musician.Song:Wipe()
+```
 
 ## Musician.Song:Stream
 Stream song
