@@ -1,6 +1,11 @@
 Song links module
 
 - [Functions](#functions)
+  * [Musician.SongLinks:SendCommMessage](#musiciansonglinkssendcommmessage)
+  * [Musician.SongLinks:SendIndexedCommMessage](#musiciansonglinkssendindexedcommmessage)
+  * [Musician.SongLinks:RegisterBNetComm](#musiciansonglinksregisterbnetcomm)
+  * [Musician.SongLinks:RegisterIndexedComm](#musiciansonglinksregisterindexedcomm)
+  * [Musician.SongLinks:RegisterIndexedBNetComm](#musiciansonglinksregisterindexedbnetcomm)
   * [Musician.SongLinks.Init](#musiciansonglinksinit)
   * [Musician.SongLinks.NormalizeTitleForLinks](#musiciansonglinksnormalizetitleforlinks)
   * [Musician.SongLinks.GetHyperlink](#musiciansonglinksgethyperlink)
@@ -24,6 +29,62 @@ Song links module
   * [Musician.SongLinks.OnSongReceived](#musiciansonglinksonsongreceived)
 
 # Functions
+## Musician.SongLinks:SendCommMessage
+Simplified version of AceComm's SendCommMessage that only supports short (not multipart) communication messages but supports Battle.net.
+```lua
+Musician.SongLinks:SendCommMessage(prefix, text, distribution, target, [prio], [callbackFn], [callbackArg])
+```
+**Arguments**
+* **prefix** _(string)_ A printable character (\032-\255) classification of the message (typically AddonName or AddonNameEvent)
+* **text** _(string)_ Data to send, nils (\000) not allowed. Any length.
+* **distribution** _(string)_ Addon channel, e.g. "RAID", "GUILD", etc; see SendAddonMessage API
+* **target** _(string)_ Destination for some distributions; see SendAddonMessage API or valid Battle.net game account ID
+* **[prio]** _(string)_ OPTIONAL: ChatThrottleLib priority, "BULK", "NORMAL" or "ALERT". Defaults to "NORMAL".
+* **[callbackFn]** _(function)_ OPTIONAL: callback function to be called as each chunk is sent. receives 3 args: the user supplied arg (see next), the number of bytes sent so far, and the number of bytes total to send.
+* **[callbackArg]** _(any)_ : OPTIONAL: first arg to the callback function. nil will be passed if not specified.
+
+## Musician.SongLinks:SendIndexedCommMessage
+Alternative to AceComm's SendCommMessage() to support Battle.net and avoid problems when the chunks are received in the wrong order.
+```lua
+Musician.SongLinks:SendIndexedCommMessage(prefix, text, distribution, target, [prio], [callbackFn], [callbackArg])
+```
+**Arguments**
+* **prefix** _(string)_ A printable character (\032-\255) classification of the message (typically AddonName or AddonNameEvent)
+* **text** _(string)_ Data to send, nils (\000) not allowed. Any length.
+* **distribution** _(string)_ Addon channel, e.g. "RAID", "GUILD", etc; see SendAddonMessage API
+* **target** _(string)_ Destination for some distributions; see SendAddonMessage API or valid Battle.net game account ID
+* **[prio]** _(string)_ OPTIONAL: ChatThrottleLib priority, "BULK", "NORMAL" or "ALERT". Defaults to "NORMAL".
+* **[callbackFn]** _(function)_ OPTIONAL: callback function to be called as each chunk is sent. receives 3 args: the user supplied arg (see next), the number of bytes sent so far, and the number of bytes total to send.
+* **[callbackArg]** _(any)_ : OPTIONAL: first arg to the callback function. nil will be passed if not specified.
+
+## Musician.SongLinks:RegisterBNetComm
+Handler for short (not multipart) Battle.net messages, similar to AceComm's RegisterComm().
+```lua
+Musician.SongLinks:RegisterBNetComm(prefix, method)
+```
+**Arguments**
+* **prefix** _(string)_ A printable character (\032-\255) classification of the message (typically AddonName or AddonNameEvent), max 16 characters
+* **method** _(function)_ Callback to call on message reception: Function reference, or method name (string) to call on self. Defaults to "OnCommReceived"
+
+## Musician.SongLinks:RegisterIndexedComm
+Same as AceComm's RegisterComm but for multipart communication message with indexed chunks. Supports Battle.net messages.
+```lua
+Musician.SongLinks:RegisterIndexedComm(prefix, method, [isBnet])
+```
+**Arguments**
+* **prefix** _(string)_ A printable character (\032-\255) classification of the message (typically AddonName or AddonNameEvent), max 16 characters
+* **method** _(function)_ Callback to call on message reception: Function reference, or method name (string) to call on self. Defaults to "OnCommReceived"
+* **[isBnet]** _(boolean)_ Register Battle.net messages when true
+
+## Musician.SongLinks:RegisterIndexedBNetComm
+Same as RegisterIndexedComm but for Battle.net messages only.
+```lua
+Musician.SongLinks:RegisterIndexedBNetComm(prefix, method)
+```
+**Arguments**
+* **prefix** _(string)_ A printable character (\032-\255) classification of the message (typically AddonName or AddonNameEvent), max 16 characters
+* **method** _(function)_ Callback to call on message reception: Function reference, or method name (string) to call on self. Defaults to "OnCommReceived"
+
 ## Musician.SongLinks.Init
 Initialize song links
 ```lua

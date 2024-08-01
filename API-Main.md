@@ -21,6 +21,7 @@ Main module
   * [Musician.OnHyperlinkLeave](#musicianonhyperlinkleave)
   * [Musician.OnHyperlinkClick](#musicianonhyperlinkclick)
   * [Musician.EnableHyperlinks](#musicianenablehyperlinks)
+  * [Musician.GetPlayerMenuItems](#musiciangetplayermenuitems)
   * [Musician.SetupHooks](#musiciansetuphooks)
   * [Musician.AddTipsAndTricks](#musicianaddtipsandtricks)
   * [Musician.ShowTipsAndTricks](#musicianshowtipsandtricks)
@@ -189,6 +190,20 @@ Musician.EnableHyperlinks(self)
 ```
 **Arguments**
 * **self** _(Frame)_
+
+## Musician.GetPlayerMenuItems
+Return menu entries for player menu
+```lua
+items = Musician.GetPlayerMenuItems(unit, chatTarget, name, server)
+```
+**Arguments**
+* **unit** _(string)_
+* **chatTarget** _(string)_
+* **name** _(string)_
+* **server** _(string)_
+
+**Returns**
+* **items** _(table)_
 
 ## Musician.SetupHooks
 Setup hooks
