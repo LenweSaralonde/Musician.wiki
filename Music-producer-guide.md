@@ -44,7 +44,7 @@ Don't move or copy the .sfz files out of the add-on's `soundfonts` folder becaus
 
 You may also need to explicitly select **VirtualMIDISynth #1** as **MIDI Out** device in your MIDI software.
 
-If you have installed additional instruments such as the [piano](https://www.curseforge.com/wow/addons/musician-piano) and wish to use them in VirtualMIDISynth, you will have to edit each MIDI program the instrument is mapped to assign its .sfz soundfont.
+If you have installed a plugin to provide additional instruments such as [MusicianExtended](https://www.curseforge.com/wow/addons/musician-extended) and wish to use them in VirtualMIDISynth, you will have to use the `.vmssf` file included in the add-on's `soundfonts` folder.
 
 Don't copy/move the .sfz/.ogg files out of the add-on folders. Always use the original files within the add-on since those can have updates in the future.
 
