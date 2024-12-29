@@ -873,5 +873,5 @@ Musician.Utils.CheckModuleDependencies(moduleName, checkFunc)
 ```
 **Arguments**
 * **moduleName** _(string)_ Name of the module/add-on
-* **checkFunc** _(function)_ Returns false or throws an error if the dependencides don't match
+* **checkFunc** _(function)_ Returns false or throws an error if the dependencies don't match
 
