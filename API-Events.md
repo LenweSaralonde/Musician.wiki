@@ -295,7 +295,7 @@ Fired when a "promo" emote has been received and filtered in the chat
 * **isPromoEmoteSuccessful** _(boolean)_ true if the music can be heard
 * **msg** _(string)_
 * **fullPlayerName** _(string)_
-* **...** _(string)_ Other arguments provided by ChatFrame_AddMessageEventFilter() (languageName, channelName...)
+* **...** _(string)_ Other arguments provided by ChatFrameUtil.AddMessageEventFilter() (languageName, channelName...)
 # Musician.Events.Bandwidth
 Fired when bandwidth limit indicator has changed while streaming a song
 

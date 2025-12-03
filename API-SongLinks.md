@@ -27,6 +27,7 @@ Song links module
   * [Musician.SongLinks.OnSongData](#musiciansonglinksonsongdata)
   * [Musician.SongLinks.OnSongImportProgress](#musiciansonglinksonsongimportprogress)
   * [Musician.SongLinks.OnSongReceived](#musiciansonglinksonsongreceived)
+  * [Musician.SongLinks.PreventChatCloseOnFocus](#musiciansonglinkspreventchatcloseonfocus)
 
 # Functions
 ## Musician.SongLinks:SendCommMessage
@@ -279,4 +280,12 @@ Song data has been received
 ```lua
 Musician.SongLinks.OnSongReceived()
 ```
+
+## Musician.SongLinks.PreventChatCloseOnFocus
+Prevent the chat edit box from closing when the button is clicked.
+```lua
+Musician.SongLinks.PreventChatCloseOnFocus(button)
+```
+**Arguments**
+* **button** _(Button)_
 
