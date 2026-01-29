@@ -22,6 +22,7 @@ Main module
   * [Musician.OnHyperlinkClick](#musicianonhyperlinkclick)
   * [Musician.EnableHyperlinks](#musicianenablehyperlinks)
   * [Musician.GetPlayerMenuItems](#musiciangetplayermenuitems)
+  * [Musician.FilterSenderName](#musicianfiltersendername)
   * [Musician.SetupHooks](#musiciansetuphooks)
   * [Musician.AddTipsAndTricks](#musicianaddtipsandtricks)
   * [Musician.ShowTipsAndTricks](#musicianshowtipsandtricks)
@@ -204,6 +205,20 @@ items = Musician.GetPlayerMenuItems(unit, chatTarget, name, server)
 
 **Returns**
 * **items** _(table)_
+
+## Musician.FilterSenderName
+Filter formatted sender name in chat to add the music playing status icon
+```lua
+formattedPlayerNameWithIcon = Musician.FilterSenderName(event, formattedPlayerName, msg, playerName)
+```
+**Arguments**
+* **event** _(string)_
+* **formattedPlayerName** _(string)_
+* **msg** _(string)_ Not used
+* **playerName** _(string)_
+
+**Returns**
+* **formattedPlayerNameWithIcon** _(string)_
 
 ## Musician.SetupHooks
 Setup hooks
