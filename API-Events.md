@@ -3,6 +3,7 @@
 - [Musician.Events.CommChannelUpdate](#musicianeventscommchannelupdate)
 - [Musician.Events.CommSendAction](#musicianeventscommsendaction)
 - [Musician.Events.CommSendActionComplete](#musicianeventscommsendactioncomplete)
+- [Musician.Events.CommChatMessagingLockdown](#musicianeventscommchatmessaginglockdown)
 - [Musician.Events.SongPlay](#musicianeventssongplay)
 - [Musician.Events.SongStop](#musicianeventssongstop)
 - [Musician.Events.GlobalMute](#musicianeventsglobalmute)
@@ -75,6 +76,11 @@ Fired when a communication action has been completed
 
 **Arguments**
 * **action** _(string)_ Action name, from Musician.Comm.action
+# Musician.Events.CommChatMessagingLockdown
+Fired when entering or leaving chat messaging lockdown
+
+**Arguments**
+* **inLockdown** _(boolean)_
 # Musician.Events.SongPlay
 Fired when a song starts playing
 

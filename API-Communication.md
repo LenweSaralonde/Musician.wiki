@@ -7,6 +7,7 @@ Communication module
   * [Musician.Comm.BroadcastCommMessage](#musiciancommbroadcastcommmessage)
   * [Musician.Comm.GetChannel](#musiciancommgetchannel)
   * [Musician.Comm.ChannelIsReady](#musiciancommchannelisready)
+  * [Musician.Comm.InChatMessagingLockdown](#musiciancomminchatmessaginglockdown)
   * [Musician.Comm.CanBroadcast](#musiciancommcanbroadcast)
   * [Musician.Comm.CanPlay](#musiciancommcanplay)
   * [Musician.Comm.PlaySong](#musiciancommplaysong)
@@ -88,6 +89,15 @@ isReady = Musician.Comm.ChannelIsReady()
 
 **Returns**
 * **isReady** _(boolean)_
+
+## Musician.Comm.InChatMessagingLockdown
+Return true if the game is in messaging lockdown (ie during a boss fight in a dungeon)
+```lua
+inLockdown = Musician.Comm.InChatMessagingLockdown()
+```
+
+**Returns**
+* **inLockdown** _(boolean)_
 
 ## Musician.Comm.CanBroadcast
 Return true if the player can broadcast via the channel or the group chat
