@@ -73,6 +73,7 @@ Utility functions
   * [Musician.Utils.GetOs](#musicianutilsgetos)
   * [Musician.Utils.EasyMenu](#musicianutilseasymenu)
   * [Musician.Utils.EasyMenu_Initialize](#musicianutilseasymenu-initialize)
+  * [Musician.Utils.GetDropDownList](#musicianutilsgetdropdownlist)
   * [Musician.Utils.SetFontStringTextFixedSize](#musicianutilssetfontstringtextfixedsize)
   * [Musician.Utils.GetByteReader](#musicianutilsgetbytereader)
   * [Musician.Utils.ForEach](#musicianutilsforeach)
@@ -827,6 +828,17 @@ Blizzard's EasyMenu_Initialize using MSA_DropDownMenu
 ```lua
 Musician.Utils.EasyMenu_Initialize()
 ```
+
+## Musician.Utils.GetDropDownList
+Returns the MSA dropdown list frame based on the level
+```lua
+dropDownList = Musician.Utils.GetDropDownList(level)
+```
+**Arguments**
+* **level** _(int)_
+
+**Returns**
+* **dropDownList** _(Frame)_
 
 ## Musician.Utils.SetFontStringTextFixedSize
 Set text to a FontString element ensuring the visual text size is respected
