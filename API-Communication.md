@@ -14,6 +14,7 @@ Communication module
   * [Musician.Comm.TogglePlaySong](#musiciancommtoggleplaysong)
   * [Musician.Comm.StreamSongChunk](#musiciancommstreamsongchunk)
   * [Musician.Comm.StreamCompressedSongChunk](#musiciancommstreamcompressedsongchunk)
+  * [Musician.Comm.GetBandwidthColor](#musiciancommgetbandwidthcolor)
   * [Musician.Comm.ProcessChunk](#musiciancommprocesschunk)
   * [Musician.Comm.OnChunk](#musiciancommonchunk)
   * [Musician.Comm.StopSong](#musiciancommstopsong)
@@ -150,6 +151,20 @@ success = Musician.Comm.StreamCompressedSongChunk(compressedChunk)
 
 **Returns**
 * **success** _(boolean)_
+
+## Musician.Comm.GetBandwidthColor
+Get bandwidth color
+```lua
+r, g, b = Musician.Comm.GetBandwidthColor(bandwidth, blink)
+```
+**Arguments**
+* **bandwidth** _(number)_
+* **blink** _(boolean)_
+
+**Returns**
+* **r** _(number)_
+* **g** _(number)_
+* **b** _(number)_
 
 ## Musician.Comm.ProcessChunk
 Process a packed chunk
