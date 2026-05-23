@@ -77,7 +77,7 @@ Check the [[Tips and tricks]] section to learn more.
 
 ## Why are my Sound and Dialog volume settings constantly being adjusted to the maximum?
 
-Since version **1.7.4.0**, Musician can exploit a combination of up to 3 audio channels to play music in order to increase the maximum number of notes the add-on can play simultaneously to up to **65 notes**: **Master Volume**, **Sound** and **Dialog**.
+Since version **1.7.4.0**, Musician can exploit a combination of up to 3 audio channels to play music in order to increase the maximum number of notes the add-on can play simultaneously to up to **75 notes**: **Master Volume**, **Sound** and **Dialog**.
 
 Prior to **1.7.4.0**, only **Sound** was used, allowing a polyphony of only up to **15 notes**.
 
