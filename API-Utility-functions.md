@@ -54,6 +54,7 @@ Utility functions
   * [Musician.Utils.PlayerIsInGroup](#musicianutilsplayerisingroup)
   * [Musician.Utils.PlayerIsMyself](#musicianutilsplayerismyself)
   * [Musician.Utils.PlayerIsOnSameRealm](#musicianutilsplayerisonsamerealm)
+  * [Musician.Utils.GetUnitName](#musicianutilsgetunitname)
   * [Musician.Utils.Ellipsis](#musicianutilsellipsis)
   * [Musician.Utils.GetMsg](#musicianutilsgetmsg)
   * [Musician.Utils.GetPromoEmote](#musicianutilsgetpromoemote)
@@ -639,6 +640,18 @@ isOnSameRealm = Musician.Utils.PlayerIsOnSameRealm(playerName)
 
 **Returns**
 * **isOnSameRealm** _(boolean)_
+
+## Musician.Utils.GetUnitName
+Safely gets unit name. Returns nil in case of failure.
+```lua
+unitName = Musician.Utils.GetUnitName(unit, showServerName)
+```
+**Arguments**
+* **unit** _(string)_
+* **showServerName** _(string)_
+
+**Returns**
+* **unitName** _(string)_
 
 ## Musician.Utils.Ellipsis
 Shortens the UTF-8 text with ellipsis if its size in bytes is longer than specified
