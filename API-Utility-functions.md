@@ -71,6 +71,7 @@ Utility functions
   * [Musician.Utils.DeepCopy](#musicianutilsdeepcopy)
   * [Musician.Utils.DeepMerge](#musicianutilsdeepmerge)
   * [Musician.Utils.FlipTable](#musicianutilsfliptable)
+  * [Musician.Utils.IsMainlineWoW](#musicianutilsismainlinewow)
   * [Musician.Utils.GetOs](#musicianutilsgetos)
   * [Musician.Utils.EasyMenu](#musicianutilseasymenu)
   * [Musician.Utils.EasyMenu_Initialize](#musicianutilseasymenu-initialize)
@@ -644,11 +645,10 @@ isOnSameRealm = Musician.Utils.PlayerIsOnSameRealm(playerName)
 ## Musician.Utils.GetUnitName
 Safely gets unit name. Returns nil in case of failure.
 ```lua
-unitName = Musician.Utils.GetUnitName(unit, showServerName)
+unitName = Musician.Utils.GetUnitName(unit)
 ```
 **Arguments**
 * **unit** _(string)_
-* **showServerName** _(string)_
 
 **Returns**
 * **unitName** _(string)_
@@ -820,6 +820,15 @@ flipped = Musician.Utils.FlipTable(orig)
 
 **Returns**
 * **flipped** _(table)_
+
+## Musician.Utils.IsMainlineWoW
+Indicates if running mainline WoW
+```lua
+isMainlineWoW = Musician.Utils.IsMainlineWoW()
+```
+
+**Returns**
+* **isMainlineWoW** _(boolean)_
 
 ## Musician.Utils.GetOs
 Return operating system name

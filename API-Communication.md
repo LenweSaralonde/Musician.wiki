@@ -1,6 +1,7 @@
 Communication module
 
 - [Functions](#functions)
+  * [Musician.Comm.UseCommChannel](#musiciancommusecommchannel)
   * [Musician.Comm.Init](#musiciancomminit)
   * [Musician.Comm.JoinChannel](#musiciancommjoinchannel)
   * [Musician.Comm.GetGroupChatType](#musiciancommgetgroupchattype)
@@ -42,6 +43,14 @@ Communication module
   * [Musician.Comm.OnDead](#musiciancommondead)
 
 # Functions
+## Musician.Comm.UseCommChannel
+Indicates whenever the communication channel should be used.
+
+@return (boolean)
+```lua
+Musician.Comm.UseCommChannel()
+```
+
 ## Musician.Comm.Init
 Initialize communication
 ```lua
