@@ -73,9 +73,7 @@ Utility functions
   * [Musician.Utils.FlipTable](#musicianutilsfliptable)
   * [Musician.Utils.IsMainlineWoW](#musicianutilsismainlinewow)
   * [Musician.Utils.GetOs](#musicianutilsgetos)
-  * [Musician.Utils.EasyMenu](#musicianutilseasymenu)
-  * [Musician.Utils.EasyMenu_Initialize](#musicianutilseasymenu-initialize)
-  * [Musician.Utils.GetDropDownList](#musicianutilsgetdropdownlist)
+  * [Musician.Utils.OpenContextMenu](#musicianutilsopencontextmenu)
   * [Musician.Utils.SetFontStringTextFixedSize](#musicianutilssetfontstringtextfixedsize)
   * [Musician.Utils.GetByteReader](#musicianutilsgetbytereader)
   * [Musician.Utils.ForEach](#musicianutilsforeach)
@@ -839,28 +837,14 @@ os = Musician.Utils.GetOs()
 **Returns**
 * **os** _(string)_
 
-## Musician.Utils.EasyMenu
-Blizzard's EasyMenu using MSA_DropDownMenu
+## Musician.Utils.OpenContextMenu
+Open a context menu at the cursor position
 ```lua
-Musician.Utils.EasyMenu()
-```
-
-## Musician.Utils.EasyMenu_Initialize
-Blizzard's EasyMenu_Initialize using MSA_DropDownMenu
-```lua
-Musician.Utils.EasyMenu_Initialize()
-```
-
-## Musician.Utils.GetDropDownList
-Returns the MSA dropdown list frame based on the level
-```lua
-dropDownList = Musician.Utils.GetDropDownList(level)
+Musician.Utils.OpenContextMenu(menuList, owner)
 ```
 **Arguments**
-* **level** _(int)_
-
-**Returns**
-* **dropDownList** _(Frame)_
+* **menuList** _(table)_ Elements, as in Blizzard's former EasyMenu: { text, isTitle, func, arg1, arg2, disabled, menuList }
+* **owner** _(Region)_ _(optional)_
 
 ## Musician.Utils.SetFontStringTextFixedSize
 Set text to a FontString element ensuring the visual text size is respected
