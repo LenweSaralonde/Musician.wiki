@@ -39,7 +39,9 @@ Anyway, **always keep a copy of the original MIDI files** because Musician is co
 
 No. Unlike MP3 tracks and YouTube videos which are a recordings of sound, MIDI files are sequences of notes, sort of like sheet music for computers.
 
-Transcribing an audio recording into sheet music is a very difficult task, even for professional composers. Some online tools propose to convert MP3 into MIDI but the result is terrible and still needs to be reworked by hand in a music software.
+Transcribing an audio recording into sheet music is a very difficult task, even for professional composers. Some online tools propose to convert MP3 into MIDI using A.I. but the result is terrible and still needs to be reworked by hand in a music software.
+
+<img alt="vinyl record vs sheet music" src="https://github.com/user-attachments/assets/d2a4a38d-37bc-409d-934f-e573cddd9258" />
 
 ## I'm trying to configure my keyboard to play live but some keys are missing. What should I do?
 
