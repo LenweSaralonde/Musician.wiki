@@ -10,7 +10,6 @@ Main module
   * [Musician.Help](#musicianhelp)
   * [Musician.RunCommandLine](#musicianruncommandline)
   * [Musician.StopPlayerSong](#musicianstopplayersong)
-  * [Musician.OnSongPlayed](#musicianonsongplayed)
   * [Musician.ImportSource](#musicianimportsource)
   * [Musician.OnSourceImportSuccessful](#musicianonsourceimportsuccessful)
   * [Musician.OnSourceImportFailed](#musicianonsourceimportfailed)
@@ -99,15 +98,6 @@ Musician.StopPlayerSong(playerName, remove)
 **Arguments**
 * **playerName** _(string)_
 * **remove** _(boolean)_
-
-## Musician.OnSongPlayed
-Handle playing song
-```lua
-Musician.OnSongPlayed(event, song)
-```
-**Arguments**
-* **event** _(table)_
-* **song** _(Musician.Song)_
 
 ## Musician.ImportSource
 Import song from encoded string

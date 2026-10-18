@@ -130,8 +130,10 @@ canPlay = Musician.Comm.CanPlay()
 ## Musician.Comm.PlaySong
 Play song
 ```lua
-success = Musician.Comm.PlaySong()
+success = Musician.Comm.PlaySong(sendPromoEmote)
 ```
+**Arguments**
+* **sendPromoEmote** _(boolean)_ Send the promo emote. Requires a hardware event. _(default=false)_
 
 **Returns**
 * **success** _(boolean)_
@@ -311,8 +313,10 @@ Musician.Comm.OnBandPlayReady()
 ## Musician.Comm.PlaySongBand
 Play song as a band
 ```lua
-success = Musician.Comm.PlaySongBand()
+success = Musician.Comm.PlaySongBand(sendPromoEmote)
 ```
+**Arguments**
+* **sendPromoEmote** _(boolean)_ Send the promo emote. Requires a hardware event. _(default=false)_
 
 **Returns**
 * **success** _(boolean)_

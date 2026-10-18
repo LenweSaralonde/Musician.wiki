@@ -3,6 +3,7 @@ Utility functions
 - [Functions](#functions)
   * [Musician.Utils.Print](#musicianutilsprint)
   * [Musician.Utils.Debug](#musicianutilsdebug)
+  * [Musician.Utils.PlayErrorSound](#musicianutilsplayerrorsound)
   * [Musician.Utils.PrintError](#musicianutilsprinterror)
   * [Musician.Utils.Error](#musicianutilserror)
   * [Musician.Utils.Popup](#musicianutilspopup)
@@ -24,7 +25,6 @@ Utility functions
   * [Musician.Utils.IsBattleNetGameAccountOnline](#musicianutilsisbattlenetgameaccountonline)
   * [Musician.Utils.GetChatIcon](#musicianutilsgetchaticon)
   * [Musician.Utils.GetPlayerPosition](#musicianutilsgetplayerposition)
-  * [Musician.Utils.DisplayEmote](#musicianutilsdisplayemote)
   * [Musician.Utils.RemoveChatMessage](#musicianutilsremovechatmessage)
   * [Musician.Utils.PackNumber](#musicianutilspacknumber)
   * [Musician.Utils.UnpackNumber](#musicianutilsunpacknumber)
@@ -47,6 +47,8 @@ Utility functions
   * [Musician.Utils.AdjustAudioSettings](#musicianutilsadjustaudiosettings)
   * [Musician.Utils.GetNormalizedRealmName](#musicianutilsgetnormalizedrealmname)
   * [Musician.Utils.GetRealmLocale](#musicianutilsgetrealmlocale)
+  * [Musician.Utils.IsModernWoW](#musicianutilsismodernwow)
+  * [Musician.Utils.IsRealmlessWoW](#musicianutilsisrealmlesswow)
   * [Musician.Utils.NormalizePlayerName](#musicianutilsnormalizeplayername)
   * [Musician.Utils.NormalizeSongName](#musicianutilsnormalizesongname)
   * [Musician.Utils.SimplePlayerName](#musicianutilssimpleplayername)
@@ -57,11 +59,6 @@ Utility functions
   * [Musician.Utils.GetUnitName](#musicianutilsgetunitname)
   * [Musician.Utils.Ellipsis](#musicianutilsellipsis)
   * [Musician.Utils.GetMsg](#musicianutilsgetmsg)
-  * [Musician.Utils.GetPromoEmote](#musicianutilsgetpromoemote)
-  * [Musician.Utils.HasPromoEmote](#musicianutilshaspromoemote)
-  * [Musician.Utils.ResetFullPromoEmoteCooldown](#musicianutilsresetfullpromoemotecooldown)
-  * [Musician.Utils.OverrideNextFullPromoEmote](#musicianutilsoverridenextfullpromoemote)
-  * [Musician.Utils.SendPromoEmote](#musicianutilssendpromoemote)
   * [Musician.Utils.GetVersionText](#musicianutilsgetversiontext)
   * [Musician.Utils.VersionCompare](#musicianutilsversioncompare)
   * [Musician.Utils.PaddingZeros](#musicianutilspaddingzeros)
@@ -97,6 +94,12 @@ Musician.Utils.Debug(module, ...)
 **Arguments**
 * **module** _(string)_
 * **...** _(string)_
+
+## Musician.Utils.PlayErrorSound
+Play the error sound
+```lua
+Musician.Utils.PlayErrorSound()
+```
 
 ## Musician.Utils.PrintError
 Display an error message in the console
@@ -331,16 +334,6 @@ posY, posX, posZ, instanceID = Musician.Utils.GetPlayerPosition()
 * **posZ** _(number)_ Always 0
 * **instanceID** _(number)_
 
-## Musician.Utils.DisplayEmote
-Display a faked emote
-```lua
-Musician.Utils.DisplayEmote(player, playerGUID, message)
-```
-**Arguments**
-* **player** _(string)_
-* **playerGUID** _(string)_
-* **message** _(string)_
-
 ## Musician.Utils.RemoveChatMessage
 Remove a chat message by its line ID
 ```lua
@@ -563,6 +556,24 @@ locale = Musician.Utils.GetRealmLocale()
 **Returns**
 * **locale** _(string)_ 'en', 'fr' etc.
 
+## Musician.Utils.IsModernWoW
+Indicates if playing on a modern WoW flavor
+```lua
+isModernWoW = Musician.Utils.IsModernWoW()
+```
+
+**Returns**
+* **isModernWoW** _(boolean)_
+
+## Musician.Utils.IsRealmlessWoW
+Indicates if playing on a realmless version
+```lua
+isRealmless = Musician.Utils.IsRealmlessWoW()
+```
+
+**Returns**
+* **isRealmless** _(boolean)_
+
 ## Musician.Utils.NormalizePlayerName
 Return the normalized player name, including realm slug. Normalized player name is a number if a Battle.net account ID or Battle.net game account ID is provided.
 ```lua
@@ -674,45 +685,6 @@ localizedMsg = Musician.Utils.GetMsg(msg, locale)
 
 **Returns**
 * **localizedMsg** _(string)_
-
-## Musician.Utils.GetPromoEmote
-Return the "Player is playing music" emote with promo message
-```lua
-promoEmote = Musician.Utils.GetPromoEmote()
-```
-
-**Returns**
-* **promoEmote** _(string)_
-
-## Musician.Utils.HasPromoEmote
-Return true if the message contains the promo emote, in any language
-```lua
-hasPromoEmote, isFullPromoEmote = Musician.Utils.HasPromoEmote(message)
-```
-**Arguments**
-* **message** _(string)_
-
-**Returns**
-* **hasPromoEmote** _(boolean)_
-* **isFullPromoEmote** _(boolean)_ true if the emote contains the part inviting other players to install Musician
-
-## Musician.Utils.ResetFullPromoEmoteCooldown
-Mark the full promo emote as recently seen
-```lua
-Musician.Utils.ResetFullPromoEmoteCooldown()
-```
-
-## Musician.Utils.OverrideNextFullPromoEmote
-Override the next full promo emote
-```lua
-Musician.Utils.OverrideNextFullPromoEmote()
-```
-
-## Musician.Utils.SendPromoEmote
-Send the "Player is playing music" emote with promo message
-```lua
-Musician.Utils.SendPromoEmote()
-```
 
 ## Musician.Utils.GetVersionText
 Return the current version as text for the end user
