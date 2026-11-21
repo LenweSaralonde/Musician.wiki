@@ -46,7 +46,7 @@ Utility functions
   * [Musician.Utils.UpdateAudioSettings](#musicianutilsupdateaudiosettings)
   * [Musician.Utils.AdjustAudioSettings](#musicianutilsadjustaudiosettings)
   * [Musician.Utils.GetNormalizedRealmName](#musicianutilsgetnormalizedrealmname)
-  * [Musician.Utils.GetRealmLocale](#musicianutilsgetrealmlocale)
+  * [Musician.Utils.GetPreferredPlayLocale](#musicianutilsgetpreferredplaylocale)
   * [Musician.Utils.IsModernWoW](#musicianutilsismodernwow)
   * [Musician.Utils.IsRealmlessWoW](#musicianutilsisrealmlesswow)
   * [Musician.Utils.NormalizePlayerName](#musicianutilsnormalizeplayername)
@@ -547,10 +547,12 @@ realmName = Musician.Utils.GetNormalizedRealmName()
 **Returns**
 * **realmName** _(string)_
 
-## Musician.Utils.GetRealmLocale
-Return the short locale code of the realm the player belongs to
+## Musician.Utils.GetPreferredPlayLocale
+Return the short locale code of the language the player prefers to play in
+
+Uses the realm locale or, on realmless WoW, the preferred online language set in "Language and social interactions".
 ```lua
-locale = Musician.Utils.GetRealmLocale()
+locale = Musician.Utils.GetPreferredPlayLocale()
 ```
 
 **Returns**
