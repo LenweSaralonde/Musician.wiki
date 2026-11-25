@@ -67,7 +67,7 @@ Alternately, if you own a MIDI piano keyboard, you can use it with [Musician MID
 
 The process is the same for WoW Classic and the Classic expansions. Musician and its plugins work on all WoW versions.
 
-Alternatively, you can use an add-on manager such as the official [Curseforge Client](https://curseforge.overwolf.com/) that will keep all your add-ons up to date.
+Alternatively, you can use an add-on manager such as the official [Curseforge Client](https://curseforge.overwolf.com/) (prefer the *Standalone* version) that will keep all your add-ons up to date.
 
 ## Why don't we see any animation on my character while playing?
 
