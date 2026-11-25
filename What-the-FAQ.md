@@ -31,7 +31,7 @@ Finally, the [#cool-midi](https://discord.gg/HjFyCWY) channel on [Discord](https
 
 Yes, you can!
 
-Just install the optional add-on [MusicianList](https://www.curseforge.com/wow/addons/musicianlist) and you'll be able to save the songs you import in game and load them again.
+Just install the optional add-on [MusicianList](https://musician.lenwe.io/list) and you'll be able to save the songs you import in game and load them again.
 
 Anyway, **always keep a copy of the original MIDI files** because Musician is constantly getting improved and you may need to re-import the original MIDI files to get the benefits of the latest improvements.
 
